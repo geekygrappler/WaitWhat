@@ -1,0 +1,1993 @@
+{
+  "model": "gpt-6-astra",
+  "title": "Card Adoption Retrospective",
+  "chunks": 5,
+  "mentions": [
+    {
+      "canonicalName": "Blasphemous Act",
+      "spokenText": "blasphemous act",
+      "role": "incidental",
+      "startSeconds": 363.24,
+      "evidence": "like blasphemous act those are obvious",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chaos Warp",
+      "spokenText": "chaos warp",
+      "role": "incidental",
+      "startSeconds": 363.24,
+      "evidence": "chaos warp for example",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Umbral Collar Zealot",
+      "spokenText": "Umbral Collar Zealot",
+      "role": "incidental",
+      "startSeconds": 568.2,
+      "evidence": "called the Umbral Collar Zealot",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Viscera Seer",
+      "spokenText": "Viserys here",
+      "role": "incidental",
+      "startSeconds": 600.56,
+      "evidence": "I kind of actually like this more than the Viserys here",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ainok Strike Leader",
+      "spokenText": "I knock strike leader",
+      "role": "main",
+      "startSeconds": 1940.38,
+      "evidence": "I knock strike leader",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Avatar's Wrath",
+      "spokenText": "Avatar's Wrath",
+      "role": "main",
+      "startSeconds": 1993.8,
+      "evidence": "Avatar's Wrath, like you mentioned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Champions from Beyond",
+      "spokenText": "champions from beyond",
+      "role": "main",
+      "startSeconds": 2005.38,
+      "evidence": "uh champions from beyond",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "elspeth storm slayer",
+      "role": "main",
+      "startSeconds": 2053.18,
+      "evidence": "elspeth storm slayer ... sidebar conversation",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "elspeth",
+      "role": "main",
+      "startSeconds": 2067.3,
+      "evidence": "this is our elspeth that is our token doubler",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overrun",
+      "spokenText": "overrun",
+      "role": "incidental",
+      "startSeconds": 2186.96,
+      "evidence": "it's an overrun style effect",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Seedborn Muse",
+      "spokenText": "Seaborn Muse",
+      "role": "incidental",
+      "startSeconds": 2236.58,
+      "evidence": "Seaborn Muse is a way to do three times the game",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overrun",
+      "spokenText": "overrun",
+      "role": "incidental",
+      "startSeconds": 2390.96,
+      "evidence": "got a little bit of an overrun",
+      "confidence": 0.8,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "Elspeth Storm Slayer",
+      "role": "main",
+      "startSeconds": 2426.16,
+      "evidence": "I bought an Elspeth Storm Slayer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exalted Sunborn",
+      "spokenText": "exalted sunborn",
+      "role": "main",
+      "startSeconds": 2444.1,
+      "evidence": "the next one ... the exalted sunborn",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "elspeth",
+      "role": "incidental",
+      "startSeconds": 2478.58,
+      "evidence": "this one and elspeth as cards",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exalted Sunborn",
+      "spokenText": "Exalted Sunborn",
+      "role": "main",
+      "startSeconds": 2523.08,
+      "evidence": "to run this Exalted Sunborn",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Council of Four",
+      "spokenText": "Council of the Four",
+      "role": "incidental",
+      "startSeconds": 2525.44,
+      "evidence": "I have a Council of the Four deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exalted Sunborn",
+      "spokenText": "Exalted Sunborn",
+      "role": "main",
+      "startSeconds": 2627.78,
+      "evidence": "$23 or $32 for the Exalted Sunborn",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Counterspell",
+      "spokenText": "Counterspell",
+      "role": "incidental",
+      "startSeconds": 2646.56,
+      "evidence": "Counterspell's one hell of a card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Counterspell",
+      "spokenText": "Counterspell",
+      "role": "incidental",
+      "startSeconds": 2650.9,
+      "evidence": "argue the merits of Counterspell",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Arcane Denial",
+      "spokenText": "arcane denial",
+      "role": "incidental",
+      "startSeconds": 2654.36,
+      "evidence": "against a fucking arcane denial in a mono blue deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goblin Welder",
+      "spokenText": "goblin welder",
+      "role": "incidental",
+      "startSeconds": 2670.08,
+      "evidence": "so like goblin welder",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goblin Welder",
+      "spokenText": "goblin welder",
+      "role": "incidental",
+      "startSeconds": 2681.66,
+      "evidence": "one mana card that does what goblin welder does",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "elzabeth stormcaller",
+      "role": "incidental",
+      "startSeconds": 2723.3,
+      "evidence": "or uh elzabeth stormcaller",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exalted Sunborn",
+      "spokenText": "exalted sunborn",
+      "role": "incidental",
+      "startSeconds": 2723.3,
+      "evidence": "deck to invest in exalted sunborn",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Council of Four",
+      "spokenText": "council of the four",
+      "role": "incidental",
+      "startSeconds": 2723.3,
+      "evidence": "council of the four deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering tithe",
+      "role": "incidental",
+      "startSeconds": 2757.36,
+      "evidence": "jamming what is it smothering tithe into every white deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering tithe",
+      "role": "incidental",
+      "startSeconds": 2775.34,
+      "evidence": "it's only smothering tithe",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering tithe",
+      "role": "incidental",
+      "startSeconds": 2783.52,
+      "evidence": "smothering tithe is my only game changer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering tithe",
+      "role": "incidental",
+      "startSeconds": 2796.02,
+      "evidence": "the light is green for smothering tithe",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "elspeth",
+      "role": "main",
+      "startSeconds": 2818.3,
+      "evidence": "the elspeth one's hard hard to ignore",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overrun",
+      "spokenText": "overrun",
+      "role": "incidental",
+      "startSeconds": 2822.8,
+      "evidence": "removal an overrun style thing",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overrun",
+      "spokenText": "overrun",
+      "role": "incidental",
+      "startSeconds": 2834.14,
+      "evidence": "a token doubling situation and an overrun style",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exalted Sunborn",
+      "spokenText": "sunborn",
+      "role": "main",
+      "startSeconds": 2846.64,
+      "evidence": "the sunborn though not enough synergy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exalted Sunborn",
+      "spokenText": "exalted sunborn",
+      "role": "main",
+      "startSeconds": 2903.3,
+      "evidence": "i have the exalted sunborn i got it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "elspeth",
+      "role": "main",
+      "startSeconds": 2916.52,
+      "evidence": "gonna buy an elspeth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "elspeth",
+      "role": "main",
+      "startSeconds": 2942.42,
+      "evidence": "elspeth was one where i'm like yeah",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "On Wings of Gold",
+      "spokenText": "on wings of gold",
+      "role": "main",
+      "startSeconds": 2973.5,
+      "evidence": "it's on wings of gold",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "elspeth storm slayer",
+      "role": "incidental",
+      "startSeconds": 2984.3,
+      "evidence": "not quite as good as elspeth storm slayer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "Elzabeth",
+      "role": "incidental",
+      "startSeconds": 3015.9,
+      "evidence": "on the Elzabeth",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Summon: Yojimbo",
+      "spokenText": "summon Yojimbo",
+      "role": "main",
+      "startSeconds": 3024.34,
+      "evidence": "is summon Yojimbo",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Summon: Yojimbo",
+      "spokenText": "summon Yojimbo",
+      "role": "main",
+      "startSeconds": 3028.12,
+      "evidence": "summon Yojimbo",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Summon: Yojimbo",
+      "spokenText": "yo jimbo",
+      "role": "main",
+      "startSeconds": 3030.14,
+      "evidence": "yo jimbo to the point that there's like a thing around it",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "Elspeth",
+      "role": "incidental",
+      "startSeconds": 3060.14,
+      "evidence": "conversation we had about Elspeth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exalted Sunborn",
+      "spokenText": "exalted sunborn",
+      "role": "incidental",
+      "startSeconds": 3060.14,
+      "evidence": "and the exalted sunborn",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Clarion Conqueror",
+      "spokenText": "Clarion Conqueror",
+      "role": "main",
+      "startSeconds": 3126.84,
+      "evidence": "the Clarion Conqueror, for example",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Linvala, Keeper of Silence",
+      "spokenText": "linvala",
+      "role": "incidental",
+      "startSeconds": 3144.68,
+      "evidence": "i've used linvala in the past",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ironwill Forger",
+      "spokenText": "iron will forger",
+      "role": "main",
+      "startSeconds": 3161.42,
+      "evidence": "why am i not using this is the iron will forger",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Starfield Shepherd",
+      "spokenText": "starfield shepherd",
+      "role": "main",
+      "startSeconds": 3221.78,
+      "evidence": "but the starfield shepherd",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goblin Welder",
+      "spokenText": "Goblin Welder",
+      "role": "incidental",
+      "startSeconds": 3253.3,
+      "evidence": "Goblin Welder",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bruna, the Fading Light",
+      "spokenText": "bruna",
+      "role": "incidental",
+      "startSeconds": 3288.98,
+      "evidence": "it's an angel so it can do bruna stuff",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Aligned Heart",
+      "spokenText": "aligned heart",
+      "role": "main",
+      "startSeconds": 3343.86,
+      "evidence": "aligned heart I didn't use",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Renewed Solidarity",
+      "spokenText": "renewed solidarity",
+      "role": "main",
+      "startSeconds": 3461.54,
+      "evidence": "renewed solidarity is more money",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Renewed Solidarity",
+      "spokenText": "renewed saw doll solidarity",
+      "role": "main",
+      "startSeconds": 3474.22,
+      "evidence": "too much needs to go right for renewed saw doll solidarity",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Renewed Solidarity",
+      "spokenText": "Renewed Solidarity",
+      "role": "main",
+      "startSeconds": 3485.88,
+      "evidence": "Renewed Solidarity is one that I was like",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Aligned Heart",
+      "spokenText": "Aligned Heart",
+      "role": "incidental",
+      "startSeconds": 3517.14,
+      "evidence": "it is more expensive than the Aligned Heart",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Aligned Heart",
+      "spokenText": "Aligned Heart",
+      "role": "incidental",
+      "startSeconds": 3521.1,
+      "evidence": "the Aligned Heart could get crazier",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Starfield Shepherd",
+      "spokenText": "Starfield Shepherd",
+      "role": "incidental",
+      "startSeconds": 3591.22,
+      "evidence": "in your case where you did use the Starfield Shepherd",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tempest Technique",
+      "spokenText": "tempest technique",
+      "role": "main",
+      "startSeconds": 3614.24,
+      "evidence": "the first one is tempest technique",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tempest Technique",
+      "spokenText": "tempest technique",
+      "role": "main",
+      "startSeconds": 3665.62,
+      "evidence": "slide in a tempest technique",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Amphibian Downpour",
+      "spokenText": "amphibian downpour",
+      "role": "incidental",
+      "startSeconds": 3720.22,
+      "evidence": "amphibian downpour is ... wild",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smile at Death",
+      "spokenText": "smile at death",
+      "role": "main",
+      "startSeconds": 3727.14,
+      "evidence": "one out of this that I have ... slotted into a list is smile at death",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cosmogrand Zenith",
+      "spokenText": "Cosmogran Zenith",
+      "role": "main",
+      "startSeconds": 3796.82,
+      "evidence": "I've seen Cosmogran Zenith be cast",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smile at Death",
+      "spokenText": "Smile at Death",
+      "role": "main",
+      "startSeconds": 3825.06,
+      "evidence": "I have a list that Smile at Death would make sense for",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jin Sakai, Ghost of Tsushima",
+      "spokenText": "Jin Sakai",
+      "role": "incidental",
+      "startSeconds": 3829.6,
+      "evidence": "in Jin Sakai, the whole deck is power two or less",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "Greaves",
+      "role": "incidental",
+      "startSeconds": 3881.62,
+      "evidence": "Greaves or something else, giving them haste",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jirina, Dauntless General",
+      "spokenText": "Jarena, Dauntless General",
+      "role": "incidental",
+      "startSeconds": 3908.38,
+      "evidence": "Jarena, Dauntless General",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hope Estheim",
+      "spokenText": "hope",
+      "role": "incidental",
+      "startSeconds": 3942.2,
+      "evidence": "it might have a fit in my hope",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kasla, the Broken Halo",
+      "spokenText": "Kossla",
+      "role": "incidental",
+      "startSeconds": 3966,
+      "evidence": "Even Kossla",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kasla, the Broken Halo",
+      "spokenText": "Kossla",
+      "role": "incidental",
+      "startSeconds": 3967.94,
+      "evidence": "maybe Kossla",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Abdel Adrian, Gorion's Ward",
+      "spokenText": "Abdeladrian",
+      "role": "incidental",
+      "startSeconds": 3999.22,
+      "evidence": "an Abdeladrian list that's focused on enchants",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Solemn Simulacrum",
+      "spokenText": "Solemn Simulacrum",
+      "role": "incidental",
+      "startSeconds": 4011.94,
+      "evidence": "utility creatures ... like the Solemn Simulacrum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Spectacular Pileup",
+      "spokenText": "spectacular pileup",
+      "role": "main",
+      "startSeconds": 4091.96,
+      "evidence": "spectacular pileup ... all creatures and vehicles lose indestructible",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Promise of Loyalty",
+      "spokenText": "promise of loyalty",
+      "role": "incidental",
+      "startSeconds": 4118.36,
+      "evidence": "promise of loyalty ... seems to do the job very well",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Single Combat",
+      "spokenText": "single combat",
+      "role": "incidental",
+      "startSeconds": 4123.54,
+      "evidence": "single combat yeah",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "By Invitation Only",
+      "spokenText": "by invitation only",
+      "role": "incidental",
+      "startSeconds": 4130.26,
+      "evidence": "by invitation only is another one that's great",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Heroic Intervention",
+      "spokenText": "heroic intervention",
+      "role": "incidental",
+      "startSeconds": 4140.58,
+      "evidence": "heroic intervention and its cousins",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unstoppable Plan",
+      "spokenText": "Unstoppable Plan",
+      "role": "main",
+      "startSeconds": 4308.8,
+      "evidence": "I have used Unstoppable Plan",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Char",
+      "spokenText": "Realm Sketching",
+      "role": "main",
+      "startSeconds": 4310.3,
+      "evidence": "Realm Sketching, we probably need to speed up",
+      "confidence": 0.84,
+      "modelName": "chart",
+      "catalogueConfidence": 0.96
+    },
+    {
+      "canonicalName": "Relm's Sketching",
+      "spokenText": "Realm Sketching",
+      "role": "main",
+      "startSeconds": 4313.72,
+      "evidence": "what they actually do. Realm Sketching",
+      "confidence": 0.84,
+      "modelName": "Realm Sketching",
+      "catalogueConfidence": 0.949
+    },
+    {
+      "canonicalName": "Starwinder",
+      "spokenText": "Starwinder",
+      "role": "main",
+      "startSeconds": 4317.16,
+      "evidence": "Starwinder ... I have messed with those cards",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Relm's Sketching",
+      "spokenText": "realm sketching",
+      "role": "main",
+      "startSeconds": 4336.3,
+      "evidence": "right now is realm sketching",
+      "confidence": 0.84,
+      "modelName": "Realm Sketching",
+      "catalogueConfidence": 0.949
+    },
+    {
+      "canonicalName": "Gilded Lotus",
+      "spokenText": "gilded lotus",
+      "role": "incidental",
+      "startSeconds": 4355.18,
+      "evidence": "that's a really good gilded lotus",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, the Limitless",
+      "spokenText": "ashling",
+      "role": "incidental",
+      "startSeconds": 4370.48,
+      "evidence": "the place I have it right now is ... an ashling",
+      "confidence": 0.89,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Starwinder",
+      "spokenText": "star winder",
+      "role": "main",
+      "startSeconds": 4381.84,
+      "evidence": "star winder this is one hell of a reload card",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Coastal Piracy",
+      "spokenText": "coastal piracy",
+      "role": "incidental",
+      "startSeconds": 4403.78,
+      "evidence": "a little different than a coastal piracy",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hunter's Insight",
+      "spokenText": "hunter's insight",
+      "role": "incidental",
+      "startSeconds": 4427.74,
+      "evidence": "blue's version of hunter's insight",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unstoppable Plan",
+      "spokenText": "unstoppable plan",
+      "role": "main",
+      "startSeconds": 4461.2,
+      "evidence": "unstoppable plan I don't remember where I put that",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Seedborn Muse",
+      "spokenText": "seed born muse",
+      "role": "incidental",
+      "startSeconds": 4475.9,
+      "evidence": "seed born muse every ... turn untap",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wilderness Reclamation",
+      "spokenText": "Wilderness Reclamation",
+      "role": "incidental",
+      "startSeconds": 4487.96,
+      "evidence": "Wilderness Reclamation or something like that",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Water Crystal",
+      "spokenText": "Water crystal",
+      "role": "main",
+      "startSeconds": 4531.42,
+      "evidence": "Yeah. Water crystal",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Water Crystal",
+      "spokenText": "water crystal",
+      "role": "main",
+      "startSeconds": 4532.62,
+      "evidence": "I was going to actually bring the water crystal up",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Morophon, the Boundless",
+      "spokenText": "Morphon",
+      "role": "incidental",
+      "startSeconds": 4678.42,
+      "evidence": "I don't know if you remember Morphon",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mizzix of the Izmagnus",
+      "spokenText": "mizix",
+      "role": "incidental",
+      "startSeconds": 4725.26,
+      "evidence": "you basically have an artifact mizix",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mizzix of the Izmagnus",
+      "spokenText": "mizix",
+      "role": "incidental",
+      "startSeconds": 4731.9,
+      "evidence": "mizix is also another instance",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hope Estheim",
+      "spokenText": "Hope Has Time",
+      "role": "incidental",
+      "startSeconds": 4764.26,
+      "evidence": "this comes from Hope Has Time",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Wind Crystal",
+      "spokenText": "white crystal",
+      "role": "incidental",
+      "startSeconds": 4785.92,
+      "evidence": "do you have the white crystal in that",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Wind Crystal",
+      "spokenText": "white crystal",
+      "role": "incidental",
+      "startSeconds": 4808.16,
+      "evidence": "I move to lifelink, I would use the white crystal",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Wind Crystal",
+      "spokenText": "white crystal",
+      "role": "incidental",
+      "startSeconds": 4812.2,
+      "evidence": "use the white crystal",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consult the Star Charts",
+      "spokenText": "consult the star charts",
+      "role": "main",
+      "startSeconds": 4820.42,
+      "evidence": "only one and it's consult the star charts",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Midnight Reaper",
+      "spokenText": "midnight reaper",
+      "role": "incidental",
+      "startSeconds": 4855.44,
+      "evidence": "if it's a sacrifice deck it's midnight reaper",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Welcoming Vampire",
+      "spokenText": "welcoming vampire",
+      "role": "incidental",
+      "startSeconds": 4865.6,
+      "evidence": "a welcoming vampire and her cousins",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Welcoming Vampire",
+      "spokenText": "welcoming vampire",
+      "role": "incidental",
+      "startSeconds": 4880.78,
+      "evidence": "what I want from welcoming vampire",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Read the Bones",
+      "spokenText": "read the bones",
+      "role": "incidental",
+      "startSeconds": 4937.3,
+      "evidence": "read the bones ... you'll get cards",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Troyan, Gutsy Explorer",
+      "spokenText": "Troyan",
+      "role": "incidental",
+      "startSeconds": 4987.72,
+      "evidence": "where I used it was in Troyan",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Welcoming Vampire",
+      "spokenText": "welcoming vampire",
+      "role": "incidental",
+      "startSeconds": 5069.16,
+      "evidence": "welcoming vampire thing like I love it",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Roiling Dragonstorm",
+      "spokenText": "roiling dragon storm",
+      "role": "main",
+      "startSeconds": 5090.94,
+      "evidence": "roiling dragon storm I messed with it briefly",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ureni of the Unwritten",
+      "spokenText": "Ureni",
+      "role": "incidental",
+      "startSeconds": 5107.44,
+      "evidence": "Tiff might have this thing in Ureni",
+      "confidence": 0.73,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consult the Star Charts",
+      "spokenText": "consult the star charts",
+      "role": "incidental",
+      "startSeconds": 5146.62,
+      "evidence": "something straight like consult the star charts",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Starwinder",
+      "spokenText": "star winder",
+      "role": "incidental",
+      "startSeconds": 5146.62,
+      "evidence": "or that ... star winder",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ureni of the Unwritten",
+      "spokenText": "urini",
+      "role": "incidental",
+      "startSeconds": 5151.26,
+      "evidence": "in the case of urini you've got all of the green options",
+      "confidence": 0.73,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Abdel Adrian, Gorion's Ward",
+      "spokenText": "Abdeladrian",
+      "role": "incidental",
+      "startSeconds": 5217.38,
+      "evidence": "tinkering with Abdeladrian enchants",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Will of the Temur",
+      "spokenText": "Will of the Temur",
+      "role": "main",
+      "startSeconds": 5282.74,
+      "evidence": "Will of the Temur. Five and a blue",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thopter Fabricator",
+      "spokenText": "doctor fabricator",
+      "role": "main",
+      "startSeconds": 5328.4,
+      "evidence": "doctor fabricator I've thought about",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Propaganda",
+      "spokenText": "propaganda",
+      "role": "incidental",
+      "startSeconds": 5384.48,
+      "evidence": "you play your propaganda",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Propaganda",
+      "spokenText": "propaganda",
+      "role": "incidental",
+      "startSeconds": 5389.4,
+      "evidence": "it's not propaganda",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Council of Four",
+      "spokenText": "Council Before",
+      "role": "incidental",
+      "startSeconds": 5426.66,
+      "evidence": "going back to that Council Before deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sygg, River Cutthroat",
+      "spokenText": "SIG",
+      "role": "incidental",
+      "startSeconds": 5469.42,
+      "evidence": "Like SIG, I don't know",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sygg, River Cutthroat",
+      "spokenText": "SIG",
+      "role": "incidental",
+      "startSeconds": 5472.82,
+      "evidence": "I could run it in my SIG deck",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sygg, River Cutthroat",
+      "spokenText": "SIG",
+      "role": "incidental",
+      "startSeconds": 5475.52,
+      "evidence": "SIG doesn't have a power of two",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smuggler's Copter",
+      "spokenText": "smugglers copter",
+      "role": "incidental",
+      "startSeconds": 5489.26,
+      "evidence": "i stick with the other smugglers copter",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Will of the Abzan",
+      "spokenText": "will of the Abzan",
+      "role": "main",
+      "startSeconds": 5640.36,
+      "evidence": "Uh, will of the Abzan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Qarsi Revenant",
+      "spokenText": "car C revenant",
+      "role": "main",
+      "startSeconds": 5648.48,
+      "evidence": "Uh, car C revenant",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teval's Judgment",
+      "spokenText": "to Vol's judgment",
+      "role": "main",
+      "startSeconds": 5675.88,
+      "evidence": "I've seen Brad run to Vol's judgment",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Umbral Collar Zealot",
+      "spokenText": "Umbral collar zealot",
+      "role": "main",
+      "startSeconds": 5679.04,
+      "evidence": "Umbral collar zealot",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sothera, the Supervoid",
+      "spokenText": "Sotira the Super Void",
+      "role": "main",
+      "startSeconds": 5683.94,
+      "evidence": "I've considered like the Sotira the Super Void",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sothera, the Supervoid",
+      "spokenText": "Sotira",
+      "role": "main",
+      "startSeconds": 5706,
+      "evidence": "sacrifice Sotira",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erebos, God of the Dead",
+      "spokenText": "Erebus",
+      "role": "incidental",
+      "startSeconds": 5749.84,
+      "evidence": "put this in my Erebus deck",
+      "confidence": 0.83,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Pestilence",
+      "spokenText": "Pestilence",
+      "role": "incidental",
+      "startSeconds": 5758.54,
+      "evidence": "it's like Pestilence",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Pestilence",
+      "spokenText": "Pestilence",
+      "role": "incidental",
+      "startSeconds": 5761.5,
+      "evidence": "He already had that synergy with Pestilence",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Pestilence",
+      "spokenText": "Pestilence",
+      "role": "incidental",
+      "startSeconds": 5765.9,
+      "evidence": "you with Pestilence",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sibsig Icebreakers",
+      "spokenText": "Sipsic ceremony",
+      "role": "main",
+      "startSeconds": 5871.6,
+      "evidence": "The Sipsic ceremony has been itching my brain",
+      "confidence": 0.99,
+      "modelName": "Sibsig Ceremony",
+      "catalogueConfidence": 0.869
+    },
+    {
+      "canonicalName": "Weftstalker Ardent",
+      "spokenText": "weft stalker ardent",
+      "role": "main",
+      "startSeconds": 5897.68,
+      "evidence": "um weft stalker ardent okay",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Depthshaker Titan",
+      "spokenText": "depth shaker Titan",
+      "role": "main",
+      "startSeconds": 5939.98,
+      "evidence": "had the depth shaker Titan on it",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caldera Pyremaw",
+      "spokenText": "caldera pyre ma",
+      "role": "main",
+      "startSeconds": 5957.54,
+      "evidence": "caldera pyre ma i've done this one",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Evendo Brushrazer",
+      "spokenText": "avendo brush razor",
+      "role": "main",
+      "startSeconds": 5963.62,
+      "evidence": "people talk about the avendo brush razor",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lord Windgrace",
+      "spokenText": "Windgrace",
+      "role": "incidental",
+      "startSeconds": 5976.08,
+      "evidence": "Tiff's Windgrace list",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Herd Heirloom",
+      "spokenText": "Herd Ierloom",
+      "role": "main",
+      "startSeconds": 5982.22,
+      "evidence": "Herd Ierloom is I think incredible",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ouroboroid",
+      "spokenText": "Auroboroid",
+      "role": "main",
+      "startSeconds": 6011.38,
+      "evidence": "Auroboroid. This is one of the chases",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nylea, God of the Hunt",
+      "spokenText": "Nylea",
+      "role": "incidental",
+      "startSeconds": 6039.1,
+      "evidence": "maybe that Nylea deck",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rocco, Street Chef",
+      "spokenText": "Rocco",
+      "role": "incidental",
+      "startSeconds": 6052.54,
+      "evidence": "I've rebuilt Rocco",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rocco, Street Chef",
+      "spokenText": "Roccoed",
+      "role": "incidental",
+      "startSeconds": 6061.14,
+      "evidence": "I've Roccoed the card",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rocco, Street Chef",
+      "spokenText": "Rocco",
+      "role": "incidental",
+      "startSeconds": 6062.7,
+      "evidence": "cast the Rocco card",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Famished Worldsire",
+      "spokenText": "Famished World Sire",
+      "role": "main",
+      "startSeconds": 6092.14,
+      "evidence": "Famished World Sire",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Summon: Titan",
+      "spokenText": "Summon Titan",
+      "role": "main",
+      "startSeconds": 6139.94,
+      "evidence": "I've used Summon Titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Summon: Titan",
+      "spokenText": "Summon Titan",
+      "role": "main",
+      "startSeconds": 6141.74,
+      "evidence": "uses Summon Titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Summon: Titan",
+      "spokenText": "Summon Titan",
+      "role": "main",
+      "startSeconds": 6147.62,
+      "evidence": "Tith uses Summon Titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Famished Worldsire",
+      "spokenText": "famish World Sire",
+      "role": "incidental",
+      "startSeconds": 6162.2,
+      "evidence": "So if you famish World Sire",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "March of the World Ooze",
+      "spokenText": "March of the World Ooze",
+      "role": "main",
+      "startSeconds": 6193.04,
+      "evidence": "the March of the World Ooze",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nylea, God of the Hunt",
+      "spokenText": "Nylea",
+      "role": "incidental",
+      "startSeconds": 6195.86,
+      "evidence": "I'm using Nylea that gives creatures tramples",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overrun",
+      "spokenText": "overrun",
+      "role": "incidental",
+      "startSeconds": 6209.88,
+      "evidence": "Persistent overrun",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overrun",
+      "spokenText": "overrun",
+      "role": "incidental",
+      "startSeconds": 6210.98,
+      "evidence": "an alternative and persistent overrun",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mardu Siegebreaker",
+      "spokenText": "mardu siege breaker",
+      "role": "main",
+      "startSeconds": 6242.96,
+      "evidence": "brad has used mardu siege breaker",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mimic Vat",
+      "spokenText": "mimic vat",
+      "role": "incidental",
+      "startSeconds": 6261.56,
+      "evidence": "it's got this weird like mimic vat",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Prototype Portal",
+      "spokenText": "prototype portal",
+      "role": "incidental",
+      "startSeconds": 6273.58,
+      "evidence": "Is it prototype portal?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Riptide Gearhulk",
+      "spokenText": "Riptide gear hooks",
+      "role": "main",
+      "startSeconds": 6318.54,
+      "evidence": "Riptide gear hooks. The other one I've seen",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Colossal Grave-Reaver",
+      "spokenText": "colossal grave reaver",
+      "role": "main",
+      "startSeconds": 6356.98,
+      "evidence": "a colossal grave reaver six black and a green",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Steam Vents",
+      "spokenText": "steam vents",
+      "role": "incidental",
+      "startSeconds": 6408.96,
+      "evidence": "version of the steam vents",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mutinous Massacre",
+      "spokenText": "Mutinous Massacre",
+      "role": "main",
+      "startSeconds": 6436.8,
+      "evidence": "a sorcery called Mutinous Massacre",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Insurrection",
+      "spokenText": "insurrect",
+      "role": "incidental",
+      "startSeconds": 6458.94,
+      "evidence": "even if they dodge, you insurrect them",
+      "confidence": 0.86,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Insurrection",
+      "spokenText": "insurrection",
+      "role": "incidental",
+      "startSeconds": 6463.68,
+      "evidence": "a board wipe into an insurrection",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gilanra, Caller of Wirewood",
+      "spokenText": "Galandra",
+      "role": "incidental",
+      "startSeconds": 6472.48,
+      "evidence": "I have this in Smasher and Galandra",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vial Smasher the Fierce",
+      "spokenText": "Smasher",
+      "role": "incidental",
+      "startSeconds": 6472.48,
+      "evidence": "I have this in Smasher and Galandra",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Insurrection",
+      "spokenText": "Insurrection",
+      "role": "incidental",
+      "startSeconds": 6481.36,
+      "evidence": "I actually don't run Insurrection in that deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Brightglass Gearhulk",
+      "spokenText": "bright glass gear hulk",
+      "role": "main",
+      "startSeconds": 6522.78,
+      "evidence": "really kind of into like the bright glass gear hulk",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "New Way Forward",
+      "spokenText": "a new way forward",
+      "role": "main",
+      "startSeconds": 6534.48,
+      "evidence": "I bought a new way forward",
+      "confidence": 1,
+      "modelName": "A New Way Forward",
+      "catalogueConfidence": 0.882
+    },
+    {
+      "canonicalName": "Monument to Endurance",
+      "spokenText": "monument of endurance",
+      "role": "main",
+      "startSeconds": 6557.42,
+      "evidence": "I have seen monument of endurance",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Warring Triad",
+      "spokenText": "the Warring Triad",
+      "role": "main",
+      "startSeconds": 6589.38,
+      "evidence": "I've been using the Warring Triad",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Aetherspark",
+      "spokenText": "Aetherspark",
+      "role": "main",
+      "startSeconds": 6620.46,
+      "evidence": "like the Aetherspark",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ugin, Eye of the Storms",
+      "spokenText": "Ugin Eye of Storms",
+      "role": "main",
+      "startSeconds": 6622.5,
+      "evidence": "Ugin Eye of Storms",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dragonfire Blade",
+      "spokenText": "Dragonfire Blade",
+      "role": "main",
+      "startSeconds": 6628.64,
+      "evidence": "Dragonfire Blade, one mana",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Anguished Unmaking",
+      "spokenText": "Anguished Unmaking",
+      "role": "incidental",
+      "startSeconds": 6671.04,
+      "evidence": "short of Anguished Unmaking and Voidrend",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrend",
+      "role": "incidental",
+      "startSeconds": 6671.04,
+      "evidence": "short of Anguished Unmaking and Voidrend",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Adaptive Omnitool",
+      "spokenText": "Adaptive Omni Tool",
+      "role": "main",
+      "startSeconds": 6679.04,
+      "evidence": "Adaptive Omni Tool is a great card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Stridehangar Automaton",
+      "spokenText": "stride hanger automaton",
+      "role": "main",
+      "startSeconds": 6709.96,
+      "evidence": "stride hanger automaton if you make a token artifact",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod, Flesh Mechanist",
+      "spokenText": "Ashnod",
+      "role": "incidental",
+      "startSeconds": 6719.24,
+      "evidence": "his um Ashnod right he gets a power stone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod, Flesh Mechanist",
+      "spokenText": "Ashnod",
+      "role": "incidental",
+      "startSeconds": 6725.2,
+      "evidence": "to Ashnod the next time",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Aetherspark",
+      "spokenText": "The Aether Spark",
+      "role": "main",
+      "startSeconds": 6727.06,
+      "evidence": "The Aether Spark, I believe I've seen Cameron with it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ugin, Eye of the Storms",
+      "spokenText": "Ugin",
+      "role": "main",
+      "startSeconds": 6768.52,
+      "evidence": "Ugin I think I think Chris owns one",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Midnight Charm",
+      "spokenText": "Midgar City of Mako",
+      "role": "main",
+      "startSeconds": 6782.24,
+      "evidence": "Midgar City of Mako",
+      "confidence": 1,
+      "modelName": "Midgar, City of Mako",
+      "catalogueConfidence": 0.799
+    },
+    {
+      "canonicalName": "Evendo, Waking Haven",
+      "spokenText": "a Vendo",
+      "role": "main",
+      "startSeconds": 6786,
+      "evidence": "I have a deck with a Vendo in it",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Yavimaya, Cradle of Growth",
+      "spokenText": "Yavimaya",
+      "role": "incidental",
+      "startSeconds": 6789.68,
+      "evidence": "things like Yavimaya and then something that untaps forest",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Midnight Charm",
+      "spokenText": "midgar",
+      "role": "main",
+      "startSeconds": 6819.64,
+      "evidence": "yeah midgar i've seen it's a sack",
+      "confidence": 1,
+      "modelName": "Midgar, City of Mako",
+      "catalogueConfidence": 0.799
+    },
+    {
+      "canonicalName": "Command Bridge",
+      "spokenText": "command bridge",
+      "role": "main",
+      "startSeconds": 6835.26,
+      "evidence": "the listener's point about the command bridge",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "City of Brass",
+      "spokenText": "City of Brass",
+      "role": "incidental",
+      "startSeconds": 6861.4,
+      "evidence": "like City of Brass",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Secluded Starforge",
+      "spokenText": "Secluded Starforge",
+      "role": "main",
+      "startSeconds": 6878.34,
+      "evidence": "It's the Secluded Starforge",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Muraganda Raceway",
+      "spokenText": "Merganda Raceway",
+      "role": "main",
+      "startSeconds": 6908.08,
+      "evidence": "Merganda Raceway is that last card out of this",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temple of the False God",
+      "spokenText": "Temple of the False God",
+      "role": "incidental",
+      "startSeconds": 6931.94,
+      "evidence": "It's a little bit like Temple of the False God",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temple of the False God",
+      "spokenText": "Temple of the False God",
+      "role": "incidental",
+      "startSeconds": 6940.24,
+      "evidence": "Temple of the False God for a non-green deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elspeth, Storm Slayer",
+      "spokenText": "elspeth",
+      "role": "incidental",
+      "startSeconds": 6998.46,
+      "evidence": "i bet you got that elspeth",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Puppeteer Clique",
+      "spokenText": "puppeteer clique",
+      "role": "incidental",
+      "startSeconds": 7260.48,
+      "evidence": "i'm so glad i had this fucking card like like puppeteer clique",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [
+    "Adaptive Omnitool",
+    "Ainok Strike Leader",
+    "Aligned Heart",
+    "Avatar's Wrath",
+    "Brightglass Gearhulk",
+    "Caldera Pyremaw",
+    "Champions from Beyond",
+    "Char",
+    "Clarion Conqueror",
+    "Colossal Grave-Reaver",
+    "Command Bridge",
+    "Consult the Star Charts",
+    "Cosmogrand Zenith",
+    "Depthshaker Titan",
+    "Dragonfire Blade",
+    "Elspeth, Storm Slayer",
+    "Evendo Brushrazer",
+    "Evendo, Waking Haven",
+    "Exalted Sunborn",
+    "Famished Worldsire",
+    "Herd Heirloom",
+    "Ironwill Forger",
+    "March of the World Ooze",
+    "Mardu Siegebreaker",
+    "Midnight Charm",
+    "Monument to Endurance",
+    "Muraganda Raceway",
+    "Mutinous Massacre",
+    "New Way Forward",
+    "On Wings of Gold",
+    "Ouroboroid",
+    "Qarsi Revenant",
+    "Relm's Sketching",
+    "Renewed Solidarity",
+    "Riptide Gearhulk",
+    "Roiling Dragonstorm",
+    "Secluded Starforge",
+    "Sibsig Icebreakers",
+    "Smile at Death",
+    "Sothera, the Supervoid",
+    "Spectacular Pileup",
+    "Starfield Shepherd",
+    "Starwinder",
+    "Stridehangar Automaton",
+    "Summon: Titan",
+    "Summon: Yojimbo",
+    "Tempest Technique",
+    "Teval's Judgment",
+    "The Aetherspark",
+    "The Warring Triad",
+    "The Water Crystal",
+    "Thopter Fabricator",
+    "Ugin, Eye of the Storms",
+    "Umbral Collar Zealot",
+    "Unstoppable Plan",
+    "Weftstalker Ardent",
+    "Will of the Abzan",
+    "Will of the Temur"
+  ],
+  "incidentalCards": [
+    "Abdel Adrian, Gorion's Ward",
+    "Amphibian Downpour",
+    "Anguished Unmaking",
+    "Arcane Denial",
+    "Ashling, the Limitless",
+    "Ashnod, Flesh Mechanist",
+    "Blasphemous Act",
+    "Bruna, the Fading Light",
+    "By Invitation Only",
+    "Chaos Warp",
+    "City of Brass",
+    "Coastal Piracy",
+    "Counterspell",
+    "Erebos, God of the Dead",
+    "Gilanra, Caller of Wirewood",
+    "Gilded Lotus",
+    "Goblin Welder",
+    "Heroic Intervention",
+    "Hope Estheim",
+    "Hunter's Insight",
+    "Insurrection",
+    "Jin Sakai, Ghost of Tsushima",
+    "Jirina, Dauntless General",
+    "Kasla, the Broken Halo",
+    "Lightning Greaves",
+    "Linvala, Keeper of Silence",
+    "Lord Windgrace",
+    "Midnight Reaper",
+    "Mimic Vat",
+    "Mizzix of the Izmagnus",
+    "Morophon, the Boundless",
+    "Nylea, God of the Hunt",
+    "Overrun",
+    "Pestilence",
+    "Promise of Loyalty",
+    "Propaganda",
+    "Prototype Portal",
+    "Puppeteer Clique",
+    "Read the Bones",
+    "Rocco, Street Chef",
+    "Seedborn Muse",
+    "Single Combat",
+    "Smothering Tithe",
+    "Smuggler's Copter",
+    "Solemn Simulacrum",
+    "Steam Vents",
+    "Sygg, River Cutthroat",
+    "Temple of the False God",
+    "The Council of Four",
+    "The Wind Crystal",
+    "Troyan, Gutsy Explorer",
+    "Ureni of the Unwritten",
+    "Vial Smasher the Fierce",
+    "Viscera Seer",
+    "Void Rend",
+    "Welcoming Vampire",
+    "Wilderness Reclamation",
+    "Yavimaya, Cradle of Growth"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 38297,
+    "correctedMentions": 7,
+    "unresolvedMentions": [
+      {
+        "canonicalName": "Nidhogg",
+        "spokenText": "night dog",
+        "role": "main",
+        "startSeconds": 5630.7,
+        "evidence": "I have night, uh, night dog",
+        "confidence": 0.93
+      }
+    ]
+  },
+  "validation": {
+    "matchedMainCards": [
+      "Adaptive Omnitool",
+      "Ainok Strike Leader",
+      "Aligned Heart",
+      "Avatar's Wrath",
+      "Brightglass Gearhulk",
+      "Caldera Pyremaw",
+      "Champions from Beyond",
+      "Char",
+      "Clarion Conqueror",
+      "Colossal Grave-Reaver",
+      "Command Bridge",
+      "Consult the Star Charts",
+      "Cosmogrand Zenith",
+      "Depthshaker Titan",
+      "Dragonfire Blade",
+      "Elspeth, Storm Slayer",
+      "Evendo Brushrazer",
+      "Evendo, Waking Haven",
+      "Exalted Sunborn",
+      "Famished Worldsire",
+      "Herd Heirloom",
+      "Ironwill Forger",
+      "March of the World Ooze",
+      "Mardu Siegebreaker",
+      "Midnight Charm",
+      "Monument to Endurance",
+      "Muraganda Raceway",
+      "Mutinous Massacre",
+      "New Way Forward",
+      "On Wings of Gold",
+      "Ouroboroid",
+      "Qarsi Revenant",
+      "Relm's Sketching",
+      "Renewed Solidarity",
+      "Riptide Gearhulk",
+      "Roiling Dragonstorm",
+      "Secluded Starforge",
+      "Sibsig Icebreakers",
+      "Smile at Death",
+      "Sothera, the Supervoid",
+      "Spectacular Pileup",
+      "Starfield Shepherd",
+      "Starwinder",
+      "Stridehangar Automaton",
+      "Summon: Titan",
+      "Summon: Yojimbo",
+      "Tempest Technique",
+      "Teval's Judgment",
+      "The Aetherspark",
+      "The Warring Triad",
+      "The Water Crystal",
+      "Thopter Fabricator",
+      "Ugin, Eye of the Storms",
+      "Umbral Collar Zealot",
+      "Unstoppable Plan",
+      "Weftstalker Ardent",
+      "Will of the Abzan",
+      "Will of the Temur"
+    ],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Abdel Adrian, Gorion's Ward",
+      "Amphibian Downpour",
+      "Anguished Unmaking",
+      "Arcane Denial",
+      "Ashling, the Limitless",
+      "Ashnod, Flesh Mechanist",
+      "Blasphemous Act",
+      "Bruna, the Fading Light",
+      "By Invitation Only",
+      "Chaos Warp",
+      "City of Brass",
+      "Coastal Piracy",
+      "Counterspell",
+      "Erebos, God of the Dead",
+      "Gilanra, Caller of Wirewood",
+      "Gilded Lotus",
+      "Goblin Welder",
+      "Heroic Intervention",
+      "Hope Estheim",
+      "Hunter's Insight",
+      "Insurrection",
+      "Jin Sakai, Ghost of Tsushima",
+      "Jirina, Dauntless General",
+      "Kasla, the Broken Halo",
+      "Lightning Greaves",
+      "Linvala, Keeper of Silence",
+      "Lord Windgrace",
+      "Midnight Reaper",
+      "Mimic Vat",
+      "Mizzix of the Izmagnus",
+      "Morophon, the Boundless",
+      "Nylea, God of the Hunt",
+      "Overrun",
+      "Pestilence",
+      "Promise of Loyalty",
+      "Propaganda",
+      "Prototype Portal",
+      "Puppeteer Clique",
+      "Read the Bones",
+      "Rocco, Street Chef",
+      "Seedborn Muse",
+      "Single Combat",
+      "Smothering Tithe",
+      "Smuggler's Copter",
+      "Solemn Simulacrum",
+      "Steam Vents",
+      "Sygg, River Cutthroat",
+      "Temple of the False God",
+      "The Council of Four",
+      "The Wind Crystal",
+      "Troyan, Gutsy Explorer",
+      "Ureni of the Unwritten",
+      "Vial Smasher the Fierce",
+      "Viscera Seer",
+      "Void Rend",
+      "Welcoming Vampire",
+      "Wilderness Reclamation",
+      "Yavimaya, Cradle of Growth"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

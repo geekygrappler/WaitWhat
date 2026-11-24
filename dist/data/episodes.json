@@ -1,5 +1,17 @@
 [
   {
+    "id": "card-adoption-retrospective",
+    "title": "Card Adoption Retrospective",
+    "published": "2026-11-24T07:29:00.000Z",
+    "duration": 7636,
+    "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/362-Card_Adoption_Retrospective_mixdown.mp3?dest-id=534396",
+    "episodeUrl": "https://legendarycreaturepocast.libsyn.com/card-adoption-retrospective",
+    "artwork": "https://static.libsyn.com/p/assets/d/6/5/e/d65e71d078eec2d25f2e77a3093c12a1/362-Thumbnail_2000x2000.png",
+    "processed": true,
+    "source": "Legendary Creature Podcast RSS",
+    "cueSheet": "./data/card-adoption-retrospective.cues.json"
+  },
+  {
     "id": "the-power-of-sacrifice-graveyard-series",
     "title": "The Power of Sacrifice | Graveyard Series",
     "published": "2026-11-16T06:01:00.000Z",
@@ -216,17 +228,6 @@
     "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/sos99review_mixdown.mp3?dest-id=534396",
     "episodeUrl": "https://legendarycreaturepocast.libsyn.com/secrets-of-strixhaven-cards-for-the-99",
     "artwork": "https://static.libsyn.com/p/assets/6/f/b/6/6fb638cc13f79be9d959afa2a1bf1c87/343_Thumbnail_2000x2000-20260521-a3uw31bgvh.png",
-    "processed": false,
-    "source": "Legendary Creature Podcast RSS"
-  },
-  {
-    "id": "secrets-of-strixhaven-legends-review",
-    "title": "Secrets of Strixhaven | Legends Review",
-    "published": "2026-04-24T05:00:00.000Z",
-    "duration": 10201,
-    "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/342_SOS_Legends_mixdown.mp3?dest-id=534396",
-    "episodeUrl": "https://legendarycreaturepocast.libsyn.com/secrets-of-strixhaven-legends-review",
-    "artwork": "https://static.libsyn.com/p/assets/f/b/8/e/fb8eac77ee8ea5b8d959afa2a1bf1c87/342_Thumbnail_2000x2000.png",
     "processed": false,
     "source": "Legendary Creature Podcast RSS"
   }

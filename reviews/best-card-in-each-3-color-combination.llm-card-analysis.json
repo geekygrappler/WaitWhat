@@ -1,0 +1,3029 @@
+{
+  "model": "gpt-6-astra",
+  "title": "Best Card in Each 3-Color Combination",
+  "chunks": 3,
+  "mentions": [
+    {
+      "canonicalName": "Mountain",
+      "spokenText": "Mountain",
+      "role": "incidental",
+      "startSeconds": 155.92,
+      "evidence": "98 Mountain Cheese decks",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mountain",
+      "spokenText": "Mountains",
+      "role": "incidental",
+      "startSeconds": 167.94,
+      "evidence": "just 98 Mountains",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mountain",
+      "spokenText": "Mountains",
+      "role": "incidental",
+      "startSeconds": 173.82,
+      "evidence": "98 Mountains is kind of funny",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mountain",
+      "spokenText": "mountain",
+      "role": "incidental",
+      "startSeconds": 187.3,
+      "evidence": "non-mountain cards",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Serra Ascendant",
+      "spokenText": "Sarah's sentence",
+      "role": "incidental",
+      "startSeconds": 225.68,
+      "evidence": "they were like Sarah's sentence",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eerie Ultimatum",
+      "spokenText": "eerie ultimatum",
+      "role": "main",
+      "startSeconds": 284.08,
+      "evidence": "we all agree that it's eerie ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Insurrection",
+      "spokenText": "insurrection",
+      "role": "incidental",
+      "startSeconds": 361.42,
+      "evidence": "it's kind of like insurrection",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Necrobloom",
+      "spokenText": "Necroboom",
+      "role": "incidental",
+      "startSeconds": 400.26,
+      "evidence": "I do have a Necroboom deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rise of the Dark Realms",
+      "spokenText": "Rise of the Dark Rhymes",
+      "role": "incidental",
+      "startSeconds": 404.8,
+      "evidence": "and like Rise of the Dark Rhymes",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rise of the Dark Realms",
+      "spokenText": "rise of the dark realms",
+      "role": "incidental",
+      "startSeconds": 431.84,
+      "evidence": "made me hate rise of the dark realms",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eerie Ultimatum",
+      "spokenText": "eerie ultimatum",
+      "role": "main",
+      "startSeconds": 441.58,
+      "evidence": "at least eerie ultimatum it's only your stuff",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rise of the Dark Realms",
+      "spokenText": "rise of the dark realms",
+      "role": "incidental",
+      "startSeconds": 447.68,
+      "evidence": "but rise of the dark realms oh my god",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eerie Ultimatum",
+      "spokenText": "Eury Ultimatum",
+      "role": "main",
+      "startSeconds": 462.1,
+      "evidence": "So, yeah, Eury Ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ruinous Ultimatum",
+      "spokenText": "Ruinous Ultimatum",
+      "role": "main",
+      "startSeconds": 548.66,
+      "evidence": "It's Ruinous Ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Plague Wind",
+      "spokenText": "plague wind",
+      "role": "incidental",
+      "startSeconds": 549.76,
+      "evidence": "this is a mega plague wind",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cyclonic Rift",
+      "spokenText": "rift",
+      "role": "incidental",
+      "startSeconds": 595.28,
+      "evidence": "mardu's like rift",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eerie Ultimatum",
+      "spokenText": "eerie ultimatum",
+      "role": "incidental",
+      "startSeconds": 599.44,
+      "evidence": "like for eerie ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inevitable Defeat",
+      "spokenText": "Inevitable Defeat",
+      "role": "incidental",
+      "startSeconds": 674.82,
+      "evidence": "have you all been using Inevitable Defeat as well?",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inevitable Defeat",
+      "spokenText": "Inevitable Defeat",
+      "role": "incidental",
+      "startSeconds": 684.52,
+      "evidence": "Inevitable Defeat",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Anguished Unmaking",
+      "spokenText": "anguished unmaking",
+      "role": "incidental",
+      "startSeconds": 704.1,
+      "evidence": "or like anguished unmaking at three mana",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "void rend",
+      "role": "incidental",
+      "startSeconds": 704.1,
+      "evidence": "don't even play like void rend",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "void rend",
+      "role": "incidental",
+      "startSeconds": 715.28,
+      "evidence": "we got void rend",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Crackling Doom",
+      "spokenText": "crackling doom",
+      "role": "main",
+      "startSeconds": 723.14,
+      "evidence": "be crackling doom actually",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Soul Shatter",
+      "spokenText": "soul shatter",
+      "role": "incidental",
+      "startSeconds": 723.14,
+      "evidence": "which is just soul shatter",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Soul Shatter",
+      "spokenText": "soul shatter",
+      "role": "incidental",
+      "startSeconds": 728.82,
+      "evidence": "it's basically soul shatter",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ruinous Ultimatum",
+      "spokenText": "ruinous ultimatum",
+      "role": "main",
+      "startSeconds": 746.94,
+      "evidence": "was it pretty straightforward ruinous ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "All-Out Assault",
+      "spokenText": "All Out Assault",
+      "role": "main",
+      "startSeconds": 753.14,
+      "evidence": "I do think All Out Assault is pretty good",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ruinous Ultimatum",
+      "spokenText": "Ruiners ultimately",
+      "role": "main",
+      "startSeconds": 765.98,
+      "evidence": "Ruiners ultimately just put in any deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Crackling Doom",
+      "spokenText": "Crackling Doom",
+      "role": "main",
+      "startSeconds": 767.48,
+      "evidence": "Crackling Doom you can put in any deck",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mardu Siegebreaker",
+      "spokenText": "Mardu's Seach Breaker",
+      "role": "main",
+      "startSeconds": 774.22,
+      "evidence": "Mardu's Seach Breaker is fun",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ruinous Ultimatum",
+      "spokenText": "Runer's Ultimatum",
+      "role": "incidental",
+      "startSeconds": 809.84,
+      "evidence": "Runer's Ultimatum is just absurd",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Solemn Simulacrum",
+      "spokenText": "Solim",
+      "role": "incidental",
+      "startSeconds": 817.86,
+      "evidence": "even putting a Solim in there",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "Immersion ultimatum",
+      "role": "main",
+      "startSeconds": 880.6,
+      "evidence": "Immersion ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "Immersion ultimatum",
+      "role": "main",
+      "startSeconds": 887.84,
+      "evidence": "Immersion ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "emergent ultimatum",
+      "role": "main",
+      "startSeconds": 905.56,
+      "evidence": "exile or emergent ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gifts Ungiven",
+      "spokenText": "gifts un given",
+      "role": "incidental",
+      "startSeconds": 905.56,
+      "evidence": "it's kind of like was like gifts un given",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "emergent",
+      "role": "main",
+      "startSeconds": 920.08,
+      "evidence": "you just say like oh emergent",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omniscience",
+      "spokenText": "omniscience",
+      "role": "incidental",
+      "startSeconds": 944.38,
+      "evidence": "something like an omniscience that would also win",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "emerge in ultimatum",
+      "role": "main",
+      "startSeconds": 949.62,
+      "evidence": "if you emerge in ultimatum for value",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "immersion ultimatum",
+      "role": "main",
+      "startSeconds": 962.9,
+      "evidence": "cast immersion ultimatum they win the game",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omniscience",
+      "spokenText": "omniscience",
+      "role": "incidental",
+      "startSeconds": 990.56,
+      "evidence": "i get omniscience and extra turn spell",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doubling Season",
+      "spokenText": "doubling season",
+      "role": "incidental",
+      "startSeconds": 995.46,
+      "evidence": "planeswalker doubling season ultimate",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vorinclex, Monstrous Raider",
+      "spokenText": "varenkax",
+      "role": "incidental",
+      "startSeconds": 995.46,
+      "evidence": "varenkax planeswalker ultimate right away",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "emergent ultimatum",
+      "role": "main",
+      "startSeconds": 1003.44,
+      "evidence": "i do think emergent ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Villainous Wealth",
+      "spokenText": "Villainous Wealth",
+      "role": "main",
+      "startSeconds": 1047.6,
+      "evidence": "the best way to have fun is to play Villainous Wealth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Damia, Sage of Stone",
+      "spokenText": "Damia",
+      "role": "incidental",
+      "startSeconds": 1056.1,
+      "evidence": "you only had Damia and a few other",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gray Ogre",
+      "spokenText": "Gray Ogre",
+      "role": "incidental",
+      "startSeconds": 1059.06,
+      "evidence": "essentially had to have Gray Ogre",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Villainous Wealth",
+      "spokenText": "Villainous",
+      "role": "main",
+      "startSeconds": 1076.62,
+      "evidence": "if I'm in Saltite, I have Villainous",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Outrageous Robbery",
+      "spokenText": "outrageous like robbery",
+      "role": "incidental",
+      "startSeconds": 1078.88,
+      "evidence": "outrageous like robbery or whatever",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Villainous Wealth",
+      "spokenText": "Villainous Wealth",
+      "role": "main",
+      "startSeconds": 1085.86,
+      "evidence": "Villainous Wealth is just so much fun",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Villainous Wealth",
+      "spokenText": "Illinous Wealth",
+      "role": "main",
+      "startSeconds": 1109.76,
+      "evidence": "I love Illinous Wealth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genesis Wave",
+      "spokenText": "Genesis way",
+      "role": "incidental",
+      "startSeconds": 1111.76,
+      "evidence": "it's like a Genesis way",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Villainous Wealth",
+      "spokenText": "Vinylous Wealth",
+      "role": "main",
+      "startSeconds": 1142.52,
+      "evidence": "do you Vinylous Wealth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Krenko",
+      "role": "incidental",
+      "startSeconds": 1151.28,
+      "evidence": "about Krenko out",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genesis Wave",
+      "spokenText": "Genesis Wave",
+      "role": "incidental",
+      "startSeconds": 1168.82,
+      "evidence": "the thing is Genesis Wave",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flotsam // Jetsam",
+      "spokenText": "Floxum and Zetsum",
+      "role": "main",
+      "startSeconds": 1217.88,
+      "evidence": "Floxum and Zetsum was on my list as well",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "Emerging Ultimatum",
+      "role": "incidental",
+      "startSeconds": 1220.44,
+      "evidence": "but Emerging Ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flotsam // Jetsam",
+      "spokenText": "Floxum",
+      "role": "main",
+      "startSeconds": 1225.76,
+      "evidence": "Floxum's my favorite of them",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "Bird and All of the Manum",
+      "role": "incidental",
+      "startSeconds": 1235.72,
+      "evidence": "Bird and All of the Manum now",
+      "confidence": 0.73,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Villainous Wealth",
+      "spokenText": "Villain as well",
+      "role": "incidental",
+      "startSeconds": 1236.94,
+      "evidence": "Or Villain as well",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ruinous Ultimatum",
+      "spokenText": "Ruinous Ultimatum",
+      "role": "incidental",
+      "startSeconds": 1257.96,
+      "evidence": "Ruinous Ultimatum fills your raps",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ruinous Ultimatum",
+      "spokenText": "Ruinous Ultimatum",
+      "role": "incidental",
+      "startSeconds": 1260,
+      "evidence": "I'm putting Ruinous Ultimatum in every single Mardu",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flotsam // Jetsam",
+      "spokenText": "Flotsam and Jetsam",
+      "role": "main",
+      "startSeconds": 1271.98,
+      "evidence": "My pick and the actual best Saltai card is a 25 cent uncommon in Flotsam and Jetsam",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flotsam // Jetsam",
+      "spokenText": "Flotsam",
+      "role": "main",
+      "startSeconds": 1290.84,
+      "evidence": "The first part Flotsam kind of sucks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flotsam // Jetsam",
+      "spokenText": "Jetsam",
+      "role": "main",
+      "startSeconds": 1295.64,
+      "evidence": "The good part is Jetsam",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "a margin ultimatum",
+      "role": "incidental",
+      "startSeconds": 1321.76,
+      "evidence": "it is true that a margin ultimatum",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flotsam // Jetsam",
+      "spokenText": "flotsam and jetsam",
+      "role": "main",
+      "startSeconds": 1329.7,
+      "evidence": "more likely to have a flotsam and jetsam",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emergent Ultimatum",
+      "spokenText": "emergent ultimatum",
+      "role": "incidental",
+      "startSeconds": 1335.04,
+      "evidence": "than an emergent ultimatum in my deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flotsam // Jetsam",
+      "spokenText": "jetsam",
+      "role": "main",
+      "startSeconds": 1339.14,
+      "evidence": "a time where I cast jetsam",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Villainous Wealth",
+      "spokenText": "Villainous Wolf",
+      "role": "incidental",
+      "startSeconds": 1383.04,
+      "evidence": "If I'm playing Villainous Wolf",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flotsam // Jetsam",
+      "spokenText": "Floods",
+      "role": "main",
+      "startSeconds": 1391.82,
+      "evidence": "play Floods",
+      "confidence": 0.83,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inspired Ultimatum",
+      "spokenText": "just guy ultimatum",
+      "role": "incidental",
+      "startSeconds": 1419.7,
+      "evidence": "it's not just guy ultimatum",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "whirlwind of thought",
+      "role": "main",
+      "startSeconds": 1431.52,
+      "evidence": "we got a whirlwind of thought",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Jeskai Ascendancy",
+      "role": "main",
+      "startSeconds": 1460.66,
+      "evidence": "We had Jeskai Ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Jeskai Ascendancy",
+      "role": "main",
+      "startSeconds": 1461.92,
+      "evidence": "what's Jeskai Ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Jeskai Ascendancy",
+      "role": "main",
+      "startSeconds": 1466.24,
+      "evidence": "Jeskai Ascendancy is one of my favorite cards",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Jeskai Ascendancy",
+      "role": "main",
+      "startSeconds": 1547.58,
+      "evidence": "which are Jeskai Ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "where when I thought",
+      "role": "main",
+      "startSeconds": 1547.58,
+      "evidence": "Jeskai Ascendancy where when I thought",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Jeskai Ascendancy",
+      "role": "main",
+      "startSeconds": 1551.2,
+      "evidence": "the reason I went with Jeskai Ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Jeskai Ascendancy",
+      "role": "main",
+      "startSeconds": 1559.74,
+      "evidence": "Jeskai Ascendancy actually",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "whirlwind of thought",
+      "role": "main",
+      "startSeconds": 1561.7,
+      "evidence": "compared to whirlwind of thought",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "whirlwind of thoughts",
+      "role": "main",
+      "startSeconds": 1563.74,
+      "evidence": "a little bit low on whirlwind of thoughts",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "anthropological mission",
+      "role": "incidental",
+      "startSeconds": 1567.78,
+      "evidence": "power crept in star trek by anthropological mission",
+      "confidence": 0.85,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "whirlwind of thought",
+      "role": "main",
+      "startSeconds": 1567.78,
+      "evidence": "whirlwind of thought just got power crept",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "whirlwind of thoughts",
+      "role": "main",
+      "startSeconds": 1578.8,
+      "evidence": "whirlwind of thoughts actually trending down",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "whirlwind of thought",
+      "role": "main",
+      "startSeconds": 1587.6,
+      "evidence": "whirlwind of thought what's your",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "World Wind of Thought",
+      "role": "main",
+      "startSeconds": 1601.84,
+      "evidence": "World Wind of Thought does that",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Just Guy Ascendancy",
+      "role": "main",
+      "startSeconds": 1624.56,
+      "evidence": "whereas the Just Guy Ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Just Guy Ascendancy",
+      "role": "main",
+      "startSeconds": 1630.62,
+      "evidence": "make a Just Guy Ascendancy really good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Birds of Paradise",
+      "spokenText": "birds of paradise",
+      "role": "incidental",
+      "startSeconds": 1654.46,
+      "evidence": "not like birds of paradise",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fatestitcher",
+      "spokenText": "fake stitchers",
+      "role": "incidental",
+      "startSeconds": 1658.66,
+      "evidence": "play like fake stitchers and untappers",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "whirlwind of thought",
+      "role": "main",
+      "startSeconds": 1662.8,
+      "evidence": "i definitely agree that whirlwind of thought goes",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "whirlwind of thought",
+      "role": "main",
+      "startSeconds": 1666.26,
+      "evidence": "whirlwind of thought phil triggers off any non-creature spells",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "Anthropological Mission",
+      "role": "incidental",
+      "startSeconds": 1677.32,
+      "evidence": "Anthropological Mission, you probably just play both",
+      "confidence": 0.85,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Whirlwind of Thought",
+      "spokenText": "Whirlwind of Thought",
+      "role": "main",
+      "startSeconds": 1680.62,
+      "evidence": "if you have a deck with Whirlwind of Thought",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "Anthropological Mission",
+      "role": "incidental",
+      "startSeconds": 1683.3,
+      "evidence": "add in Anthropological Mission 2",
+      "confidence": 0.85,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Just get Ascendancy",
+      "role": "main",
+      "startSeconds": 1691.96,
+      "evidence": "Just get Ascendancy sweet, though",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Just get Ascendancy",
+      "role": "main",
+      "startSeconds": 1694.06,
+      "evidence": "Just get Ascendancy so cool",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temur Ascendancy",
+      "spokenText": "Teamer Ascendancy",
+      "role": "main",
+      "startSeconds": 1722.04,
+      "evidence": "one card, which is Teamer Ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genesis Ultimatum",
+      "spokenText": "Genesis Ultimatum",
+      "role": "main",
+      "startSeconds": 1735.62,
+      "evidence": "so I got Genesis Ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Maelstrom Wanderer",
+      "spokenText": "Mertzomondra",
+      "role": "incidental",
+      "startSeconds": 1762.58,
+      "evidence": "like Omnath and Mertzomondra",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of the Roil",
+      "spokenText": "Omnath",
+      "role": "incidental",
+      "startSeconds": 1762.58,
+      "evidence": "generic ramp decks like Omnath",
+      "confidence": 0.59,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temur Ascendancy",
+      "spokenText": "Timo Ascendancy",
+      "role": "main",
+      "startSeconds": 1773.98,
+      "evidence": "got to admit that Timo Ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genesis Ultimatum",
+      "spokenText": "the Ultimatum",
+      "role": "main",
+      "startSeconds": 1785.22,
+      "evidence": "Not as fun as the Ultimatum",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Deep Spawn",
+      "spokenText": "Deep Space Nine",
+      "role": "incidental",
+      "startSeconds": 1789.42,
+      "evidence": "just bad Deep Space Nine now",
+      "confidence": 0.85,
+      "modelName": "Deep Space Nine",
+      "catalogueConfidence": 0.9
+    },
+    {
+      "canonicalName": "Genesis Ultimatum",
+      "spokenText": "Genesis Ultimatum",
+      "role": "main",
+      "startSeconds": 1789.42,
+      "evidence": "Genesis Ultimatum is just bad Deep Space Nine",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Deep Spawn",
+      "spokenText": "deep space",
+      "role": "incidental",
+      "startSeconds": 1792.38,
+      "evidence": "now you can use deep space",
+      "confidence": 0.83,
+      "modelName": "Deep Space Nine",
+      "catalogueConfidence": 0.9
+    },
+    {
+      "canonicalName": "Genesis Wave",
+      "spokenText": "Genesis wave",
+      "role": "incidental",
+      "startSeconds": 1801.14,
+      "evidence": "Genesis wave when x equals 5",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genesis Wave",
+      "spokenText": "Genesis wave",
+      "role": "incidental",
+      "startSeconds": 1804.9,
+      "evidence": "and Genesis wave",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genesis Wave",
+      "spokenText": "Genesis wave",
+      "role": "incidental",
+      "startSeconds": 1813.5,
+      "evidence": "but I think Genesis wave might be better",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temur Ascendancy",
+      "spokenText": "Team or Ascendancy",
+      "role": "main",
+      "startSeconds": 1831.96,
+      "evidence": "Team or Ascendancy?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temur Ascendancy",
+      "spokenText": "Team or Ascendancy",
+      "role": "main",
+      "startSeconds": 1833.06,
+      "evidence": "What is Team or Ascendancy, Tomer?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hit // Run",
+      "spokenText": "hit it",
+      "role": "incidental",
+      "startSeconds": 1870.66,
+      "evidence": "I think it's better than hit it",
+      "confidence": 0.65,
+      "modelName": "Hit It!",
+      "catalogueConfidence": 0.848
+    },
+    {
+      "canonicalName": "Temur Ascendancy",
+      "spokenText": "Teamer Ascendancy",
+      "role": "main",
+      "startSeconds": 1872.8,
+      "evidence": "The only problem with Teamer Ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temur Ascendancy",
+      "spokenText": "Teamer Ascendancy",
+      "role": "main",
+      "startSeconds": 1877.96,
+      "evidence": "Teamer Ascendancy is the strongest mass haste enchantment",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genesis Ultimatum",
+      "spokenText": "Genesis Ultimatum",
+      "role": "incidental",
+      "startSeconds": 1894.7,
+      "evidence": "I almost thought about Genesis Ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temur Ascendancy",
+      "spokenText": "the Ascendancy",
+      "role": "main",
+      "startSeconds": 1901.36,
+      "evidence": "I just didn't think of the Ascendancy",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Maelstrom Wanderer",
+      "spokenText": "Maelstrom Wanderer",
+      "role": "incidental",
+      "startSeconds": 1908.9,
+      "evidence": "Maelstrom Wanderer which gives haste",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Maelstrom Wanderer",
+      "spokenText": "Maelstrom Wanderer",
+      "role": "incidental",
+      "startSeconds": 1913.12,
+      "evidence": "into Maelstrom Wanderer and big payoffs",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temur Ascendancy",
+      "spokenText": "the Senancy",
+      "role": "main",
+      "startSeconds": 1918.82,
+      "evidence": "the Senancy is way better obviously",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Maelstrom Wanderer",
+      "spokenText": "Maelstrom Wanderer",
+      "role": "incidental",
+      "startSeconds": 1923.26,
+      "evidence": "I was expecting Maelstrom Wanderer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Maelstrom Wanderer",
+      "spokenText": "Maelstrom Wanderer",
+      "role": "incidental",
+      "startSeconds": 1925.08,
+      "evidence": "I know you love Maelstrom Wanderer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hit // Run",
+      "spokenText": "Hit It",
+      "role": "incidental",
+      "startSeconds": 1935.32,
+      "evidence": "I might switch it out for Hit It",
+      "confidence": 0.65,
+      "modelName": "Hit It!",
+      "catalogueConfidence": 0.848
+    },
+    {
+      "canonicalName": "Hit // Run",
+      "spokenText": "Hit It",
+      "role": "incidental",
+      "startSeconds": 1939.7,
+      "evidence": "I ordered some Hit It",
+      "confidence": 0.65,
+      "modelName": "Hit It!",
+      "catalogueConfidence": 0.848
+    },
+    {
+      "canonicalName": "Bant Charm",
+      "spokenText": "Bant charm",
+      "role": "main",
+      "startSeconds": 1979.2,
+      "evidence": "Bant charm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bant Charm",
+      "spokenText": "Bancharm",
+      "role": "main",
+      "startSeconds": 2034.7,
+      "evidence": "Bancharm was like one of the premier ways",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Generous Gift",
+      "spokenText": "generous gift",
+      "role": "incidental",
+      "startSeconds": 2045.86,
+      "evidence": "saying the best white card is generous gift",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Endless Detour",
+      "spokenText": "endless detour",
+      "role": "incidental",
+      "startSeconds": 2061.48,
+      "evidence": "endless detour, but",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bant Charm",
+      "spokenText": "Vant Charm",
+      "role": "main",
+      "startSeconds": 2063.32,
+      "evidence": "I think Vant Charm is much better",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Generous Gift",
+      "spokenText": "generous gift",
+      "role": "incidental",
+      "startSeconds": 2068.78,
+      "evidence": "generous gift versus smothering time",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering time",
+      "role": "incidental",
+      "startSeconds": 2068.78,
+      "evidence": "generous gift versus smothering time",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Generous Gift",
+      "spokenText": "Generous gift",
+      "role": "incidental",
+      "startSeconds": 2073.04,
+      "evidence": "Generous gift or smothering time?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering time",
+      "role": "incidental",
+      "startSeconds": 2073.04,
+      "evidence": "Generous gift or smothering time?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "Smothering Tithe",
+      "role": "incidental",
+      "startSeconds": 2088.84,
+      "evidence": "but Smothering Tithe, look at that",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "Smothering Tithe",
+      "role": "incidental",
+      "startSeconds": 2093.24,
+      "evidence": "we're not comparing Smothering Tithe here",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "Smothering Tithe",
+      "role": "incidental",
+      "startSeconds": 2097.94,
+      "evidence": "it's basically Bant Smothering Tithe",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bant Charm",
+      "spokenText": "Bant Charm",
+      "role": "main",
+      "startSeconds": 2102.54,
+      "evidence": "Bant Charm is very good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wargate",
+      "spokenText": "Wargate",
+      "role": "main",
+      "startSeconds": 2124.56,
+      "evidence": "Wargate",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chord of Calling",
+      "spokenText": "quarter calling",
+      "role": "incidental",
+      "startSeconds": 2134.42,
+      "evidence": "a quarter calling style effect",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Green Sun's Zenith",
+      "spokenText": "green sun zenith",
+      "role": "incidental",
+      "startSeconds": 2134.42,
+      "evidence": "a green sun zenith style effect",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gaea's Cradle",
+      "spokenText": "Gaius Cradle",
+      "role": "incidental",
+      "startSeconds": 2144.88,
+      "evidence": "This gets your Gaius Cradle",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Craterhoof Behemoth",
+      "spokenText": "Crater Hoof Behemoth",
+      "role": "incidental",
+      "startSeconds": 2150.42,
+      "evidence": "and then your Crater Hoof Behemoth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eternal Witness",
+      "spokenText": "Eternal Witness",
+      "role": "incidental",
+      "startSeconds": 2150.42,
+      "evidence": "Eternal Witness and then Solemn Simulacrum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rampaging Baloths",
+      "spokenText": "Rampaging Bailoss",
+      "role": "incidental",
+      "startSeconds": 2150.42,
+      "evidence": "and then your Rampaging Bailoss",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Solemn Simulacrum",
+      "spokenText": "Solemn Simulacrum",
+      "role": "incidental",
+      "startSeconds": 2150.42,
+      "evidence": "and then Solemn Simulacrum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wargate",
+      "spokenText": "Wargate",
+      "role": "main",
+      "startSeconds": 2171.78,
+      "evidence": "what do you guys think of Wargate?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archdruid's Charm",
+      "spokenText": "Archer's Charm",
+      "role": "incidental",
+      "startSeconds": 2177.3,
+      "evidence": "I guess Archer's Charm",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archdruid's Charm",
+      "spokenText": "Archer's Charm",
+      "role": "incidental",
+      "startSeconds": 2179.7,
+      "evidence": "Archer's Charm does something similar",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archdruid's Charm",
+      "spokenText": "Archer's Charm",
+      "role": "incidental",
+      "startSeconds": 2187.36,
+      "evidence": "I believe Archer's Charm only puts it in your hand",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wargate",
+      "spokenText": "war gate",
+      "role": "main",
+      "startSeconds": 2196.86,
+      "evidence": "Man, I gotta get a war gate",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sen Triplets",
+      "spokenText": "Centriplets",
+      "role": "incidental",
+      "startSeconds": 2247.12,
+      "evidence": "twice as much as Centriplets",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wargate",
+      "spokenText": "Wargate",
+      "role": "main",
+      "startSeconds": 2249.52,
+      "evidence": "Wargate foil is incredibly",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wargate",
+      "spokenText": "wargates",
+      "role": "main",
+      "startSeconds": 2260.92,
+      "evidence": "his abundance of foil wargates",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chulane, Teller of Tales",
+      "spokenText": "Tulane Teller of Tales",
+      "role": "main",
+      "startSeconds": 2283.84,
+      "evidence": "It's Tulane Teller of Tales",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "Corvold",
+      "role": "incidental",
+      "startSeconds": 2308.08,
+      "evidence": "Kind of like it's brother Corvold",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chulane, Teller of Tales",
+      "spokenText": "Chulain",
+      "role": "main",
+      "startSeconds": 2364.5,
+      "evidence": "you play Chulain in like the mid to late game",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chulane, Teller of Tales",
+      "spokenText": "two lane",
+      "role": "main",
+      "startSeconds": 2384.3,
+      "evidence": "two lane draws the cards",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wargate",
+      "spokenText": "Wargate",
+      "role": "main",
+      "startSeconds": 2385.5,
+      "evidence": "Wargate finds what you need",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bant Charm",
+      "spokenText": "pant charm",
+      "role": "main",
+      "startSeconds": 2386.8,
+      "evidence": "a pant charm kills stuff",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bant Charm",
+      "spokenText": "pant charm",
+      "role": "main",
+      "startSeconds": 2391.5,
+      "evidence": "pant charm locks in",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrend",
+      "role": "main",
+      "startSeconds": 2423.9,
+      "evidence": "Both met with a removal spell in Voidrend",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Void Ren",
+      "role": "main",
+      "startSeconds": 2433.54,
+      "evidence": "Let's do Void Ren first",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Void Ren",
+      "role": "main",
+      "startSeconds": 2435.78,
+      "evidence": "Void Ren, Crim, you love the removal spells",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bant Charm",
+      "spokenText": "Bant Charm",
+      "role": "incidental",
+      "startSeconds": 2438.92,
+      "evidence": "what makes it better than Bant Charm?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Beast Within",
+      "spokenText": "beast within",
+      "role": "incidental",
+      "startSeconds": 2460.66,
+      "evidence": "beast within can hit lands",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Generous Gift",
+      "spokenText": "generous gift",
+      "role": "incidental",
+      "startSeconds": 2460.66,
+      "evidence": "i play generous gift",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Beast Within",
+      "spokenText": "beast within",
+      "role": "incidental",
+      "startSeconds": 2472.48,
+      "evidence": "hit a land with beast within",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "void men",
+      "role": "main",
+      "startSeconds": 2476.8,
+      "evidence": "i will actually play void men in my deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrend",
+      "role": "main",
+      "startSeconds": 2489.3,
+      "evidence": "Voidrend is actually a very good removal spell",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrend",
+      "role": "main",
+      "startSeconds": 2502.5,
+      "evidence": "I have thoughts on Voidrend afterwards",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Y'shtola",
+      "role": "main",
+      "startSeconds": 2504.9,
+      "evidence": "the one that I picked is Y'shtola",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Y'shtola Night Bless",
+      "role": "main",
+      "startSeconds": 2513.76,
+      "evidence": "Y'shtola Night Bless, she's called",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "yashola",
+      "role": "main",
+      "startSeconds": 2538.16,
+      "evidence": "yashola slides into the 99 of all of those",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fierce Guardianship",
+      "spokenText": "fierce guardianship",
+      "role": "incidental",
+      "startSeconds": 2578.18,
+      "evidence": "good spells you know like fierce guardianship",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "void round",
+      "role": "main",
+      "startSeconds": 2661.78,
+      "evidence": "before we talk about void round",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Marneus Calgar",
+      "spokenText": "manius card",
+      "role": "main",
+      "startSeconds": 2668.5,
+      "evidence": "it's manius card i know i played as a commander",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod's Altar",
+      "spokenText": "ashness altar",
+      "role": "incidental",
+      "startSeconds": 2688.56,
+      "evidence": "if you have a ashness altar you just win",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza, Chief Artificer",
+      "spokenText": "ursa",
+      "role": "incidental",
+      "startSeconds": 2706.66,
+      "evidence": "for example in ... ursa ... makes a token",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sai, Master Thopterist",
+      "spokenText": "sai",
+      "role": "incidental",
+      "startSeconds": 2716.44,
+      "evidence": "stuff like sai and stuff for thopters",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Void Rite",
+      "role": "main",
+      "startSeconds": 2749.26,
+      "evidence": "play Void Rite in basically any Esper deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "you stole",
+      "role": "incidental",
+      "startSeconds": 2753.48,
+      "evidence": "The other cards, you stole, you can play in a lot of decks",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Marneus Calgar",
+      "spokenText": "Kelgar",
+      "role": "incidental",
+      "startSeconds": 2756.48,
+      "evidence": "Kelgar, you can play in quite a few decks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "you stole",
+      "role": "incidental",
+      "startSeconds": 2756.48,
+      "evidence": "probably not as many as you stole",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrend",
+      "role": "main",
+      "startSeconds": 2763.02,
+      "evidence": "about Voidrend",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Beast Within",
+      "spokenText": "Beast Withins",
+      "role": "incidental",
+      "startSeconds": 2764.72,
+      "evidence": "You believe in Beast Withins",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrend",
+      "role": "main",
+      "startSeconds": 2766.34,
+      "evidence": "Do you not like Voidrend?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Generous Gift",
+      "spokenText": "Generous Gift",
+      "role": "incidental",
+      "startSeconds": 2789.78,
+      "evidence": "Like Generous Gift is like",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Generous Gift",
+      "spokenText": "Generous Gift",
+      "role": "incidental",
+      "startSeconds": 2791.28,
+      "evidence": "I'm already looking at Generous Gift",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Generous Gift",
+      "spokenText": "Generous Gift",
+      "role": "incidental",
+      "startSeconds": 2796.46,
+      "evidence": "I stopped running Generous Gift altogether",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Soul Shatter",
+      "spokenText": "Soul Shatter",
+      "role": "incidental",
+      "startSeconds": 2810.88,
+      "evidence": "we mentioned Soul Shatter recently",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Soul Shatter",
+      "spokenText": "Soul Shatter",
+      "role": "incidental",
+      "startSeconds": 2814.46,
+      "evidence": "Soul Shatter is just very, very good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Crackling Doom",
+      "spokenText": "Crackling Doom",
+      "role": "incidental",
+      "startSeconds": 2817.4,
+      "evidence": "or, like, Crackling Doom",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "void run",
+      "role": "main",
+      "startSeconds": 2818.36,
+      "evidence": "prefer those type of cards over like a void run",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unexplained Absence",
+      "spokenText": "the unexplained",
+      "role": "incidental",
+      "startSeconds": 2824.12,
+      "evidence": "for example running the unexplained",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unexpectedly Absent",
+      "spokenText": "unexpectedly absent",
+      "role": "incidental",
+      "startSeconds": 2830.24,
+      "evidence": "unexpectedly absent or whatever",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrend",
+      "role": "main",
+      "startSeconds": 2875.48,
+      "evidence": "But I still think Voidrend",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrat",
+      "role": "main",
+      "startSeconds": 2888.28,
+      "evidence": "I think I still run Voidrat personally",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Generous Gift",
+      "spokenText": "Genescript",
+      "role": "incidental",
+      "startSeconds": 2894.44,
+      "evidence": "I don't run Genescript anymore",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrend",
+      "role": "main",
+      "startSeconds": 2919.26,
+      "evidence": "But Voidrend is just too",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Void Rend",
+      "spokenText": "Voidrend",
+      "role": "main",
+      "startSeconds": 2927.54,
+      "evidence": "I just play all those cards with Voidrend",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cruel Ultimatum",
+      "spokenText": "Cruel Ultimatum",
+      "role": "main",
+      "startSeconds": 2966.04,
+      "evidence": "Krim's card is Cruel Ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kafka Court Mages",
+      "role": "main",
+      "startSeconds": 2968.68,
+      "evidence": "We have two Kafka Court Mages",
+      "confidence": 1,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Nicol Bolas, God-Pharaoh",
+      "spokenText": "Nicole Bolas God Pharaoh",
+      "role": "main",
+      "startSeconds": 2968.68,
+      "evidence": "one Nicole Bolas God Pharaoh from me",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cruel Ultimatum",
+      "spokenText": "Cruel Ultimatum",
+      "role": "main",
+      "startSeconds": 2975.38,
+      "evidence": "What made you pick Cruel Ultimatum?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cruel Ultimatum",
+      "spokenText": "cruel ultimatum",
+      "role": "main",
+      "startSeconds": 3025.82,
+      "evidence": "They're getting the cruel ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cruel Ultimatum",
+      "spokenText": "crew ultimatum",
+      "role": "main",
+      "startSeconds": 3070.28,
+      "evidence": "there could be a really cool crew ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Zevlor, Elturel Exile",
+      "spokenText": "Zevalor",
+      "role": "incidental",
+      "startSeconds": 3089.18,
+      "evidence": "Good in Zevalor, I bet",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Zevlor, Elturel Exile",
+      "spokenText": "Zevalor",
+      "role": "incidental",
+      "startSeconds": 3090.62,
+      "evidence": "Does it work with Zevalor?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Zevlor, Elturel Exile",
+      "spokenText": "Zevalor",
+      "role": "incidental",
+      "startSeconds": 3091.88,
+      "evidence": "It's good in Zevalor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Reliquary Tower",
+      "spokenText": "reliquary tower",
+      "role": "incidental",
+      "startSeconds": 3120.34,
+      "evidence": "or a reliquary tower",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thought Vessel",
+      "spokenText": "thought whatever thingy",
+      "role": "incidental",
+      "startSeconds": 3120.34,
+      "evidence": "a thought whatever thingy out or a reliquary tower",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cruel Ultimatum",
+      "spokenText": "Cruel ultimatum",
+      "role": "main",
+      "startSeconds": 3143.88,
+      "evidence": "Cruel ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nicol Bolas, God-Pharaoh",
+      "spokenText": "Bolas",
+      "role": "incidental",
+      "startSeconds": 3158.66,
+      "evidence": "Not even Bolas",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nicol Bolas, God-Pharaoh",
+      "spokenText": "Nicobolas, God Pharaoh",
+      "role": "main",
+      "startSeconds": 3172.68,
+      "evidence": "Nicobolas, God Pharaoh",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nicol Bolas, God-Pharaoh",
+      "spokenText": "God Pharaoh",
+      "role": "main",
+      "startSeconds": 3174.76,
+      "evidence": "Oh, God Pharaoh's good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nicol Bolas, God-Pharaoh",
+      "spokenText": "God Pharaoh",
+      "role": "main",
+      "startSeconds": 3176.08,
+      "evidence": "And God Pharaoh, plus two",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Etali, Primal Storm",
+      "spokenText": "a tally",
+      "role": "incidental",
+      "startSeconds": 3199.7,
+      "evidence": "a one shot, one opponent, a tally trigger",
+      "confidence": 0.92,
+      "modelName": "Etali, Primal Conqueror",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Ruinous Ultimatum",
+      "spokenText": "ruinous ultimatum",
+      "role": "incidental",
+      "startSeconds": 3212.36,
+      "evidence": "the ultimate, it's kind of like a ruinous ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eerie Ultimatum",
+      "spokenText": "Eerie Ultimatum",
+      "role": "incidental",
+      "startSeconds": 3220.88,
+      "evidence": "the obvious one, like Eerie Ultimatum was",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefka Court Mage",
+      "role": "main",
+      "startSeconds": 3237.3,
+      "evidence": "Tell us about Kefka Court Mage",
+      "confidence": 1,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefka, Court Mage",
+      "role": "main",
+      "startSeconds": 3254.48,
+      "evidence": "Kefka, Court Mage, 5-mana, Grixis",
+      "confidence": 1,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefka",
+      "role": "main",
+      "startSeconds": 3271.16,
+      "evidence": "to transform Kefka",
+      "confidence": 1,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Syphon Mind",
+      "spokenText": "siphon mind",
+      "role": "incidental",
+      "startSeconds": 3297.34,
+      "evidence": "you basically siphon mind",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tergrid's Shadow",
+      "spokenText": "target",
+      "role": "incidental",
+      "startSeconds": 3358.18,
+      "evidence": "imagine target drew cards or something",
+      "confidence": 0.94,
+      "modelName": "Tergrid, God of Fright",
+      "catalogueConfidence": 0.831
+    },
+    {
+      "canonicalName": "Elesh Norn, Mother of Machines",
+      "spokenText": "elishnorn the mother",
+      "role": "incidental",
+      "startSeconds": 3364.64,
+      "evidence": "elishnorn the mother that is like a panamonican",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "panamonican",
+      "role": "incidental",
+      "startSeconds": 3364.64,
+      "evidence": "that is like a panamonican",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tergrid's Shadow",
+      "spokenText": "target",
+      "role": "incidental",
+      "startSeconds": 3377.14,
+      "evidence": "target is very good in this deck",
+      "confidence": 0.98,
+      "modelName": "Tergrid, God of Fright",
+      "catalogueConfidence": 0.831
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "kefka",
+      "role": "main",
+      "startSeconds": 3408.22,
+      "evidence": "kefka it probably is stronger",
+      "confidence": 1,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "kefka",
+      "role": "main",
+      "startSeconds": 3413.16,
+      "evidence": "changing my vote to kefka",
+      "confidence": 1,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Nicol Bolas, God-Pharaoh",
+      "spokenText": "nicobe",
+      "role": "incidental",
+      "startSeconds": 3413.16,
+      "evidence": "stronger than nicobe",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cruel Ultimatum",
+      "spokenText": "cruel ultimatum",
+      "role": "incidental",
+      "startSeconds": 3436.1,
+      "evidence": "not as splashy as as a cruel ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cruel Ultimatum",
+      "spokenText": "Cruel Altamame",
+      "role": "main",
+      "startSeconds": 3443.82,
+      "evidence": "Cruel Altamame to me is like ... my peak Grixis card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefka",
+      "role": "main",
+      "startSeconds": 3450.8,
+      "evidence": "no one's going to dispute Kefka",
+      "confidence": 1,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefka",
+      "role": "main",
+      "startSeconds": 3452.62,
+      "evidence": "Kefka's good",
+      "confidence": 1,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefka",
+      "role": "main",
+      "startSeconds": 3462.84,
+      "evidence": "Have you ever seen Kefka Flip before?",
+      "confidence": 1,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Riveteers Ascendancy",
+      "spokenText": "riveteer's ascendancy",
+      "role": "main",
+      "startSeconds": 3505.86,
+      "evidence": "crim had riveteer's ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Riveteers Charm",
+      "spokenText": "riveteer's charm",
+      "role": "main",
+      "startSeconds": 3511.92,
+      "evidence": "i had riveteer's charm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "korvald fakerscan",
+      "role": "main",
+      "startSeconds": 3519.14,
+      "evidence": "korvald fakerscan super bust in the 99 too",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Arcane Signet",
+      "spokenText": "arcane signet",
+      "role": "incidental",
+      "startSeconds": 3529.54,
+      "evidence": "we got arcane signet",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Riveteers Ascendancy",
+      "spokenText": "riveteer's ascendancy",
+      "role": "main",
+      "startSeconds": 3536.06,
+      "evidence": "riveteer's ascendancy what's it do",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Riveteers Ascendancy",
+      "spokenText": "Riveteer's Ascendancy",
+      "role": "main",
+      "startSeconds": 3575.94,
+      "evidence": "I'm all in on Riveteer's Ascendancy, actually",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Riveteers Ascendancy",
+      "spokenText": "Riveteer's Ascendancy",
+      "role": "incidental",
+      "startSeconds": 3575.94,
+      "evidence": "I'm all in on Riveteer's Ascendancy, actually.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rakdos Charm",
+      "spokenText": "Rakdo's charm",
+      "role": "incidental",
+      "startSeconds": 3591.12,
+      "evidence": "That's why I also love Rakdo's charm.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Riveteers Ascendancy",
+      "spokenText": "Riveteer's Ascendancy",
+      "role": "incidental",
+      "startSeconds": 3596.26,
+      "evidence": "I did not mean Riveteer's Ascendancy.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Riveteers Charm",
+      "spokenText": "Riveter's Charm",
+      "role": "main",
+      "startSeconds": 3606.8,
+      "evidence": "Riveter's Charm, like, I know it looks like a removal spell",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Riveteers Charm",
+      "spokenText": "Riveteer's Charm",
+      "role": "main",
+      "startSeconds": 3639.6,
+      "evidence": "So I like Riveteer's Charm quite a bit.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Riveteers Charm",
+      "spokenText": "Riveteer's Charm",
+      "role": "main",
+      "startSeconds": 3642,
+      "evidence": "what do you think of Riveteer's Charm?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "Corbolt",
+      "role": "main",
+      "startSeconds": 3687.7,
+      "evidence": "Okay, so we picked a Corbolt.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "Corvold",
+      "role": "main",
+      "startSeconds": 3703.32,
+      "evidence": "Corvold, it's still gonna be busted.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hearthhull, the Worldseed",
+      "spokenText": "Herthor",
+      "role": "incidental",
+      "startSeconds": 3749.96,
+      "evidence": "I got the Herthor Precon, the Landfall Commander.",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "Corvold",
+      "role": "main",
+      "startSeconds": 3757.26,
+      "evidence": "And Corvold was in the 99",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "Corbord",
+      "role": "main",
+      "startSeconds": 3770.82,
+      "evidence": "I was shocked when Corbord was in there",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "Corbord",
+      "role": "main",
+      "startSeconds": 3777.18,
+      "evidence": "make people find out about Corbord",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hearthhull, the Worldseed",
+      "spokenText": "hearth hole",
+      "role": "incidental",
+      "startSeconds": 3788.3,
+      "evidence": "that hearth hole deck was one of the strongest",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "corvold",
+      "role": "main",
+      "startSeconds": 3800.82,
+      "evidence": "when corvold is in the 99",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "corvold",
+      "role": "main",
+      "startSeconds": 3805.7,
+      "evidence": "corvold is a great 99 card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "Panarmonicon",
+      "role": "incidental",
+      "startSeconds": 3833.92,
+      "evidence": "it's also a Panarmonicon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Annie Joins Up",
+      "spokenText": "Annie joins up",
+      "role": "main",
+      "startSeconds": 3837.38,
+      "evidence": "Annie joins up.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Annie Joins Up",
+      "spokenText": "Annie joins up",
+      "role": "main",
+      "startSeconds": 3838.82,
+      "evidence": "Annie joins up.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "Panarmonicon",
+      "role": "incidental",
+      "startSeconds": 3854.92,
+      "evidence": "So not only a Panarmonicon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "panoramonicons",
+      "role": "incidental",
+      "startSeconds": 3874.94,
+      "evidence": "I love my panoramonicons",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Annie Joins Up",
+      "spokenText": "Annie joins up",
+      "role": "main",
+      "startSeconds": 3878.86,
+      "evidence": "what do you guys think of Annie joins up?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Roaming Throne",
+      "spokenText": "Roaming Throne",
+      "role": "incidental",
+      "startSeconds": 3900.6,
+      "evidence": "what if you took Roaming Throne",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Annie Joins Up",
+      "spokenText": "Annie joins up",
+      "role": "main",
+      "startSeconds": 3909.06,
+      "evidence": "That's what Annie joins up is.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Roaming Throne",
+      "spokenText": "Roaming Throne",
+      "role": "incidental",
+      "startSeconds": 3911.32,
+      "evidence": "Roaming Throne helps all of your tribal things",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Abrade",
+      "spokenText": "erode",
+      "role": "incidental",
+      "startSeconds": 3936.88,
+      "evidence": "something as removal like erode or something",
+      "confidence": 0.7,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "panarmonicon",
+      "role": "incidental",
+      "startSeconds": 3953.44,
+      "evidence": "then you get a panarmonicon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "panarmonicon",
+      "role": "incidental",
+      "startSeconds": 3960.56,
+      "evidence": "not just a panarmonicon sometimes even better",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "panarmonicon",
+      "role": "incidental",
+      "startSeconds": 3966.5,
+      "evidence": "panarmonicon there's like no tax",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "panarmonicon",
+      "role": "incidental",
+      "startSeconds": 3970.64,
+      "evidence": "what you'd pay for a panarmonicon effect",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mister Fantastic",
+      "spokenText": "Mr. Fantastic",
+      "role": "main",
+      "startSeconds": 4011.82,
+      "evidence": "and it is Mr. Fantastic.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mister Fantastic",
+      "spokenText": "Mr. Fantastic",
+      "role": "main",
+      "startSeconds": 4016.06,
+      "evidence": "Mr. Fantastic.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Grand Unifier",
+      "spokenText": "Atraxa",
+      "role": "incidental",
+      "startSeconds": 4017.9,
+      "evidence": "It was between this and Atraxa, right?",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mister Fantastic",
+      "spokenText": "Mr. Fantastic",
+      "role": "main",
+      "startSeconds": 4024.18,
+      "evidence": "I do really like Mr. Fantastic.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mister Fantastic",
+      "spokenText": "Mr. Fantastic",
+      "role": "incidental",
+      "startSeconds": 4095.22,
+      "evidence": "I have Mr. Fantastic, the other version.",
+      "confidence": 0.7,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Creation",
+      "spokenText": "Omnath Locus of Creation",
+      "role": "main",
+      "startSeconds": 4180.36,
+      "evidence": "It is Omnath Locus of Creation.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doppelgang",
+      "spokenText": "doppelganger",
+      "role": "incidental",
+      "startSeconds": 4226.02,
+      "evidence": "It's pretty cool with doppelganger.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rampant Growth",
+      "spokenText": "Rampant Grows",
+      "role": "incidental",
+      "startSeconds": 4264.5,
+      "evidence": "with Rampant Grows",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Grand Unifier",
+      "spokenText": "Attracts a Grand Unifier",
+      "role": "main",
+      "startSeconds": 4306.78,
+      "evidence": "Attracts a Grand Unifier.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Reanimate",
+      "spokenText": "reanimate",
+      "role": "incidental",
+      "startSeconds": 4404.12,
+      "evidence": "with like a literal reanimate",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Creation",
+      "spokenText": "omnath",
+      "role": "incidental",
+      "startSeconds": 4407.84,
+      "evidence": "either that or omnath is a very good pick",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mister Fantastic",
+      "spokenText": "Mr. Fantastic",
+      "role": "incidental",
+      "startSeconds": 4412.58,
+      "evidence": "And Mr. Fantastic intrigues me",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Grand Unifier",
+      "spokenText": "Atroxit",
+      "role": "incidental",
+      "startSeconds": 4416.6,
+      "evidence": "the Omnath Atroxit here yet",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Creation",
+      "spokenText": "Omnath",
+      "role": "incidental",
+      "startSeconds": 4416.6,
+      "evidence": "the Omnath Atroxit here yet",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Grand Unifier",
+      "spokenText": "Atroxit",
+      "role": "incidental",
+      "startSeconds": 4421.06,
+      "evidence": "He does what Atroxit",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Grand Unifier",
+      "spokenText": "Atroxit's",
+      "role": "incidental",
+      "startSeconds": 4428.38,
+      "evidence": "Can Mr. Fantastic copy Atroxit's",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mister Fantastic",
+      "spokenText": "Mr. Fantastic",
+      "role": "incidental",
+      "startSeconds": 4428.38,
+      "evidence": "Can Mr. Fantastic copy Atroxit's",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nylea, God of the Hunt",
+      "spokenText": "a zika guide of the tree",
+      "role": "main",
+      "startSeconds": 4472,
+      "evidence": "we have a zika guide of the tree",
+      "confidence": 0.99,
+      "modelName": "Esika, God of the Tree",
+      "catalogueConfidence": 0.81
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "joda the unifier",
+      "role": "main",
+      "startSeconds": 4472,
+      "evidence": "we have joda the unifier from crim",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Coalition Victory",
+      "spokenText": "coalition victory",
+      "role": "main",
+      "startSeconds": 4479.12,
+      "evidence": "me and tomer both went with coalition victory",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Prismatic Piper",
+      "spokenText": "prismatic bridge",
+      "role": "main",
+      "startSeconds": 4479.12,
+      "evidence": "slash prismatic bridge from phil",
+      "confidence": 1,
+      "modelName": "The Prismatic Bridge",
+      "catalogueConfidence": 0.931
+    },
+    {
+      "canonicalName": "Coalition Victory",
+      "spokenText": "coalition victory",
+      "role": "main",
+      "startSeconds": 4484.04,
+      "evidence": "let's start with coalition victory",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Coalition Victory",
+      "spokenText": "coalition victory",
+      "role": "main",
+      "startSeconds": 4488.74,
+      "evidence": "uh coalition victory um i need to pull it up",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dryad of the Ilysian Grove",
+      "spokenText": "dryad of the lus and grove",
+      "role": "incidental",
+      "startSeconds": 4522.22,
+      "evidence": "you know what's the dryad of the lus and grove",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Coalition Victory",
+      "spokenText": "coalition victory",
+      "role": "main",
+      "startSeconds": 4569.62,
+      "evidence": "I did the coalition victory.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "joda",
+      "role": "main",
+      "startSeconds": 4586.06,
+      "evidence": "you got joda over here",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "joda the unifier",
+      "role": "main",
+      "startSeconds": 4591.34,
+      "evidence": "right like joda the unifier",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Prismatic Piper",
+      "spokenText": "the prismatic bridge",
+      "role": "main",
+      "startSeconds": 4711.28,
+      "evidence": "It is the prismatic bridge.",
+      "confidence": 1,
+      "modelName": "The Prismatic Bridge",
+      "catalogueConfidence": 0.931
+    },
+    {
+      "canonicalName": "Etali, Primal Storm",
+      "spokenText": "in Italy",
+      "role": "incidental",
+      "startSeconds": 4739.78,
+      "evidence": "it's not like in Italy or something where you can get hosed by having counters",
+      "confidence": 0.8,
+      "modelName": "Etali, Primal Conqueror",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Bowmaster",
+      "role": "incidental",
+      "startSeconds": 4757.62,
+      "evidence": "If you hit a Bowmaster",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Prismatic Piper",
+      "spokenText": "the Prismatic Bridge",
+      "role": "main",
+      "startSeconds": 4771.94,
+      "evidence": "you cast the Prismatic Bridge",
+      "confidence": 1,
+      "modelName": "The Prismatic Bridge",
+      "catalogueConfidence": 0.931
+    },
+    {
+      "canonicalName": "Nylea, God of the Hunt",
+      "spokenText": "a CK",
+      "role": "incidental",
+      "startSeconds": 4782.3,
+      "evidence": "I've played around against a CKDX that didn't play the other side.",
+      "confidence": 0.86,
+      "modelName": "Esika, God of the Tree",
+      "catalogueConfidence": 0.81
+    },
+    {
+      "canonicalName": "Jeskai Ascendancy",
+      "spokenText": "Jeskai Ascendancy",
+      "role": "incidental",
+      "startSeconds": 4792.76,
+      "evidence": "The front side goes really nice with Jeskai Ascendancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Prismatic Piper",
+      "spokenText": "Prismatic Bridge",
+      "role": "main",
+      "startSeconds": 4804.7,
+      "evidence": "Prismatic Bridge is super sweet.",
+      "confidence": 1,
+      "modelName": "The Prismatic Bridge",
+      "catalogueConfidence": 0.931
+    },
+    {
+      "canonicalName": "Thanos, the Mad Titan",
+      "spokenText": "Thanos the Bad Titan",
+      "role": "main",
+      "startSeconds": 4830.34,
+      "evidence": "This is Thanos the Bad Titan.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thanos, the Mad Titan",
+      "spokenText": "thanos",
+      "role": "main",
+      "startSeconds": 4843.44,
+      "evidence": "you put two plus one plus one counters on thanos",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Child of Alara",
+      "spokenText": "child of alara",
+      "role": "incidental",
+      "startSeconds": 4910.02,
+      "evidence": "having a child of alara right essentially",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [
+    "All-Out Assault",
+    "Annie Joins Up",
+    "Atraxa, Grand Unifier",
+    "Bant Charm",
+    "Chulane, Teller of Tales",
+    "Coalition Victory",
+    "Crackling Doom",
+    "Cruel Ultimatum",
+    "Eerie Ultimatum",
+    "Emergent Ultimatum",
+    "Flotsam // Jetsam",
+    "Genesis Ultimatum",
+    "Jeskai Ascendancy",
+    "Jodah, the Unifier",
+    "Kefka, Dancing Mad",
+    "Korvold, Fae-Cursed King",
+    "Mardu Siegebreaker",
+    "Marneus Calgar",
+    "Mister Fantastic",
+    "Nicol Bolas, God-Pharaoh",
+    "Nylea, God of the Hunt",
+    "Omnath, Locus of Creation",
+    "Riveteers Ascendancy",
+    "Riveteers Charm",
+    "Ruinous Ultimatum",
+    "Temur Ascendancy",
+    "Thanos, the Mad Titan",
+    "The Prismatic Piper",
+    "Villainous Wealth",
+    "Void Rend",
+    "Wargate",
+    "Whirlwind of Thought",
+    "Y'shtola, Night's Blessed"
+  ],
+  "incidentalCards": [
+    "Abrade",
+    "Anguished Unmaking",
+    "Anthem of Champions",
+    "Arcane Signet",
+    "Archdruid's Charm",
+    "Ashnod's Altar",
+    "Beast Within",
+    "Birds of Paradise",
+    "Child of Alara",
+    "Chord of Calling",
+    "Craterhoof Behemoth",
+    "Cyclonic Rift",
+    "Damia, Sage of Stone",
+    "Deep Spawn",
+    "Doppelgang",
+    "Doubling Season",
+    "Dryad of the Ilysian Grove",
+    "Elesh Norn, Mother of Machines",
+    "Endless Detour",
+    "Etali, Primal Storm",
+    "Eternal Witness",
+    "Fatestitcher",
+    "Fierce Guardianship",
+    "Gaea's Cradle",
+    "Generous Gift",
+    "Genesis Wave",
+    "Gifts Ungiven",
+    "Gray Ogre",
+    "Green Sun's Zenith",
+    "Hearthhull, the Worldseed",
+    "Hit // Run",
+    "Inevitable Defeat",
+    "Inspired Ultimatum",
+    "Insurrection",
+    "Krenko, Mob Boss",
+    "Maelstrom Wanderer",
+    "Mountain",
+    "Omnath, Locus of the Roil",
+    "Omniscience",
+    "Orcish Bowmasters",
+    "Outrageous Robbery",
+    "Panharmonicon",
+    "Plague Wind",
+    "Rakdos Charm",
+    "Rampaging Baloths",
+    "Rampant Growth",
+    "Reanimate",
+    "Reliquary Tower",
+    "Rise of the Dark Realms",
+    "Roaming Throne",
+    "Sai, Master Thopterist",
+    "Sen Triplets",
+    "Serra Ascendant",
+    "Smothering Tithe",
+    "Solemn Simulacrum",
+    "Soul Shatter",
+    "Syphon Mind",
+    "Tergrid's Shadow",
+    "The Necrobloom",
+    "Thought Vessel",
+    "Unexpectedly Absent",
+    "Unexplained Absence",
+    "Urza, Chief Artificer",
+    "Vorinclex, Monstrous Raider",
+    "Zevlor, Elturel Exile"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 38297,
+    "correctedMentions": 27,
+    "unresolvedMentions": [
+      {
+        "canonicalName": "Q",
+        "spokenText": "Q",
+        "role": "incidental",
+        "startSeconds": 155.92,
+        "evidence": "The trick with Q",
+        "confidence": 0.55
+      },
+      {
+        "canonicalName": "Q",
+        "spokenText": "Q",
+        "role": "incidental",
+        "startSeconds": 176.44,
+        "evidence": "way to build Q",
+        "confidence": 0.55
+      }
+    ]
+  },
+  "validation": {
+    "matchedMainCards": [
+      "All-Out Assault",
+      "Annie Joins Up",
+      "Atraxa, Grand Unifier",
+      "Bant Charm",
+      "Chulane, Teller of Tales",
+      "Coalition Victory",
+      "Crackling Doom",
+      "Cruel Ultimatum",
+      "Eerie Ultimatum",
+      "Emergent Ultimatum",
+      "Flotsam // Jetsam",
+      "Genesis Ultimatum",
+      "Jeskai Ascendancy",
+      "Jodah, the Unifier",
+      "Kefka, Dancing Mad",
+      "Korvold, Fae-Cursed King",
+      "Mardu Siegebreaker",
+      "Marneus Calgar",
+      "Mister Fantastic",
+      "Nicol Bolas, God-Pharaoh",
+      "Nylea, God of the Hunt",
+      "Omnath, Locus of Creation",
+      "Riveteers Ascendancy",
+      "Riveteers Charm",
+      "Ruinous Ultimatum",
+      "Temur Ascendancy",
+      "Thanos, the Mad Titan",
+      "The Prismatic Piper",
+      "Villainous Wealth",
+      "Void Rend",
+      "Wargate",
+      "Whirlwind of Thought",
+      "Y'shtola, Night's Blessed"
+    ],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Abrade",
+      "Anguished Unmaking",
+      "Anthem of Champions",
+      "Arcane Signet",
+      "Archdruid's Charm",
+      "Ashnod's Altar",
+      "Beast Within",
+      "Birds of Paradise",
+      "Child of Alara",
+      "Chord of Calling",
+      "Craterhoof Behemoth",
+      "Cyclonic Rift",
+      "Damia, Sage of Stone",
+      "Deep Spawn",
+      "Doppelgang",
+      "Doubling Season",
+      "Dryad of the Ilysian Grove",
+      "Elesh Norn, Mother of Machines",
+      "Endless Detour",
+      "Etali, Primal Storm",
+      "Eternal Witness",
+      "Fatestitcher",
+      "Fierce Guardianship",
+      "Gaea's Cradle",
+      "Generous Gift",
+      "Genesis Wave",
+      "Gifts Ungiven",
+      "Gray Ogre",
+      "Green Sun's Zenith",
+      "Hearthhull, the Worldseed",
+      "Hit // Run",
+      "Inevitable Defeat",
+      "Inspired Ultimatum",
+      "Insurrection",
+      "Krenko, Mob Boss",
+      "Maelstrom Wanderer",
+      "Mountain",
+      "Omnath, Locus of the Roil",
+      "Omniscience",
+      "Orcish Bowmasters",
+      "Outrageous Robbery",
+      "Panharmonicon",
+      "Plague Wind",
+      "Rakdos Charm",
+      "Rampaging Baloths",
+      "Rampant Growth",
+      "Reanimate",
+      "Reliquary Tower",
+      "Rise of the Dark Realms",
+      "Roaming Throne",
+      "Sai, Master Thopterist",
+      "Sen Triplets",
+      "Serra Ascendant",
+      "Smothering Tithe",
+      "Solemn Simulacrum",
+      "Soul Shatter",
+      "Syphon Mind",
+      "Tergrid's Shadow",
+      "The Necrobloom",
+      "Thought Vessel",
+      "Unexpectedly Absent",
+      "Unexplained Absence",
+      "Urza, Chief Artificer",
+      "Vorinclex, Monstrous Raider",
+      "Zevlor, Elturel Exile"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

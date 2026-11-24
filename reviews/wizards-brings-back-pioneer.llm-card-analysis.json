@@ -1,0 +1,1523 @@
+{
+  "model": "gpt-6-astra",
+  "title": "Wizards Brings Back Pioneer",
+  "chunks": 3,
+  "mentions": [
+    {
+      "canonicalName": "Traveling Chocobo",
+      "spokenText": "Golden Chocobo",
+      "role": "incidental",
+      "startSeconds": 289.26,
+      "evidence": "a super expensive sale of a Golden Chocobo",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Wristing, Studying",
+      "role": "incidental",
+      "startSeconds": 292.04,
+      "evidence": "Are they going to ban Wristing, Studying, Commanders?",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "Anthropological Mission",
+      "role": "incidental",
+      "startSeconds": 1648.96,
+      "evidence": "this Anthropological Mission deck",
+      "confidence": 0.98,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "Anthropological Mission",
+      "role": "incidental",
+      "startSeconds": 1656.06,
+      "evidence": "But Anthropological Mission, it worlds two weeks ago.",
+      "confidence": 0.98,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "Anthropological Mission",
+      "role": "incidental",
+      "startSeconds": 1689.74,
+      "evidence": "Is it Anthropological Mission deck?",
+      "confidence": 0.98,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "anthropological mission",
+      "role": "incidental",
+      "startSeconds": 1763.06,
+      "evidence": "anthropological mission.",
+      "confidence": 0.98,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "anthropological mission",
+      "role": "incidental",
+      "startSeconds": 1770.82,
+      "evidence": "anthropological mission,",
+      "confidence": 0.98,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "anthropological mission",
+      "role": "incidental",
+      "startSeconds": 1773.42,
+      "evidence": "your anthropological mission,",
+      "confidence": 0.98,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "anthropological mission",
+      "role": "incidental",
+      "startSeconds": 1784.2,
+      "evidence": "the anthropological mission does,",
+      "confidence": 0.98,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "anthropological mission",
+      "role": "incidental",
+      "startSeconds": 1801.22,
+      "evidence": "you know the anthropological mission",
+      "confidence": 0.98,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "naked time",
+      "role": "incidental",
+      "startSeconds": 1809.28,
+      "evidence": "anything with naked time",
+      "confidence": 0.96,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "naked time",
+      "role": "incidental",
+      "startSeconds": 1812.86,
+      "evidence": "I got to play with naked time",
+      "confidence": 0.96,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "Momo, Friendly Flier",
+      "spokenText": "momo",
+      "role": "incidental",
+      "startSeconds": 1824.42,
+      "evidence": "the boros momo pixie deck",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nurturing Pixie",
+      "spokenText": "pixie",
+      "role": "incidental",
+      "startSeconds": 1824.42,
+      "evidence": "the boros momo pixie deck",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nurturing Pixie",
+      "spokenText": "pixie",
+      "role": "incidental",
+      "startSeconds": 1834.3,
+      "evidence": "really good with pixie",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nurturing Pixie",
+      "spokenText": "pixie",
+      "role": "incidental",
+      "startSeconds": 1837.96,
+      "evidence": "makes pixie like boros pixie",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Molecub",
+      "role": "incidental",
+      "startSeconds": 1856.52,
+      "evidence": "Badger Molecub scary",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Anthem of Champions",
+      "spokenText": "Anthropological mission",
+      "role": "incidental",
+      "startSeconds": 1874.74,
+      "evidence": "Anthropological mission, I think it's still got a chance",
+      "confidence": 0.9,
+      "modelName": "Anthropological Mission",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "naked time",
+      "role": "incidental",
+      "startSeconds": 1884.8,
+      "evidence": "getting rid of your naked time",
+      "confidence": 0.96,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "Urza's Saga",
+      "spokenText": "Urza Saga",
+      "role": "incidental",
+      "startSeconds": 1902.88,
+      "evidence": "the like Urza Saga tap",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Pawpatch Recruit",
+      "spokenText": "paw patch",
+      "role": "incidental",
+      "startSeconds": 1922.78,
+      "evidence": "the offspring paw patch",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "Captain Kirk",
+      "role": "incidental",
+      "startSeconds": 1960.5,
+      "evidence": "Captain Kirk himself as the other Star Trek card",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "Naked Time",
+      "role": "incidental",
+      "startSeconds": 1968.16,
+      "evidence": "works very well with Naked Time",
+      "confidence": 0.96,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "Kirk",
+      "role": "incidental",
+      "startSeconds": 1974.18,
+      "evidence": "what do you think of Kirk",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "Kirk",
+      "role": "incidental",
+      "startSeconds": 1980.46,
+      "evidence": "I think Kirk is interesting",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "Kirk",
+      "role": "incidental",
+      "startSeconds": 2004,
+      "evidence": "hold up removal for Kirk",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "Kirk",
+      "role": "incidental",
+      "startSeconds": 2016.88,
+      "evidence": "What do you think of Kirk",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "kirk",
+      "role": "incidental",
+      "startSeconds": 2020.5,
+      "evidence": "kirk with haste is a thing",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "naked time",
+      "role": "incidental",
+      "startSeconds": 2020.5,
+      "evidence": "if you're telling me naked time is good",
+      "confidence": 0.96,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "kirk",
+      "role": "incidental",
+      "startSeconds": 2028.88,
+      "evidence": "without the kirk",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "naked time",
+      "role": "incidental",
+      "startSeconds": 2028.88,
+      "evidence": "draw naked time without the kirk",
+      "confidence": 0.96,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "kirk",
+      "role": "incidental",
+      "startSeconds": 2034.1,
+      "evidence": "kirk with haste is like absolutely insane",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "kirk",
+      "role": "incidental",
+      "startSeconds": 2044.36,
+      "evidence": "kirk is really really strong",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "kirk",
+      "role": "incidental",
+      "startSeconds": 2050.46,
+      "evidence": "if you haven't played with kirk",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "kirk",
+      "role": "incidental",
+      "startSeconds": 2060.14,
+      "evidence": "kirk comes in with the one one counter",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "kirk",
+      "role": "incidental",
+      "startSeconds": 2080.54,
+      "evidence": "get your kirk signed by william shatner",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Captain Sisay",
+      "spokenText": "Kirk",
+      "role": "incidental",
+      "startSeconds": 2113.68,
+      "evidence": "I haven't seen a sale on Kirk",
+      "confidence": 0.78,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.888
+    },
+    {
+      "canonicalName": "Enduring Curiosity",
+      "spokenText": "Enduring Curiosity",
+      "role": "incidental",
+      "startSeconds": 2308.62,
+      "evidence": "Enduring Curiosity is going to rotate",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "Kaido",
+      "role": "incidental",
+      "startSeconds": 2311.8,
+      "evidence": "Kaido's going to rotate",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Floodpits Drowner",
+      "spokenText": "Flood Pits Drowned",
+      "role": "incidental",
+      "startSeconds": 2313.46,
+      "evidence": "Flood Pits Drowned or Spyglass Siren",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Spyglass Siren",
+      "spokenText": "Spyglass Siren",
+      "role": "incidental",
+      "startSeconds": 2313.46,
+      "evidence": "Spyglass Siren, maybe some Tishana's Tidebinders",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tishana's Tidebinder",
+      "spokenText": "Tishana's Tidebinders",
+      "role": "incidental",
+      "startSeconds": 2313.46,
+      "evidence": "maybe some Tishana's Tidebinders",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Enduring Curiosity",
+      "spokenText": "Enduring Curiosity",
+      "role": "incidental",
+      "startSeconds": 2325.86,
+      "evidence": "without Kaido and Enduring Curiosity",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "Kaido",
+      "role": "incidental",
+      "startSeconds": 2325.86,
+      "evidence": "rebuild without Kaido and Enduring Curiosity",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Floodpits Drowner",
+      "spokenText": "Flood Pits",
+      "role": "incidental",
+      "startSeconds": 2340.04,
+      "evidence": "losing Flood Pits is huge",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Floodpits Drowner",
+      "spokenText": "Flood Pits",
+      "role": "incidental",
+      "startSeconds": 2341.98,
+      "evidence": "Flood Pits is the bigger thing",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "Kaido",
+      "role": "incidental",
+      "startSeconds": 2341.98,
+      "evidence": "Flood Pits is the bigger thing and Kaido",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wasp",
+      "spokenText": "Wasp",
+      "role": "incidental",
+      "startSeconds": 2348.26,
+      "evidence": "you have, like, Wasp and all of that",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Enduring Curiosity",
+      "spokenText": "enduring curiosity",
+      "role": "incidental",
+      "startSeconds": 2355.86,
+      "evidence": "i think enduring curiosity is a big",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "kaido",
+      "role": "incidental",
+      "startSeconds": 2362.32,
+      "evidence": "losing kaido is going to be really painful",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unholy Annex // Ritual Chamber",
+      "spokenText": "holy annex ritual chamber",
+      "role": "incidental",
+      "startSeconds": 2379.3,
+      "evidence": "holy annex ritual chamber ... another card advantage engine",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Enduring Curiosity",
+      "spokenText": "Enduring Curiosity",
+      "role": "incidental",
+      "startSeconds": 2393.14,
+      "evidence": "without Kaido and Enduring Curiosity",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "Kaido",
+      "role": "incidental",
+      "startSeconds": 2393.14,
+      "evidence": "without Kaido and Enduring Curiosity",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unholy Annex // Ritual Chamber",
+      "spokenText": "an holy annex",
+      "role": "incidental",
+      "startSeconds": 2394.78,
+      "evidence": "no fallback of an holy annex",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "Kaido",
+      "role": "incidental",
+      "startSeconds": 2405.34,
+      "evidence": "Kaido was just so efficient",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "Kaido",
+      "role": "incidental",
+      "startSeconds": 2409.26,
+      "evidence": "Kaido was so good and fair",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jace, the Mind Sculptor",
+      "spokenText": "Jace",
+      "role": "incidental",
+      "startSeconds": 2423.8,
+      "evidence": "Jace is not the play",
+      "confidence": 0.55,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jace, the Mind Sculptor",
+      "spokenText": "Jace",
+      "role": "incidental",
+      "startSeconds": 2429.64,
+      "evidence": "Jace is not the same",
+      "confidence": 0.55,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jace, the Mind Sculptor",
+      "spokenText": "Jace",
+      "role": "incidental",
+      "startSeconds": 2431.06,
+      "evidence": "Jace is good",
+      "confidence": 0.55,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nurturing Pixie",
+      "spokenText": "Pixie",
+      "role": "incidental",
+      "startSeconds": 2461.12,
+      "evidence": "losing Pixie",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "Kaido",
+      "role": "incidental",
+      "startSeconds": 2476.4,
+      "evidence": "Kaido was the heart and blood of that deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Floodpits Drowner",
+      "spokenText": "flood pits",
+      "role": "incidental",
+      "startSeconds": 2543.52,
+      "evidence": "spyglass siren and flood pits",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "title",
+      "role": "incidental",
+      "startSeconds": 2543.52,
+      "evidence": "mid-range title is like the most important thing",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Spyglass Siren",
+      "spokenText": "spyglass siren",
+      "role": "incidental",
+      "startSeconds": 2543.52,
+      "evidence": "same with spyglass siren and flood pits",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Uthros, Titanic Godcore",
+      "spokenText": "Olderos",
+      "role": "incidental",
+      "startSeconds": 2562.26,
+      "evidence": "it just becomes Dimir Olderos",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "Spider-Man",
+      "role": "incidental",
+      "startSeconds": 2569.86,
+      "evidence": "Spider-Man is still going to stay",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "Spider-Man",
+      "role": "incidental",
+      "startSeconds": 2572.12,
+      "evidence": "Spider-Man is what makes it complicated",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "Superior Spider-Man",
+      "role": "incidental",
+      "startSeconds": 2574.74,
+      "evidence": "better to just play Superior Spider-Man",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dream Beavers",
+      "spokenText": "Dream Beaver",
+      "role": "incidental",
+      "startSeconds": 2581.9,
+      "evidence": "the one mana, like, Dream Beaver, Spyglass Siren",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaito, Bane of Nightmares",
+      "spokenText": "Kaidu",
+      "role": "incidental",
+      "startSeconds": 2581.9,
+      "evidence": "if you don't have Kaidu to ninjutsu",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Spyglass Siren",
+      "spokenText": "Spyglass Siren",
+      "role": "incidental",
+      "startSeconds": 2581.9,
+      "evidence": "Dream Beaver, Spyglass Siren stuff isn't impactful",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Uthros, Titanic Godcore",
+      "spokenText": "Ulderose",
+      "role": "incidental",
+      "startSeconds": 2597.48,
+      "evidence": "the Ulderose deck",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overlord of the Balemurk",
+      "spokenText": "Overlord of the Bale Merc",
+      "role": "incidental",
+      "startSeconds": 2598.8,
+      "evidence": "it loses Overlord of the Bale Merc",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Uthros, Titanic Godcore",
+      "spokenText": "Ulderose",
+      "role": "incidental",
+      "startSeconds": 2598.8,
+      "evidence": "Speaking of the Ulderose deck",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitter Triumph",
+      "spokenText": "Bitter Triumph",
+      "role": "incidental",
+      "startSeconds": 2610.46,
+      "evidence": "Bitter Triumph, that rotates",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Deadly Cover-Up",
+      "spokenText": "Deadly Cover-Up",
+      "role": "incidental",
+      "startSeconds": 2614.38,
+      "evidence": "Deadly Cover-Up also rotates",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overlord of the Balemurk",
+      "spokenText": "Overlord",
+      "role": "incidental",
+      "startSeconds": 2625.12,
+      "evidence": "Is Overlord too much to overcome",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overlord of the Balemurk",
+      "spokenText": "overlord",
+      "role": "incidental",
+      "startSeconds": 2640,
+      "evidence": "the loop that overlord presented was nice",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "spider-man",
+      "role": "incidental",
+      "startSeconds": 2640,
+      "evidence": "being able to get your spider-man back",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "superior spider-man",
+      "role": "incidental",
+      "startSeconds": 2655.8,
+      "evidence": "superior spider-man still we know that card's good enough",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "superior spider-man",
+      "role": "incidental",
+      "startSeconds": 2659.4,
+      "evidence": "something with superior spider-man doesn't exist",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Uthros, Titanic Godcore",
+      "spokenText": "older rose",
+      "role": "incidental",
+      "startSeconds": 2659.4,
+      "evidence": "probably older rose",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bringer of the Last Gift",
+      "spokenText": "Bringer",
+      "role": "incidental",
+      "startSeconds": 2664.74,
+      "evidence": "Bringer rotates",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doomsday Excruciator",
+      "spokenText": "Doomsday Excruciator",
+      "role": "incidental",
+      "startSeconds": 2666.58,
+      "evidence": "Doomsday Excruciator rotates",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doomsday Excruciator",
+      "spokenText": "Doomsday Excruciator",
+      "role": "incidental",
+      "startSeconds": 2672.34,
+      "evidence": "feel the loss of Doomsday Excruciator",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Uthros, Titanic Godcore",
+      "spokenText": "olderos",
+      "role": "incidental",
+      "startSeconds": 2676.52,
+      "evidence": "the olderos deck",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "Spider-Man",
+      "role": "incidental",
+      "startSeconds": 2684.58,
+      "evidence": "The Spider-Man deck having the opportunity",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "Spider-Man",
+      "role": "incidental",
+      "startSeconds": 2708.32,
+      "evidence": "when it comes to the Spider-Man deck",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "Spider-Man",
+      "role": "incidental",
+      "startSeconds": 2734.08,
+      "evidence": "the Spider-Man deck and its future",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rest in Peace",
+      "spokenText": "Rest in Peace",
+      "role": "incidental",
+      "startSeconds": 2743.3,
+      "evidence": "Rest in Peace is gone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rest in Peace",
+      "spokenText": "Rest in Peace",
+      "role": "incidental",
+      "startSeconds": 2745.06,
+      "evidence": "Rest in Peace is gone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rest in Peace",
+      "spokenText": "Rest in Peace",
+      "role": "incidental",
+      "startSeconds": 2746.48,
+      "evidence": "Rest in Peace was L.O.S. of Thunder Junction",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ghost Vacuum",
+      "spokenText": "Ghost Vacuum",
+      "role": "incidental",
+      "startSeconds": 2752.34,
+      "evidence": "Ghost Vacuum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Torpor Orb",
+      "spokenText": "Torpor Orb",
+      "role": "incidental",
+      "startSeconds": 2755.98,
+      "evidence": "Torpor Orb",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karn, Living Legacy",
+      "spokenText": "Karn",
+      "role": "incidental",
+      "startSeconds": 2759.16,
+      "evidence": "we have Karn as a replacement",
+      "confidence": 0.35,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Torpor Orb",
+      "spokenText": "Torporb",
+      "role": "incidental",
+      "startSeconds": 2759.16,
+      "evidence": "Torporb's going to be gone",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Deadly Cover-Up",
+      "spokenText": "Deadly Cover-Up",
+      "role": "incidental",
+      "startSeconds": 2762.88,
+      "evidence": "Deadly Cover-Up's going to be gone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shoot the Sheriff",
+      "spokenText": "Shoot the Sheriff",
+      "role": "incidental",
+      "startSeconds": 2764.6,
+      "evidence": "Shoot the Sheriff's going to be gone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Get Lost",
+      "spokenText": "Get Lost",
+      "role": "incidental",
+      "startSeconds": 2765.74,
+      "evidence": "Get Lost's going to be gone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Three Steps Ahead",
+      "spokenText": "Three Steps Ahead",
+      "role": "incidental",
+      "startSeconds": 2766.86,
+      "evidence": "Three Steps Ahead's going to be gone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "Spider-Man",
+      "role": "incidental",
+      "startSeconds": 2768.18,
+      "evidence": "maybe Spider-Man ends up benefiting",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overlord of the Balemurk",
+      "spokenText": "Overlord",
+      "role": "incidental",
+      "startSeconds": 2779.1,
+      "evidence": "even if it loses Overlord",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strategic Betrayal",
+      "spokenText": "strategic betrayal",
+      "role": "incidental",
+      "startSeconds": 2791.06,
+      "evidence": "strategic betrayal is still here",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Soul-Guide Lantern",
+      "spokenText": "Soul Guide Lantern",
+      "role": "incidental",
+      "startSeconds": 2799.9,
+      "evidence": "We still have Soul Guide Lantern",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rest in Peace",
+      "spokenText": "Rest in Peace",
+      "role": "incidental",
+      "startSeconds": 2803.76,
+      "evidence": "not as strong as Rest in Peace",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Duress",
+      "spokenText": "duress",
+      "role": "incidental",
+      "startSeconds": 2823.94,
+      "evidence": "duress, negate, like, those kind of cards",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Negate",
+      "spokenText": "negate",
+      "role": "incidental",
+      "startSeconds": 2823.94,
+      "evidence": "duress, negate, like, those kind of cards",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "superior spider-man",
+      "role": "incidental",
+      "startSeconds": 2836.46,
+      "evidence": "i think superior spider-man's forever",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doomsday Excruciator",
+      "spokenText": "excruciator",
+      "role": "incidental",
+      "startSeconds": 2852,
+      "evidence": "i like the excruciator",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Revelation",
+      "spokenText": "just guy revelation",
+      "role": "incidental",
+      "startSeconds": 2877.62,
+      "evidence": "just guy revelation just guy revelation again",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "spider-man",
+      "role": "incidental",
+      "startSeconds": 2893.52,
+      "evidence": "i think spider-man's forever",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Multiversal Passage",
+      "spokenText": "Multiversal Passage",
+      "role": "incidental",
+      "startSeconds": 2978.44,
+      "evidence": "Multiversal Passage still exists",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Starting Town",
+      "spokenText": "Starting Town",
+      "role": "incidental",
+      "startSeconds": 2978.44,
+      "evidence": "Starting Town, and Multiversal Passage still exists",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Multiversal Passage",
+      "spokenText": "Multiversal Passage",
+      "role": "incidental",
+      "startSeconds": 2990.14,
+      "evidence": "Starting Town, Multiversal Passage, and Shocks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Starting Town",
+      "spokenText": "Starting Town",
+      "role": "incidental",
+      "startSeconds": 2990.14,
+      "evidence": "With Starting Town, Multiversal Passage, and Shocks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Multiversal Passage",
+      "spokenText": "Multiversal Passages",
+      "role": "incidental",
+      "startSeconds": 2996.88,
+      "evidence": "Starting Towns and Multiversal Passages",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Starting Town",
+      "spokenText": "Starting Towns",
+      "role": "incidental",
+      "startSeconds": 2996.88,
+      "evidence": "a bunch of Starting Towns and Multiversal Passages",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Starting Town",
+      "spokenText": "starting towns",
+      "role": "incidental",
+      "startSeconds": 3009.94,
+      "evidence": "four shocks, four starting towns",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Multiversal Passage",
+      "spokenText": "multiversal passage",
+      "role": "incidental",
+      "startSeconds": 3014.28,
+      "evidence": "four multiversal passage",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Multiversal Passage",
+      "spokenText": "passage",
+      "role": "incidental",
+      "startSeconds": 3029.1,
+      "evidence": "your passage, and your starting town deal you damage",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Starting Town",
+      "spokenText": "starting town",
+      "role": "incidental",
+      "startSeconds": 3029.1,
+      "evidence": "your starting town deal you damage",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Set Phasers to . . .",
+      "spokenText": "set phasers to stun",
+      "role": "incidental",
+      "startSeconds": 3099.46,
+      "evidence": "play freaking like set phasers to stun",
+      "confidence": 0.95,
+      "modelName": "Set Phasers to Stun",
+      "catalogueConfidence": 0.947
+    },
+    {
+      "canonicalName": "Blood Moon",
+      "spokenText": "blood moon",
+      "role": "incidental",
+      "startSeconds": 3134.88,
+      "evidence": "bring back blood moon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Blood Moon",
+      "spokenText": "blood moon",
+      "role": "incidental",
+      "startSeconds": 3137.3,
+      "evidence": "you got to give us the blood moon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rest in Peace",
+      "spokenText": "rest in peace",
+      "role": "incidental",
+      "startSeconds": 3205.32,
+      "evidence": "where's rest in peace",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "superior spider-man",
+      "role": "incidental",
+      "startSeconds": 3210.7,
+      "evidence": "superior spider-man wrecking my face",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "superior spider-man",
+      "role": "incidental",
+      "startSeconds": 3278.9,
+      "evidence": "rotating out landfall and superior spider-man",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Traveling Chocobo",
+      "spokenText": "golden chocobo",
+      "role": "incidental",
+      "startSeconds": 3305.1,
+      "evidence": "a serialized golden chocobo",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the one ring",
+      "role": "incidental",
+      "startSeconds": 3324.12,
+      "evidence": "the one ring only sold for $2 million",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the one ring",
+      "role": "incidental",
+      "startSeconds": 3327.94,
+      "evidence": "there are 77 of these did the one ring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the one ring",
+      "role": "incidental",
+      "startSeconds": 3335.5,
+      "evidence": "the one ring should be worth way more",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Traveling Chocobo",
+      "spokenText": "golden Chocobo",
+      "role": "incidental",
+      "startSeconds": 3339.52,
+      "evidence": "1.4 million for a golden Chocobo",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Traveling Chocobo",
+      "spokenText": "golden chocobos",
+      "role": "incidental",
+      "startSeconds": 3438.7,
+      "evidence": "all serialized golden chocobos",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Mind Stone",
+      "spokenText": "The Mind Stone",
+      "role": "incidental",
+      "startSeconds": 3486.44,
+      "evidence": "The Mind Stone is like sitting around 45",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Soul Stone",
+      "spokenText": "The Soul Stone",
+      "role": "incidental",
+      "startSeconds": 3490.7,
+      "evidence": "The Soul Stone, maybe 10 K above that",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 3576.54,
+      "evidence": "they're going to ban Rhystic Study",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 3581.42,
+      "evidence": "Is Rhystic Study banned next Monday",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 3589.64,
+      "evidence": "Richard, Rhystic Study",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeweled Lotus",
+      "spokenText": "Jeweled Lotus",
+      "role": "incidental",
+      "startSeconds": 3595.24,
+      "evidence": "After Jeweled Lotus, right?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nadu, Winged Wisdom",
+      "spokenText": "Not do",
+      "role": "incidental",
+      "startSeconds": 3642.74,
+      "evidence": "Not do or something",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dockside Extortionist",
+      "spokenText": "Doc's side",
+      "role": "incidental",
+      "startSeconds": 3693.02,
+      "evidence": "they banned Jeweled Lotus and Doc's side",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeweled Lotus",
+      "spokenText": "Jeweled Lotus",
+      "role": "incidental",
+      "startSeconds": 3693.02,
+      "evidence": "they banned Jeweled Lotus and Doc's side",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeweled Lotus",
+      "spokenText": "Jeweled Lotus",
+      "role": "incidental",
+      "startSeconds": 3698.12,
+      "evidence": "But Jeweled Lotus",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 3701.6,
+      "evidence": "we got to ban Rhystic Study",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Brainstorm",
+      "spokenText": "brainstorm",
+      "role": "incidental",
+      "startSeconds": 3746.5,
+      "evidence": "It's like brainstorm",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Sol Ring",
+      "role": "incidental",
+      "startSeconds": 3754.58,
+      "evidence": "That's the Sol Ring excuse",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Sol Ring",
+      "role": "incidental",
+      "startSeconds": 3760.54,
+      "evidence": "five cards of Commander. Isn't it like Sol Ring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Studies",
+      "role": "incidental",
+      "startSeconds": 3762.44,
+      "evidence": "and then Rhystic Studies number two?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 3840.42,
+      "evidence": "Rhystic Study is a $60 card?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Tutor",
+      "spokenText": "Rhystic Tutor",
+      "role": "incidental",
+      "startSeconds": 3852.54,
+      "evidence": "You must be thinking about Rhystic Tutor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Stay With Me",
+      "role": "incidental",
+      "startSeconds": 3861.34,
+      "evidence": "it was also there as Stay With Me",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Ristic Study",
+      "role": "incidental",
+      "startSeconds": 3878.4,
+      "evidence": "Do you want Ristic Study Ban?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Anthem of Champions",
+    "Badgermole Cub",
+    "Bitter Triumph",
+    "Blood Moon",
+    "Brainstorm",
+    "Bringer of the Last Gift",
+    "Captain Sisay",
+    "Deadly Cover-Up",
+    "Dockside Extortionist",
+    "Doomsday Excruciator",
+    "Dream Beavers",
+    "Duress",
+    "Enduring Curiosity",
+    "Floodpits Drowner",
+    "Get Lost",
+    "Ghost Vacuum",
+    "Jace, the Mind Sculptor",
+    "Jeskai Revelation",
+    "Jeweled Lotus",
+    "Kaito, Bane of Nightmares",
+    "Karn, Living Legacy",
+    "Momo, Friendly Flier",
+    "Multiversal Passage",
+    "Nadu, Winged Wisdom",
+    "Negate",
+    "Nurturing Pixie",
+    "Overlord of the Balemurk",
+    "Pawpatch Recruit",
+    "Rest in Peace",
+    "Rhystic Study",
+    "Rhystic Tutor",
+    "Set Phasers to . . .",
+    "Shoot the Sheriff",
+    "Sol Ring",
+    "Soul-Guide Lantern",
+    "Spyglass Siren",
+    "Starting Town",
+    "Strategic Betrayal",
+    "Superior Spider-Man",
+    "The Destined",
+    "The Mind Stone",
+    "The One Ring",
+    "The Soul Stone",
+    "Three Steps Ahead",
+    "Tishana's Tidebinder",
+    "Torpor Orb",
+    "Traveling Chocobo",
+    "Unholy Annex // Ritual Chamber",
+    "Urza's Saga",
+    "Uthros, Titanic Godcore",
+    "Wasp"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 38297,
+    "correctedMentions": 29,
+    "unresolvedMentions": []
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Anthem of Champions",
+      "Badgermole Cub",
+      "Bitter Triumph",
+      "Blood Moon",
+      "Brainstorm",
+      "Bringer of the Last Gift",
+      "Captain Sisay",
+      "Deadly Cover-Up",
+      "Dockside Extortionist",
+      "Doomsday Excruciator",
+      "Dream Beavers",
+      "Duress",
+      "Enduring Curiosity",
+      "Floodpits Drowner",
+      "Get Lost",
+      "Ghost Vacuum",
+      "Jace, the Mind Sculptor",
+      "Jeskai Revelation",
+      "Jeweled Lotus",
+      "Kaito, Bane of Nightmares",
+      "Karn, Living Legacy",
+      "Momo, Friendly Flier",
+      "Multiversal Passage",
+      "Nadu, Winged Wisdom",
+      "Negate",
+      "Nurturing Pixie",
+      "Overlord of the Balemurk",
+      "Pawpatch Recruit",
+      "Rest in Peace",
+      "Rhystic Study",
+      "Rhystic Tutor",
+      "Set Phasers to . . .",
+      "Shoot the Sheriff",
+      "Sol Ring",
+      "Soul-Guide Lantern",
+      "Spyglass Siren",
+      "Starting Town",
+      "Strategic Betrayal",
+      "Superior Spider-Man",
+      "The Destined",
+      "The Mind Stone",
+      "The One Ring",
+      "The Soul Stone",
+      "Three Steps Ahead",
+      "Tishana's Tidebinder",
+      "Torpor Orb",
+      "Traveling Chocobo",
+      "Unholy Annex // Ritual Chamber",
+      "Urza's Saga",
+      "Uthros, Titanic Godcore",
+      "Wasp"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

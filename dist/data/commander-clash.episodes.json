@@ -1,5 +1,17 @@
 [
   {
+    "id": "best-card-in-each-3-color-combination",
+    "title": "Best Card in Each 3-Color Combination",
+    "published": "2026-11-24T16:00:12.000Z",
+    "duration": 5034,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/0ec33500-52b4-4bb3-8efd-4703ab436ed2/Commander_Clash_Podcast_279_Bestincolor2.mp3",
+    "episodeUrl": "https://www.mtggoldfish.com",
+    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "processed": true,
+    "source": "MTGGoldfish Commander Clash Podcast RSS",
+    "cueSheet": "./data/best-card-in-each-3-color-combination.cues.json"
+  },
+  {
     "id": "sh-t-magic-players-say",
     "title": "Sh*t Magic Players Say",
     "published": "2026-11-17T02:53:00.000Z",
@@ -7,9 +19,9 @@
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/fc051563-cfa1-4116-a251-b1b4e5187ea5/Clash_Podcast_278_Sht that Magic Players Say.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "cueSheet": "./data/sh-t-magic-players-say.cues.json",
     "processed": true,
-    "source": "MTGGoldfish Commander Clash Podcast RSS",
-    "cueSheet": "./data/sh-t-magic-players-say.cues.json"
+    "source": "MTGGoldfish Commander Clash Podcast RSS"
   },
   {
     "id": "most-relevant-star-trek-cards-for-commander",
@@ -216,17 +228,6 @@
     "published": "2026-07-14T15:00:13.000Z",
     "duration": 3863,
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/e7a8163f-7b44-427d-914e-1fd8089de743/commander_clash_podcast_260_legendary_situation.mp3",
-    "episodeUrl": "https://www.mtggoldfish.com",
-    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
-    "processed": false,
-    "source": "MTGGoldfish Commander Clash Podcast RSS"
-  },
-  {
-    "id": "commander-mechanics-ranked",
-    "title": "Commander Mechanics Ranked",
-    "published": "2026-07-07T15:00:12.000Z",
-    "duration": 4687,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/d3e631ff-c5cc-45a3-88f3-5e619373f7ea/commander_clash_podcast_259_commander_mechanics_ranked.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
     "processed": false,
