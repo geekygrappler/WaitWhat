@@ -1,0 +1,1723 @@
+[
+  {
+    "track": "mentioned",
+    "start": 152.92,
+    "end": 182.92,
+    "cardId": "b3e1176b-6b7e-481e-ba19-3799ddfad470",
+    "cardName": "Sisay",
+    "confidence": 0.55,
+    "needsReview": true,
+    "card": {
+      "name": "Sisay",
+      "manaCost": "",
+      "typeLine": "Vanguard",
+      "oracleText": "Whenever you tap a land for mana, add one mana of any type that land produced.",
+      "image": "https://cards.scryfall.io/normal/front/b/3/b3e1176b-6b7e-481e-ba19-3799ddfad470.jpg?1783946789"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 177.12,
+    "end": 207.12,
+    "cardId": "69c9e4a5-735f-471c-ab1a-6e6d50ba5724",
+    "cardName": "Deep Spawn",
+    "confidence": 0.75,
+    "needsReview": true,
+    "card": {
+      "name": "Deep Spawn",
+      "manaCost": "{5}{U}{U}{U}",
+      "typeLine": "Creature — Homarid",
+      "oracleText": "Trample\nAt the beginning of your upkeep, sacrifice this creature unless you mill two cards.\n{U}: This creature gains shroud until end of turn and doesn't untap during your next untap step. Tap this creature. (A creature with shroud can't be the target of spells or abilities.)",
+      "image": "https://cards.scryfall.io/normal/front/6/9/69c9e4a5-735f-471c-ab1a-6e6d50ba5724.jpg?1783947913"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 321.94,
+    "end": 351.94,
+    "cardId": "7054012b-4f9d-44a0-aaf9-7fd3bddc7b2d",
+    "cardName": "Slickshot Show-Off",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Slickshot Show-Off",
+      "manaCost": "{1}{R}",
+      "typeLine": "Creature — Bird Wizard",
+      "oracleText": "Flying, haste\nWhenever you cast a noncreature spell, this creature gets +2/+0 until end of turn.\nPlot {1}{R} (You may pay {1}{R} and exile this card from your hand. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery.)",
+      "image": "https://cards.scryfall.io/normal/front/7/0/7054012b-4f9d-44a0-aaf9-7fd3bddc7b2d.jpg?1783911814"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 323.48,
+    "end": 353.48,
+    "cardId": "f32302f1-b54f-4489-9d0b-9b771e59da06",
+    "cardName": "Mightform Harmonizer",
+    "confidence": 0.885,
+    "needsReview": true,
+    "card": {
+      "name": "Mightform Harmonizer",
+      "manaCost": "{2}{G}{G}",
+      "typeLine": "Creature — Insect Druid",
+      "oracleText": "Landfall — Whenever a land you control enters, double the power of target creature you control until end of turn.\nWarp {2}{G} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)",
+      "image": "https://cards.scryfall.io/normal/front/f/3/f32302f1-b54f-4489-9d0b-9b771e59da06.jpg?1783905933"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 400.66,
+    "end": 430.66,
+    "cardId": "b5e81649-9954-424c-89d1-f87d73b66047",
+    "cardName": "Fatal Push",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Fatal Push",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Destroy target creature if it has mana value 2 or less.\nRevolt — Destroy that creature if it has mana value 4 or less instead if a permanent left the battlefield under your control this turn.",
+      "image": "https://cards.scryfall.io/normal/front/b/5/b5e81649-9954-424c-89d1-f87d73b66047.jpg?1783936764"
+    },
+    "cards": [
+      {
+        "cardId": "b5e81649-9954-424c-89d1-f87d73b66047",
+        "cardName": "Fatal Push",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Fatal Push",
+          "manaCost": "{B}",
+          "typeLine": "Instant",
+          "oracleText": "Destroy target creature if it has mana value 2 or less.\nRevolt — Destroy that creature if it has mana value 4 or less instead if a permanent left the battlefield under your control this turn.",
+          "image": "https://cards.scryfall.io/normal/front/b/5/b5e81649-9954-424c-89d1-f87d73b66047.jpg?1783936764"
+        }
+      },
+      {
+        "cardId": "d573ef03-4730-45aa-93dd-e45ac1dbaf4a",
+        "cardName": "Lightning Bolt",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Lightning Bolt",
+          "manaCost": "{R}",
+          "typeLine": "Instant",
+          "oracleText": "Lightning Bolt deals 3 damage to any target.",
+          "image": "https://cards.scryfall.io/normal/front/d/5/d573ef03-4730-45aa-93dd-e45ac1dbaf4a.jpg?1783948684"
+        }
+      },
+      {
+        "cardId": "f9b2ff2a-6dfe-4635-8da2-22d525e82b94",
+        "cardName": "Shock",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Shock",
+          "manaCost": "{R}",
+          "typeLine": "Instant",
+          "oracleText": "Shock deals 2 damage to any target.",
+          "image": "https://cards.scryfall.io/normal/front/f/9/f9b2ff2a-6dfe-4635-8da2-22d525e82b94.jpg?1783946552"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 455.02,
+    "end": 485.02,
+    "cardId": "bc7e0407-fea1-43ef-8580-82271e440bb3",
+    "cardName": "Evolving Wilds",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Evolving Wilds",
+      "manaCost": "",
+      "typeLine": "Land",
+      "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+      "image": "https://cards.scryfall.io/normal/front/b/c/bc7e0407-fea1-43ef-8580-82271e440bb3.jpg?1783941954"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 457.42,
+    "end": 487.42,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    },
+    "cards": [
+      {
+        "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+        "cardName": "Badgermole Cub",
+        "confidence": 0.98,
+        "needsReview": false,
+        "card": {
+          "name": "Badgermole Cub",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Badger Mole",
+          "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+          "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+        }
+      },
+      {
+        "cardId": "a36e682d-b43d-4e08-bf5b-70d7e924dbe5",
+        "cardName": "Stormchaser's Talent",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Stormchaser's Talent",
+          "manaCost": "{U}",
+          "typeLine": "Enchantment — Class",
+          "oracleText": "(Gain the next level as a sorcery to add its ability.)\nWhen this Class enters, create a 1/1 blue and red Otter creature token with prowess.\n{3}{U}: Level 2\nWhen this Class becomes level 2, return target instant or sorcery card from your graveyard to your hand.\n{5}{U}: Level 3\nWhenever you cast an instant or sorcery spell, create a 1/1 blue and red Otter creature token with prowess.",
+          "image": "https://cards.scryfall.io/normal/front/a/3/a36e682d-b43d-4e08-bf5b-70d7e924dbe5.jpg?1786399178"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 481.54,
+    "end": 511.54,
+    "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+    "cardName": "Amalia Benavides Aguirre",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Amalia Benavides Aguirre",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Scout",
+      "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+      "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 488.66,
+    "end": 518.6600000000001,
+    "cardId": "52e4c0f8-d5f0-4224-9974-190606911480",
+    "cardName": "Wildgrowth Walker",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Wildgrowth Walker",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Elemental",
+      "oracleText": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+      "image": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1783935714"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 492.72,
+    "end": 522.72,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 494.84,
+    "end": 524.8399999999999,
+    "cardId": "4620cc3b-e401-4096-b310-fed080806344",
+    "cardName": "Academic Dispute",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Academic Dispute",
+      "manaCost": "{R}",
+      "typeLine": "Instant",
+      "oracleText": "Target creature blocks this turn if able. You may have it gain reach until end of turn.\nLearn. (You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.)",
+      "image": "https://cards.scryfall.io/normal/front/4/6/4620cc3b-e401-4096-b310-fed080806344.jpg?1783927359"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 496.54,
+    "end": 526.54,
+    "cardId": "eef5a0ae-5907-42c9-a097-3f973737e392",
+    "cardName": "Monstrous Rage",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Monstrous Rage",
+      "manaCost": "{R}",
+      "typeLine": "Instant",
+      "oracleText": "Target creature gets +2/+0 until end of turn. Create a Monster Role token attached to it. (If you control another Role on it, put that one into the graveyard. Enchanted creature gets +1/+1 and has trample.)",
+      "image": "https://cards.scryfall.io/normal/front/e/e/eef5a0ae-5907-42c9-a097-3f973737e392.jpg?1783915091"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 504.06,
+    "end": 534.06,
+    "cardId": "52e4c0f8-d5f0-4224-9974-190606911480",
+    "cardName": "Wildgrowth Walker",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Wildgrowth Walker",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Elemental",
+      "oracleText": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+      "image": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1783935714"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 509.54,
+    "end": 539.54,
+    "cardId": "5feba5d6-99a6-4e9b-8a7d-90d955868fc3",
+    "cardName": "Basking Broodscale",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Basking Broodscale",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Eldrazi Lizard",
+      "oracleText": "Devoid (This card has no color.)\n{1}{G}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)\nWhenever one or more +1/+1 counters are put on this creature, you may create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+      "image": "https://cards.scryfall.io/normal/front/5/f/5feba5d6-99a6-4e9b-8a7d-90d955868fc3.jpg?1783911263"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 514.1,
+    "end": 544.1,
+    "cardId": "a178cfe8-f9fa-4255-88d0-54a0bed079f5",
+    "cardName": "Malevolent Rumble",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Malevolent Rumble",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Reveal the top four cards of your library. You may put a permanent card from among them into your hand. Put the rest into your graveyard. Create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+      "image": "https://cards.scryfall.io/normal/front/a/1/a178cfe8-f9fa-4255-88d0-54a0bed079f5.jpg?1783911259"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 528.22,
+    "end": 558.22,
+    "cardId": "5feba5d6-99a6-4e9b-8a7d-90d955868fc3",
+    "cardName": "Basking Broodscale",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Basking Broodscale",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Eldrazi Lizard",
+      "oracleText": "Devoid (This card has no color.)\n{1}{G}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)\nWhenever one or more +1/+1 counters are put on this creature, you may create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+      "image": "https://cards.scryfall.io/normal/front/5/f/5feba5d6-99a6-4e9b-8a7d-90d955868fc3.jpg?1783911263"
+    },
+    "cards": [
+      {
+        "cardId": "5feba5d6-99a6-4e9b-8a7d-90d955868fc3",
+        "cardName": "Basking Broodscale",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Basking Broodscale",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Eldrazi Lizard",
+          "oracleText": "Devoid (This card has no color.)\n{1}{G}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)\nWhenever one or more +1/+1 counters are put on this creature, you may create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+          "image": "https://cards.scryfall.io/normal/front/5/f/5feba5d6-99a6-4e9b-8a7d-90d955868fc3.jpg?1783911263"
+        }
+      },
+      {
+        "cardId": "7e4b42e5-0e60-4148-907e-456d9f3043be",
+        "cardName": "Blade of the Bloodchief",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Blade of the Bloodchief",
+          "manaCost": "{1}",
+          "typeLine": "Artifact — Equipment",
+          "oracleText": "Whenever a creature dies, put a +1/+1 counter on equipped creature. If equipped creature is a Vampire, put two +1/+1 counters on it instead.\nEquip {1}",
+          "image": "https://cards.scryfall.io/normal/front/7/e/7e4b42e5-0e60-4148-907e-456d9f3043be.jpg?1783942128"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 537.66,
+    "end": 567.66,
+    "cardId": "a178cfe8-f9fa-4255-88d0-54a0bed079f5",
+    "cardName": "Malevolent Rumble",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Malevolent Rumble",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Reveal the top four cards of your library. You may put a permanent card from among them into your hand. Put the rest into your graveyard. Create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+      "image": "https://cards.scryfall.io/normal/front/a/1/a178cfe8-f9fa-4255-88d0-54a0bed079f5.jpg?1783911259"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 550.4,
+    "end": 580.4,
+    "cardId": "5feba5d6-99a6-4e9b-8a7d-90d955868fc3",
+    "cardName": "Basking Broodscale",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Basking Broodscale",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Eldrazi Lizard",
+      "oracleText": "Devoid (This card has no color.)\n{1}{G}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)\nWhenever one or more +1/+1 counters are put on this creature, you may create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+      "image": "https://cards.scryfall.io/normal/front/5/f/5feba5d6-99a6-4e9b-8a7d-90d955868fc3.jpg?1783911263"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 566.44,
+    "end": 596.44,
+    "cardId": "a178cfe8-f9fa-4255-88d0-54a0bed079f5",
+    "cardName": "Malevolent Rumble",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Malevolent Rumble",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Reveal the top four cards of your library. You may put a permanent card from among them into your hand. Put the rest into your graveyard. Create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+      "image": "https://cards.scryfall.io/normal/front/a/1/a178cfe8-f9fa-4255-88d0-54a0bed079f5.jpg?1783911259"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 581.2,
+    "end": 611.2,
+    "cardId": "5feba5d6-99a6-4e9b-8a7d-90d955868fc3",
+    "cardName": "Basking Broodscale",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Basking Broodscale",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Eldrazi Lizard",
+      "oracleText": "Devoid (This card has no color.)\n{1}{G}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)\nWhenever one or more +1/+1 counters are put on this creature, you may create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+      "image": "https://cards.scryfall.io/normal/front/5/f/5feba5d6-99a6-4e9b-8a7d-90d955868fc3.jpg?1783911263"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 591.2,
+    "end": 621.2,
+    "cardId": "9d710a97-062f-4773-b6c6-8aeddeb3b6e8",
+    "cardName": "Impulse",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Impulse",
+      "manaCost": "{1}{U}",
+      "typeLine": "Instant",
+      "oracleText": "Look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.",
+      "image": "https://cards.scryfall.io/normal/front/9/d/9d710a97-062f-4773-b6c6-8aeddeb3b6e8.jpg?1783947000"
+    },
+    "cards": [
+      {
+        "cardId": "9d710a97-062f-4773-b6c6-8aeddeb3b6e8",
+        "cardName": "Impulse",
+        "confidence": 0.98,
+        "needsReview": false,
+        "card": {
+          "name": "Impulse",
+          "manaCost": "{1}{U}",
+          "typeLine": "Instant",
+          "oracleText": "Look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.",
+          "image": "https://cards.scryfall.io/normal/front/9/d/9d710a97-062f-4773-b6c6-8aeddeb3b6e8.jpg?1783947000"
+        }
+      },
+      {
+        "cardId": "a178cfe8-f9fa-4255-88d0-54a0bed079f5",
+        "cardName": "Malevolent Rumble",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Malevolent Rumble",
+          "manaCost": "{1}{G}",
+          "typeLine": "Sorcery",
+          "oracleText": "Reveal the top four cards of your library. You may put a permanent card from among them into your hand. Put the rest into your graveyard. Create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+          "image": "https://cards.scryfall.io/normal/front/a/1/a178cfe8-f9fa-4255-88d0-54a0bed079f5.jpg?1783911259"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 619.2,
+    "end": 649.2,
+    "cardId": "ba6b6fc5-5077-4812-b8e9-906783dbaf67",
+    "cardName": "Ponder",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ponder",
+      "manaCost": "{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Look at the top three cards of your library, then put them back in any order. You may shuffle.\nDraw a card.",
+      "image": "https://cards.scryfall.io/normal/front/b/a/ba6b6fc5-5077-4812-b8e9-906783dbaf67.jpg?1783942899"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 624.56,
+    "end": 654.56,
+    "cardId": "a178cfe8-f9fa-4255-88d0-54a0bed079f5",
+    "cardName": "Malevolent Rumble",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Malevolent Rumble",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Reveal the top four cards of your library. You may put a permanent card from among them into your hand. Put the rest into your graveyard. Create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\"",
+      "image": "https://cards.scryfall.io/normal/front/a/1/a178cfe8-f9fa-4255-88d0-54a0bed079f5.jpg?1783911259"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 634.04,
+    "end": 664.04,
+    "cardId": "7dcdf1db-bfaf-4160-8003-1fa2e56b00dc",
+    "cardName": "Hardened Scales",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Hardened Scales",
+      "manaCost": "{G}",
+      "typeLine": "Enchantment",
+      "oracleText": "If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead.",
+      "image": "https://cards.scryfall.io/normal/front/7/d/7dcdf1db-bfaf-4160-8003-1fa2e56b00dc.jpg?1783939069"
+    },
+    "cards": [
+      {
+        "cardId": "7dcdf1db-bfaf-4160-8003-1fa2e56b00dc",
+        "cardName": "Hardened Scales",
+        "confidence": 0.97,
+        "needsReview": false,
+        "card": {
+          "name": "Hardened Scales",
+          "manaCost": "{G}",
+          "typeLine": "Enchantment",
+          "oracleText": "If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead.",
+          "image": "https://cards.scryfall.io/normal/front/7/d/7dcdf1db-bfaf-4160-8003-1fa2e56b00dc.jpg?1783939069"
+        }
+      },
+      {
+        "cardId": "8690cbcc-f8fd-41f7-9e28-e61c12b04014",
+        "cardName": "Yawgmoth, Thran Physician",
+        "confidence": 0.97,
+        "needsReview": false,
+        "card": {
+          "name": "Yawgmoth, Thran Physician",
+          "manaCost": "{2}{B}{B}",
+          "typeLine": "Legendary Creature — Human Cleric",
+          "oracleText": "Protection from Humans\nPay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.\n{B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+          "image": "https://cards.scryfall.io/normal/front/8/6/8690cbcc-f8fd-41f7-9e28-e61c12b04014.jpg?1783933118"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 653.8,
+    "end": 683.8,
+    "cardId": "eef5a0ae-5907-42c9-a097-3f973737e392",
+    "cardName": "Monstrous Rage",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Monstrous Rage",
+      "manaCost": "{R}",
+      "typeLine": "Instant",
+      "oracleText": "Target creature gets +2/+0 until end of turn. Create a Monster Role token attached to it. (If you control another Role on it, put that one into the graveyard. Enchanted creature gets +1/+1 and has trample.)",
+      "image": "https://cards.scryfall.io/normal/front/e/e/eef5a0ae-5907-42c9-a097-3f973737e392.jpg?1783915091"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 656.92,
+    "end": 686.92,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 670.54,
+    "end": 700.54,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 676.74,
+    "end": 706.74,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 680.56,
+    "end": 710.56,
+    "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+    "cardName": "Amalia Benavides Aguirre",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Amalia Benavides Aguirre",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Scout",
+      "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+      "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+    },
+    "cards": [
+      {
+        "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+        "cardName": "Amalia Benavides Aguirre",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Amalia Benavides Aguirre",
+          "manaCost": "{W}{B}",
+          "typeLine": "Legendary Creature — Vampire Scout",
+          "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+          "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+        }
+      },
+      {
+        "cardId": "52e4c0f8-d5f0-4224-9974-190606911480",
+        "cardName": "Wildgrowth Walker",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Wildgrowth Walker",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Elemental",
+          "oracleText": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+          "image": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1783935714"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 683.02,
+    "end": 713.02,
+    "cardId": "52e4c0f8-d5f0-4224-9974-190606911480",
+    "cardName": "Wildgrowth Walker",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Wildgrowth Walker",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Elemental",
+      "oracleText": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+      "image": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1783935714"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 693.1,
+    "end": 723.1,
+    "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+    "cardName": "Amalia Benavides Aguirre",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Amalia Benavides Aguirre",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Scout",
+      "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+      "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 695.02,
+    "end": 725.02,
+    "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+    "cardName": "Amalia Benavides Aguirre",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Amalia Benavides Aguirre",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Scout",
+      "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+      "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 697.9,
+    "end": 727.9,
+    "cardId": "52e4c0f8-d5f0-4224-9974-190606911480",
+    "cardName": "Wildgrowth Walker",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Wildgrowth Walker",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Elemental",
+      "oracleText": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+      "image": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1783935714"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 701.78,
+    "end": 731.78,
+    "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+    "cardName": "Amalia Benavides Aguirre",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Amalia Benavides Aguirre",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Scout",
+      "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+      "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+    },
+    "cards": [
+      {
+        "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+        "cardName": "Amalia Benavides Aguirre",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Amalia Benavides Aguirre",
+          "manaCost": "{W}{B}",
+          "typeLine": "Legendary Creature — Vampire Scout",
+          "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+          "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+        }
+      },
+      {
+        "cardId": "52e4c0f8-d5f0-4224-9974-190606911480",
+        "cardName": "Wildgrowth Walker",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Wildgrowth Walker",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Elemental",
+          "oracleText": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+          "image": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1783935714"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 711.02,
+    "end": 741.02,
+    "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+    "cardName": "Amalia Benavides Aguirre",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Amalia Benavides Aguirre",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Scout",
+      "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+      "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+    },
+    "cards": [
+      {
+        "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+        "cardName": "Amalia Benavides Aguirre",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Amalia Benavides Aguirre",
+          "manaCost": "{W}{B}",
+          "typeLine": "Legendary Creature — Vampire Scout",
+          "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+          "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+        }
+      },
+      {
+        "cardId": "52e4c0f8-d5f0-4224-9974-190606911480",
+        "cardName": "Wildgrowth Walker",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Wildgrowth Walker",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Elemental",
+          "oracleText": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+          "image": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1783935714"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 714.62,
+    "end": 744.62,
+    "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+    "cardName": "Amalia Benavides Aguirre",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Amalia Benavides Aguirre",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Scout",
+      "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+      "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 720.82,
+    "end": 750.82,
+    "cardId": "9acf80a5-f2ca-45b4-aca8-fbc690e35401",
+    "cardName": "Amalia Benavides Aguirre",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Amalia Benavides Aguirre",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Scout",
+      "oracleText": "Ward—Pay 3 life.\nWhenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+      "image": "https://cards.scryfall.io/normal/front/9/a/9acf80a5-f2ca-45b4-aca8-fbc690e35401.jpg?1783913735"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 723.16,
+    "end": 753.16,
+    "cardId": "52e4c0f8-d5f0-4224-9974-190606911480",
+    "cardName": "Wildgrowth Walker",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Wildgrowth Walker",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Elemental",
+      "oracleText": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+      "image": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1783935714"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 727.82,
+    "end": 757.82,
+    "cardId": "52e4c0f8-d5f0-4224-9974-190606911480",
+    "cardName": "Wildgrowth Walker",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Wildgrowth Walker",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Elemental",
+      "oracleText": "Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.",
+      "image": "https://cards.scryfall.io/normal/front/5/2/52e4c0f8-d5f0-4224-9974-190606911480.jpg?1783935714"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 741.6,
+    "end": 771.6,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 798.12,
+    "end": 828.12,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 806.56,
+    "end": 836.56,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 819.98,
+    "end": 849.98,
+    "cardId": "4620cc3b-e401-4096-b310-fed080806344",
+    "cardName": "Academic Dispute",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Academic Dispute",
+      "manaCost": "{R}",
+      "typeLine": "Instant",
+      "oracleText": "Target creature blocks this turn if able. You may have it gain reach until end of turn.\nLearn. (You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.)",
+      "image": "https://cards.scryfall.io/normal/front/4/6/4620cc3b-e401-4096-b310-fed080806344.jpg?1783927359"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 862.42,
+    "end": 892.42,
+    "cardId": "4620cc3b-e401-4096-b310-fed080806344",
+    "cardName": "Academic Dispute",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Academic Dispute",
+      "manaCost": "{R}",
+      "typeLine": "Instant",
+      "oracleText": "Target creature blocks this turn if able. You may have it gain reach until end of turn.\nLearn. (You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.)",
+      "image": "https://cards.scryfall.io/normal/front/4/6/4620cc3b-e401-4096-b310-fed080806344.jpg?1783927359"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 882.28,
+    "end": 912.28,
+    "cardId": "1c9b692a-e832-4612-a6ec-93b52f6a0410",
+    "cardName": "Burning Wish",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Burning Wish",
+      "manaCost": "{1}{R}",
+      "typeLine": "Sorcery",
+      "oracleText": "You may reveal a sorcery card you own from outside the game and put it into your hand. Exile Burning Wish.",
+      "image": "https://cards.scryfall.io/normal/front/1/c/1c9b692a-e832-4612-a6ec-93b52f6a0410.jpg?1783945119"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 885.84,
+    "end": 915.84,
+    "cardId": "1b58856a-f88e-4625-8636-62b5c717b956",
+    "cardName": "Violent Outburst",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Violent Outburst",
+      "manaCost": "{1}{R}{G}",
+      "typeLine": "Instant",
+      "oracleText": "Cascade (When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order.)\nCreatures you control get +1/+0 until end of turn.",
+      "image": "https://cards.scryfall.io/normal/front/1/b/1b58856a-f88e-4625-8636-62b5c717b956.jpg?1783942428"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 927.28,
+    "end": 957.28,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 948.14,
+    "end": 978.14,
+    "cardId": "5b3287f6-2556-4ee2-8c36-d2fcb92f9e04",
+    "cardName": "Summitfest Closing Ceremony",
+    "confidence": 0.5,
+    "needsReview": true,
+    "card": {
+      "name": "Summitfest Closing Ceremony",
+      "manaCost": "{3}{U}{R}",
+      "typeLine": "Instant",
+      "oracleText": "Starting intensity 3\nCovercast — Whenever you cast another instant or sorcery spell, if five or more mana was spent to cast it, this card intensifies.\nAdd X {U} and X {R}, where X is this spell's intensity.\nDraw a card.",
+      "image": "https://cards.scryfall.io/normal/front/5/b/5b3287f6-2556-4ee2-8c36-d2fcb92f9e04.jpg?1783903409"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 953.82,
+    "end": 983.82,
+    "cardId": "0a07cba3-2e8d-48ec-a6f8-4d2edfcd833d",
+    "cardName": "Vampiric Tutor",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Vampiric Tutor",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Search your library for a card, then shuffle and put that card on top. You lose 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/0/a/0a07cba3-2e8d-48ec-a6f8-4d2edfcd833d.jpg?1783946991"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 957.86,
+    "end": 987.86,
+    "cardId": "711d4d54-5520-4de8-9b93-79902ed8e562",
+    "cardName": "Demonic Tutor",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Demonic Tutor",
+      "manaCost": "{1}{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Search your library for a card, put that card into your hand, then shuffle.",
+      "image": "https://cards.scryfall.io/normal/front/7/1/711d4d54-5520-4de8-9b93-79902ed8e562.jpg?1783948696"
+    },
+    "cards": [
+      {
+        "cardId": "711d4d54-5520-4de8-9b93-79902ed8e562",
+        "cardName": "Demonic Tutor",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Demonic Tutor",
+          "manaCost": "{1}{B}",
+          "typeLine": "Sorcery",
+          "oracleText": "Search your library for a card, put that card into your hand, then shuffle.",
+          "image": "https://cards.scryfall.io/normal/front/7/1/711d4d54-5520-4de8-9b93-79902ed8e562.jpg?1783948696"
+        }
+      },
+      {
+        "cardId": "0a07cba3-2e8d-48ec-a6f8-4d2edfcd833d",
+        "cardName": "Vampiric Tutor",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Vampiric Tutor",
+          "manaCost": "{B}",
+          "typeLine": "Instant",
+          "oracleText": "Search your library for a card, then shuffle and put that card on top. You lose 2 life.",
+          "image": "https://cards.scryfall.io/normal/front/0/a/0a07cba3-2e8d-48ec-a6f8-4d2edfcd833d.jpg?1783946991"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 961.86,
+    "end": 991.86,
+    "cardId": "0a07cba3-2e8d-48ec-a6f8-4d2edfcd833d",
+    "cardName": "Vampiric Tutor",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Vampiric Tutor",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Search your library for a card, then shuffle and put that card on top. You lose 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/0/a/0a07cba3-2e8d-48ec-a6f8-4d2edfcd833d.jpg?1783946991"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 965.56,
+    "end": 995.56,
+    "cardId": "928036c9-11b8-493e-b9f2-8fbd3487cd19",
+    "cardName": "Minsc & Boo, Timeless Heroes",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Minsc & Boo, Timeless Heroes",
+      "manaCost": "{2}{R}{G}",
+      "typeLine": "Legendary Planeswalker — Minsc",
+      "oracleText": "When Minsc & Boo enters and at the beginning of your upkeep, you may create Boo, a legendary 1/1 red Hamster creature token with trample and haste.\n+1: Put three +1/+1 counters on up to one target creature with trample or haste.\n−2: Sacrifice a creature. When you do, Minsc & Boo deals X damage to any target, where X is that creature's power. If the sacrificed creature was a Hamster, draw X cards.\nMinsc & Boo, Timeless Heroes can be your commander.",
+      "image": "https://cards.scryfall.io/normal/front/9/2/928036c9-11b8-493e-b9f2-8fbd3487cd19.jpg?1790212691"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1202.02,
+    "end": 1232.02,
+    "cardId": "b6876d9e-0908-43ac-8542-09c7aa02b5ba",
+    "cardName": "Tarmogoyf",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Tarmogoyf",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Lhurgoyf",
+      "oracleText": "Tarmogoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.",
+      "image": "https://cards.scryfall.io/normal/front/b/6/b6876d9e-0908-43ac-8542-09c7aa02b5ba.jpg?1783943094"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1205.78,
+    "end": 1235.78,
+    "cardId": "b6876d9e-0908-43ac-8542-09c7aa02b5ba",
+    "cardName": "Tarmogoyf",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Tarmogoyf",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Lhurgoyf",
+      "oracleText": "Tarmogoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.",
+      "image": "https://cards.scryfall.io/normal/front/b/6/b6876d9e-0908-43ac-8542-09c7aa02b5ba.jpg?1783943094"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1283.78,
+    "end": 1313.78,
+    "cardId": "80c9f81c-a6d7-4ffd-b2c8-01ef025b272f",
+    "cardName": "The Destined",
+    "confidence": 0.7,
+    "needsReview": true,
+    "card": {
+      "name": "The Destined",
+      "manaCost": "",
+      "typeLine": "Hero",
+      "oracleText": "Spells you control that target a creature you control cost {2} less to cast.",
+      "image": "https://cards.scryfall.io/normal/front/8/0/80c9f81c-a6d7-4ffd-b2c8-01ef025b272f.jpg?1783939394"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1387.04,
+    "end": 1417.04,
+    "cardId": "bc7e0407-fea1-43ef-8580-82271e440bb3",
+    "cardName": "Evolving Wilds",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Evolving Wilds",
+      "manaCost": "",
+      "typeLine": "Land",
+      "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+      "image": "https://cards.scryfall.io/normal/front/b/c/bc7e0407-fea1-43ef-8580-82271e440bb3.jpg?1783941954"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1391,
+    "end": 1421,
+    "cardId": "d573ef03-4730-45aa-93dd-e45ac1dbaf4a",
+    "cardName": "Lightning Bolt",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Bolt",
+      "manaCost": "{R}",
+      "typeLine": "Instant",
+      "oracleText": "Lightning Bolt deals 3 damage to any target.",
+      "image": "https://cards.scryfall.io/normal/front/d/5/d573ef03-4730-45aa-93dd-e45ac1dbaf4a.jpg?1783948684"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1488.56,
+    "end": 1518.56,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    },
+    "cards": [
+      {
+        "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+        "cardName": "Badgermole Cub",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Badgermole Cub",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Badger Mole",
+          "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+          "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+        }
+      },
+      {
+        "cardId": "a9738cda-adb1-47fb-9f4c-ecd930228c4d",
+        "cardName": "Ragavan, Nimble Pilferer",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Ragavan, Nimble Pilferer",
+          "manaCost": "{R}",
+          "typeLine": "Legendary Creature — Monkey Pirate",
+          "oracleText": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
+          "image": "https://cards.scryfall.io/normal/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg?1791803835"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1494.44,
+    "end": 1524.44,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1511.74,
+    "end": 1541.74,
+    "cardId": "b6876d9e-0908-43ac-8542-09c7aa02b5ba",
+    "cardName": "Tarmogoyf",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Tarmogoyf",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Lhurgoyf",
+      "oracleText": "Tarmogoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.",
+      "image": "https://cards.scryfall.io/normal/front/b/6/b6876d9e-0908-43ac-8542-09c7aa02b5ba.jpg?1783943094"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1532.62,
+    "end": 1562.62,
+    "cardId": "f8ac5006-91bd-4803-93da-f87cf196dd2f",
+    "cardName": "Serra Angel",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Serra Angel",
+      "manaCost": "{3}{W}{W}",
+      "typeLine": "Creature — Angel",
+      "oracleText": "Flying\nVigilance (Attacking doesn't cause this creature to tap.)",
+      "image": "https://cards.scryfall.io/normal/front/f/8/f8ac5006-91bd-4803-93da-f87cf196dd2f.jpg?1783948710"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1540.5,
+    "end": 1570.5,
+    "cardId": "f8ac5006-91bd-4803-93da-f87cf196dd2f",
+    "cardName": "Serra Angel",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Serra Angel",
+      "manaCost": "{3}{W}{W}",
+      "typeLine": "Creature — Angel",
+      "oracleText": "Flying\nVigilance (Attacking doesn't cause this creature to tap.)",
+      "image": "https://cards.scryfall.io/normal/front/f/8/f8ac5006-91bd-4803-93da-f87cf196dd2f.jpg?1783948710"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1600.72,
+    "end": 1630.72,
+    "cardId": "b56dc1ed-3810-4b1e-b6ad-d1ab07d47b4c",
+    "cardName": "Aang",
+    "confidence": 0.5,
+    "needsReview": true,
+    "card": {
+      "name": "Aang",
+      "manaCost": "",
+      "typeLine": "Card",
+      "oracleText": "(Theme color: {W})",
+      "image": "https://cards.scryfall.io/normal/front/b/5/b56dc1ed-3810-4b1e-b6ad-d1ab07d47b4c.jpg?1783905028"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1613.76,
+    "end": 1643.76,
+    "cardId": "b56dc1ed-3810-4b1e-b6ad-d1ab07d47b4c",
+    "cardName": "Aang",
+    "confidence": 0.5,
+    "needsReview": true,
+    "card": {
+      "name": "Aang",
+      "manaCost": "",
+      "typeLine": "Card",
+      "oracleText": "(Theme color: {W})",
+      "image": "https://cards.scryfall.io/normal/front/b/5/b56dc1ed-3810-4b1e-b6ad-d1ab07d47b4c.jpg?1783905028"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1636.54,
+    "end": 1666.54,
+    "cardId": "eee9e106-a248-49d2-b8c8-6bbcd56ce739",
+    "cardName": "Mind Twist",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Mind Twist",
+      "manaCost": "{X}{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player discards X cards at random.",
+      "image": "https://cards.scryfall.io/normal/front/e/e/eee9e106-a248-49d2-b8c8-6bbcd56ce739.jpg?1783948693"
+    },
+    "cards": [
+      {
+        "cardId": "eee9e106-a248-49d2-b8c8-6bbcd56ce739",
+        "cardName": "Mind Twist",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mind Twist",
+          "manaCost": "{X}{B}",
+          "typeLine": "Sorcery",
+          "oracleText": "Target player discards X cards at random.",
+          "image": "https://cards.scryfall.io/normal/front/e/e/eee9e106-a248-49d2-b8c8-6bbcd56ce739.jpg?1783948693"
+        }
+      },
+      {
+        "cardId": "2f8f22fb-7291-4517-9b15-e98501f2856b",
+        "cardName": "Splinter Twin",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Splinter Twin",
+          "manaCost": "{2}{R}{R}",
+          "typeLine": "Enchantment — Aura",
+          "oracleText": "Enchant creature\nEnchanted creature has \"{T}: Create a token that's a copy of this creature, except it has haste. Exile that token at the beginning of the next end step.\"",
+          "image": "https://cards.scryfall.io/normal/front/2/f/2f8f22fb-7291-4517-9b15-e98501f2856b.jpg?1783941970"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1648.3,
+    "end": 1678.3,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1652.8,
+    "end": 1682.8,
+    "cardId": "b6876d9e-0908-43ac-8542-09c7aa02b5ba",
+    "cardName": "Tarmogoyf",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Tarmogoyf",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Lhurgoyf",
+      "oracleText": "Tarmogoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.",
+      "image": "https://cards.scryfall.io/normal/front/b/6/b6876d9e-0908-43ac-8542-09c7aa02b5ba.jpg?1783943094"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1656.24,
+    "end": 1686.24,
+    "cardId": "d573ef03-4730-45aa-93dd-e45ac1dbaf4a",
+    "cardName": "Lightning Bolt",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Lightning Bolt",
+      "manaCost": "{R}",
+      "typeLine": "Instant",
+      "oracleText": "Lightning Bolt deals 3 damage to any target.",
+      "image": "https://cards.scryfall.io/normal/front/d/5/d573ef03-4730-45aa-93dd-e45ac1dbaf4a.jpg?1783948684"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1699.94,
+    "end": 1729.94,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1763.24,
+    "end": 1793.24,
+    "cardId": "3cac0ad3-5107-4ed6-a688-d44bbd65e407",
+    "cardName": "Jeskai Revelation",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Jeskai Revelation",
+      "manaCost": "{4}{U}{R}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Return target spell or permanent to its owner's hand. Jeskai Revelation deals 4 damage to any target. Create two 1/1 white Monk creature tokens with prowess. Draw two cards. You gain 4 life.",
+      "image": "https://cards.scryfall.io/normal/front/3/c/3cac0ad3-5107-4ed6-a688-d44bbd65e407.jpg?1783907311"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1779.04,
+    "end": 1809.04,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1963.24,
+    "end": 1993.24,
+    "cardId": "ce2d603a-3231-4a8c-bf39-1617586ea870",
+    "cardName": "Grizzly Bears",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Grizzly Bears",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Bear",
+      "oracleText": "",
+      "image": "https://cards.scryfall.io/normal/front/c/e/ce2d603a-3231-4a8c-bf39-1617586ea870.jpg?1783948676"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1965.26,
+    "end": 1995.26,
+    "cardId": "0ddb98e8-13fe-4786-83f7-b72c56db135a",
+    "cardName": "Hill Giant",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Hill Giant",
+      "manaCost": "{3}{R}",
+      "typeLine": "Creature — Giant",
+      "oracleText": "",
+      "image": "https://cards.scryfall.io/normal/front/0/d/0ddb98e8-13fe-4786-83f7-b72c56db135a.jpg?1783948685"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2057.3,
+    "end": 2087.3,
+    "cardId": "4dbf9bf9-75cd-4b25-a3a1-43b7e029700b",
+    "cardName": "Man-o'-War",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Man-o'-War",
+      "manaCost": "{2}{U}",
+      "typeLine": "Creature — Jellyfish",
+      "oracleText": "When this creature enters, return target creature to its owner's hand.",
+      "image": "https://cards.scryfall.io/normal/front/4/d/4dbf9bf9-75cd-4b25-a3a1-43b7e029700b.jpg?1783946999"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2062.62,
+    "end": 2092.62,
+    "cardId": "cf7df82f-937a-443f-813f-2bcc6944c5c0",
+    "cardName": "Sephiroth's Intervention",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Sephiroth's Intervention",
+      "manaCost": "{3}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Destroy target creature. You gain 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/c/f/cf7df82f-937a-443f-813f-2bcc6944c5c0.jpg?1783906612"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2084.3,
+    "end": 2114.3,
+    "cardId": "c8676f02-cf1e-4d40-a0c5-6e5a97417898",
+    "cardName": "Murder",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Murder",
+      "manaCost": "{1}{B}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Destroy target creature.",
+      "image": "https://cards.scryfall.io/normal/front/c/8/c8676f02-cf1e-4d40-a0c5-6e5a97417898.jpg?1783940492"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2087.28,
+    "end": 2117.28,
+    "cardId": "c8676f02-cf1e-4d40-a0c5-6e5a97417898",
+    "cardName": "Murder",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Murder",
+      "manaCost": "{1}{B}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Destroy target creature.",
+      "image": "https://cards.scryfall.io/normal/front/c/8/c8676f02-cf1e-4d40-a0c5-6e5a97417898.jpg?1783940492"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2113.46,
+    "end": 2143.46,
+    "cardId": "ce2d603a-3231-4a8c-bf39-1617586ea870",
+    "cardName": "Grizzly Bears",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Grizzly Bears",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Bear",
+      "oracleText": "",
+      "image": "https://cards.scryfall.io/normal/front/c/e/ce2d603a-3231-4a8c-bf39-1617586ea870.jpg?1783948676"
+    },
+    "cards": [
+      {
+        "cardId": "ce2d603a-3231-4a8c-bf39-1617586ea870",
+        "cardName": "Grizzly Bears",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Grizzly Bears",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Bear",
+          "oracleText": "",
+          "image": "https://cards.scryfall.io/normal/front/c/e/ce2d603a-3231-4a8c-bf39-1617586ea870.jpg?1783948676"
+        }
+      },
+      {
+        "cardId": "0ddb98e8-13fe-4786-83f7-b72c56db135a",
+        "cardName": "Hill Giant",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Hill Giant",
+          "manaCost": "{3}{R}",
+          "typeLine": "Creature — Giant",
+          "oracleText": "",
+          "image": "https://cards.scryfall.io/normal/front/0/d/0ddb98e8-13fe-4786-83f7-b72c56db135a.jpg?1783948685"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2135.82,
+    "end": 2165.82,
+    "cardId": "ce2d603a-3231-4a8c-bf39-1617586ea870",
+    "cardName": "Grizzly Bears",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Grizzly Bears",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Bear",
+      "oracleText": "",
+      "image": "https://cards.scryfall.io/normal/front/c/e/ce2d603a-3231-4a8c-bf39-1617586ea870.jpg?1783948676"
+    },
+    "cards": [
+      {
+        "cardId": "ce2d603a-3231-4a8c-bf39-1617586ea870",
+        "cardName": "Grizzly Bears",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Grizzly Bears",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Bear",
+          "oracleText": "",
+          "image": "https://cards.scryfall.io/normal/front/c/e/ce2d603a-3231-4a8c-bf39-1617586ea870.jpg?1783948676"
+        }
+      },
+      {
+        "cardId": "0ddb98e8-13fe-4786-83f7-b72c56db135a",
+        "cardName": "Hill Giant",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Hill Giant",
+          "manaCost": "{3}{R}",
+          "typeLine": "Creature — Giant",
+          "oracleText": "",
+          "image": "https://cards.scryfall.io/normal/front/0/d/0ddb98e8-13fe-4786-83f7-b72c56db135a.jpg?1783948685"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2164.6,
+    "end": 2194.6,
+    "cardId": "073f81e8-8c0c-4430-bd3e-95ed3625340f",
+    "cardName": "Rise of the Dark Realms",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Rise of the Dark Realms",
+      "manaCost": "{7}{B}{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Put all creature cards from all graveyards onto the battlefield under your control.",
+      "image": "https://cards.scryfall.io/normal/front/0/7/073f81e8-8c0c-4430-bd3e-95ed3625340f.jpg?1783939921"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2206.94,
+    "end": 2236.94,
+    "cardId": "6e19acff-f3dd-417a-a9ab-ea3e36c1ba61",
+    "cardName": "Doom Blade",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Doom Blade",
+      "manaCost": "{1}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Destroy target nonblack creature.",
+      "image": "https://cards.scryfall.io/normal/front/6/e/6e19acff-f3dd-417a-a9ab-ea3e36c1ba61.jpg?1783942383"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2210.82,
+    "end": 2240.82,
+    "cardId": "4e4fb50c-a81f-44d3-93c5-fa9a0b37f617",
+    "cardName": "Omnath, Locus of Creation",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Omnath, Locus of Creation",
+      "manaCost": "{R}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Elemental",
+      "oracleText": "When Omnath enters, draw a card.\nLandfall — Whenever a land you control enters, you gain 4 life if this is the first time this ability has resolved this turn. If it's the second time, add {R}{G}{W}{U}. If it's the third time, Omnath deals 4 damage to each opponent and each planeswalker you don't control.",
+      "image": "https://cards.scryfall.io/normal/front/4/e/4e4fb50c-a81f-44d3-93c5-fa9a0b37f617.jpg?1783929320"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2273.12,
+    "end": 2303.12,
+    "cardId": "ce2d603a-3231-4a8c-bf39-1617586ea870",
+    "cardName": "Grizzly Bears",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Grizzly Bears",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Bear",
+      "oracleText": "",
+      "image": "https://cards.scryfall.io/normal/front/c/e/ce2d603a-3231-4a8c-bf39-1617586ea870.jpg?1783948676"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4047.34,
+    "end": 4077.34,
+    "cardId": "3df8c148-e87d-4043-9d8b-ec72bf8b6d5d",
+    "cardName": "Thoughtseize",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Thoughtseize",
+      "manaCost": "{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player reveals their hand. You choose a nonland card from it. That player discards that card. You lose 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/3/d/3df8c148-e87d-4043-9d8b-ec72bf8b6d5d.jpg?1783942883"
+    }
+  }
+]

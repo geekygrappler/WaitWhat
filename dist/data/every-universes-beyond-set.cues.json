@@ -1,0 +1,2947 @@
+[
+  {
+    "track": "mentioned",
+    "start": 297.4,
+    "end": 327.4,
+    "cardId": "c30be387-280d-49bd-a3d1-c1636ee931ce",
+    "cardName": "Rith, the Awakener",
+    "confidence": 0.795,
+    "needsReview": true,
+    "card": {
+      "name": "Rith, the Awakener",
+      "manaCost": "{3}{R}{G}{W}",
+      "typeLine": "Legendary Creature — Dragon",
+      "oracleText": "Flying\nWhenever Rith deals combat damage to a player, you may pay {2}{G}. If you do, choose a color, then create a 1/1 green Saproling creature token for each permanent of that color.",
+      "image": "https://cards.scryfall.io/normal/front/c/3/c30be387-280d-49bd-a3d1-c1636ee931ce.jpg?1783945658"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 416.82,
+    "end": 446.82,
+    "cardId": "7542b1d1-e34d-46dc-af24-1b718034c0e4",
+    "cardName": "Iron Man, Titan of Innovation",
+    "confidence": 0.85,
+    "needsReview": true,
+    "card": {
+      "name": "Iron Man, Titan of Innovation",
+      "manaCost": "{3}{U}{R}",
+      "typeLine": "Legendary Artifact Creature — Human Hero",
+      "oracleText": "Flying, haste\nGenius Industrialist — Whenever Iron Man attacks, create a Treasure token, then you may sacrifice a noncreature artifact. If you do, search your library for an artifact card with mana value equal to 1 plus the sacrificed artifact's mana value, put it onto the battlefield tapped, then shuffle.",
+      "image": "https://cards.scryfall.io/normal/front/7/5/7542b1d1-e34d-46dc-af24-1b718034c0e4.jpg?1783909140"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 447.62,
+    "end": 477.62,
+    "cardId": "c6d16a9e-98c0-46e0-987c-f0de0915a204",
+    "cardName": "Jaws, Relentless Predator",
+    "confidence": 0.94,
+    "needsReview": false,
+    "card": {
+      "name": "Jaws, Relentless Predator",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Shark",
+      "oracleText": "Trample, haste\nWhenever Jaws deals combat damage to a player, create that many Blood tokens. (They're artifacts with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\nWhenever a noncreature artifact is sacrificed or destroyed, Jaws deals 1 damage to each opponent.",
+      "image": "https://cards.scryfall.io/normal/front/c/6/c6d16a9e-98c0-46e0-987c-f0de0915a204.jpg?1791470750"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 477.12,
+    "end": 507.12,
+    "cardId": "c6d16a9e-98c0-46e0-987c-f0de0915a204",
+    "cardName": "Jaws, Relentless Predator",
+    "confidence": 0.94,
+    "needsReview": false,
+    "card": {
+      "name": "Jaws, Relentless Predator",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Shark",
+      "oracleText": "Trample, haste\nWhenever Jaws deals combat damage to a player, create that many Blood tokens. (They're artifacts with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\nWhenever a noncreature artifact is sacrificed or destroyed, Jaws deals 1 damage to each opponent.",
+      "image": "https://cards.scryfall.io/normal/front/c/6/c6d16a9e-98c0-46e0-987c-f0de0915a204.jpg?1791470750"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 515.82,
+    "end": 545.82,
+    "cardId": "e9eb7b9b-5189-4d20-8dec-e9d3df63e26e",
+    "cardName": "Genju of the Realm",
+    "confidence": 0.786,
+    "needsReview": true,
+    "card": {
+      "name": "Genju of the Realm",
+      "manaCost": "{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Enchantment — Aura",
+      "oracleText": "Enchant land\n{2}: Enchanted land becomes a legendary 8/12 Spirit creature with trample until end of turn. It's still a land.\nWhen enchanted land is put into a graveyard, you may return Genju of the Realm from your graveyard to your hand.",
+      "image": "https://cards.scryfall.io/normal/front/e/9/e9eb7b9b-5189-4d20-8dec-e9d3df63e26e.jpg?1783944179"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 599.74,
+    "end": 629.74,
+    "cardId": "eda1fe2f-8a95-4690-ade7-13a5b7f58233",
+    "cardName": "Marneus Calgar",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Marneus Calgar",
+      "manaCost": "{2}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Astartes Warrior",
+      "oracleText": "Double strike\nMaster Tactician — Whenever one or more tokens you control enter, draw a card.\nChapter Master — {6}: Create two 2/2 white Astartes Warrior creature tokens with vigilance.",
+      "image": "https://cards.scryfall.io/normal/front/e/d/eda1fe2f-8a95-4690-ade7-13a5b7f58233.jpg?1783920808"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 668.28,
+    "end": 698.28,
+    "cardId": "eda1fe2f-8a95-4690-ade7-13a5b7f58233",
+    "cardName": "Marneus Calgar",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Marneus Calgar",
+      "manaCost": "{2}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Astartes Warrior",
+      "oracleText": "Double strike\nMaster Tactician — Whenever one or more tokens you control enter, draw a card.\nChapter Master — {6}: Create two 2/2 white Astartes Warrior creature tokens with vigilance.",
+      "image": "https://cards.scryfall.io/normal/front/e/d/eda1fe2f-8a95-4690-ade7-13a5b7f58233.jpg?1783920808"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 728.74,
+    "end": 758.74,
+    "cardId": "fa7349d9-c82f-4cf8-a852-92168d1f4966",
+    "cardName": "Ghyrson Starn, Kelermorph",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Ghyrson Starn, Kelermorph",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Tyranid Human",
+      "oracleText": "Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)\nThree Autostubs — Whenever another source you control deals exactly 1 damage to a permanent or player, Ghyrson Starn deals 2 damage to that permanent or player.",
+      "image": "https://cards.scryfall.io/normal/front/f/a/fa7349d9-c82f-4cf8-a852-92168d1f4966.jpg?1783920850"
+    },
+    "cards": [
+      {
+        "cardId": "fa7349d9-c82f-4cf8-a852-92168d1f4966",
+        "cardName": "Ghyrson Starn, Kelermorph",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Ghyrson Starn, Kelermorph",
+          "manaCost": "{1}{U}{R}",
+          "typeLine": "Legendary Creature — Tyranid Human",
+          "oracleText": "Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)\nThree Autostubs — Whenever another source you control deals exactly 1 damage to a permanent or player, Ghyrson Starn deals 2 damage to that permanent or player.",
+          "image": "https://cards.scryfall.io/normal/front/f/a/fa7349d9-c82f-4cf8-a852-92168d1f4966.jpg?1783920850"
+        }
+      },
+      {
+        "cardId": "eda1fe2f-8a95-4690-ade7-13a5b7f58233",
+        "cardName": "Marneus Calgar",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Marneus Calgar",
+          "manaCost": "{2}{W}{U}{B}",
+          "typeLine": "Legendary Creature — Astartes Warrior",
+          "oracleText": "Double strike\nMaster Tactician — Whenever one or more tokens you control enter, draw a card.\nChapter Master — {6}: Create two 2/2 white Astartes Warrior creature tokens with vigilance.",
+          "image": "https://cards.scryfall.io/normal/front/e/d/eda1fe2f-8a95-4690-ade7-13a5b7f58233.jpg?1783920808"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 811.3,
+    "end": 841.3,
+    "cardId": "3c7de64b-3dc8-47dd-8999-4353b5a3a06f",
+    "cardName": "Jeweled Lotus",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Jeweled Lotus",
+      "manaCost": "{0}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}, Sacrifice this artifact: Add three mana of any one color. Spend this mana only to cast your commander.",
+      "image": "https://cards.scryfall.io/normal/front/3/c/3c7de64b-3dc8-47dd-8999-4353b5a3a06f.jpg?1783928755"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1129.44,
+    "end": 1159.44,
+    "cardId": "d67be074-cdd4-41d9-ac89-0a0456c4e4b2",
+    "cardName": "Sheoldred, the Apocalypse",
+    "confidence": 0.92,
+    "needsReview": true,
+    "card": {
+      "name": "Sheoldred, the Apocalypse",
+      "manaCost": "{2}{B}{B}",
+      "typeLine": "Legendary Creature — Phyrexian Praetor",
+      "oracleText": "Deathtouch\nWhenever you draw a card, you gain 2 life.\nWhenever an opponent draws a card, they lose 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/d/6/d67be074-cdd4-41d9-ac89-0a0456c4e4b2.jpg?1783921327"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1179.72,
+    "end": 1209.72,
+    "cardId": "0ce44270-a684-4489-9077-521456e6dfaa",
+    "cardName": "Lórien Revealed",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Lórien Revealed",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Draw three cards.\nIslandcycling {1} ({1}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)",
+      "image": "https://cards.scryfall.io/normal/front/0/c/0ce44270-a684-4489-9077-521456e6dfaa.jpg?1783916314"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1274.66,
+    "end": 1304.66,
+    "cardId": "ba4106de-20c7-48cf-8a36-8c6913b46c89",
+    "cardName": "Sliver Hivelord",
+    "confidence": 0.828,
+    "needsReview": true,
+    "card": {
+      "name": "Sliver Hivelord",
+      "manaCost": "{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Sliver",
+      "oracleText": "Sliver creatures you control have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+      "image": "https://cards.scryfall.io/normal/front/b/a/ba4106de-20c7-48cf-8a36-8c6913b46c89.jpg?1783939159"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1277.94,
+    "end": 1307.94,
+    "cardId": "ba4106de-20c7-48cf-8a36-8c6913b46c89",
+    "cardName": "Sliver Hivelord",
+    "confidence": 0.828,
+    "needsReview": true,
+    "card": {
+      "name": "Sliver Hivelord",
+      "manaCost": "{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Sliver",
+      "oracleText": "Sliver creatures you control have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+      "image": "https://cards.scryfall.io/normal/front/b/a/ba4106de-20c7-48cf-8a36-8c6913b46c89.jpg?1783939159"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1294.16,
+    "end": 1324.16,
+    "cardId": "801b0fd1-bbb2-47c0-a4c3-4129a67473b9",
+    "cardName": "Blaster Mage",
+    "confidence": 0.884,
+    "needsReview": true,
+    "card": {
+      "name": "Blaster Mage",
+      "manaCost": "{2}{R}",
+      "typeLine": "Creature — Human Spellshaper",
+      "oracleText": "{R}, {T}, Discard a card: Destroy target Wall.",
+      "image": "https://cards.scryfall.io/normal/front/8/0/801b0fd1-bbb2-47c0-a4c3-4129a67473b9.jpg?1783945943"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1313.26,
+    "end": 1343.26,
+    "cardId": "ba4106de-20c7-48cf-8a36-8c6913b46c89",
+    "cardName": "Sliver Hivelord",
+    "confidence": 0.828,
+    "needsReview": true,
+    "card": {
+      "name": "Sliver Hivelord",
+      "manaCost": "{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Sliver",
+      "oracleText": "Sliver creatures you control have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+      "image": "https://cards.scryfall.io/normal/front/b/a/ba4106de-20c7-48cf-8a36-8c6913b46c89.jpg?1783939159"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1345.94,
+    "end": 1375.94,
+    "cardId": "ba4106de-20c7-48cf-8a36-8c6913b46c89",
+    "cardName": "Sliver Hivelord",
+    "confidence": 0.828,
+    "needsReview": true,
+    "card": {
+      "name": "Sliver Hivelord",
+      "manaCost": "{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Sliver",
+      "oracleText": "Sliver creatures you control have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+      "image": "https://cards.scryfall.io/normal/front/b/a/ba4106de-20c7-48cf-8a36-8c6913b46c89.jpg?1783939159"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1347.82,
+    "end": 1377.82,
+    "cardId": "ba4106de-20c7-48cf-8a36-8c6913b46c89",
+    "cardName": "Sliver Hivelord",
+    "confidence": 0.828,
+    "needsReview": true,
+    "card": {
+      "name": "Sliver Hivelord",
+      "manaCost": "{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Sliver",
+      "oracleText": "Sliver creatures you control have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+      "image": "https://cards.scryfall.io/normal/front/b/a/ba4106de-20c7-48cf-8a36-8c6913b46c89.jpg?1783939159"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1349.6,
+    "end": 1379.6,
+    "cardId": "ba4106de-20c7-48cf-8a36-8c6913b46c89",
+    "cardName": "Sliver Hivelord",
+    "confidence": 0.828,
+    "needsReview": true,
+    "card": {
+      "name": "Sliver Hivelord",
+      "manaCost": "{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Sliver",
+      "oracleText": "Sliver creatures you control have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+      "image": "https://cards.scryfall.io/normal/front/b/a/ba4106de-20c7-48cf-8a36-8c6913b46c89.jpg?1783939159"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1407.18,
+    "end": 1437.18,
+    "cardId": "c57417c7-867b-4b64-bfe3-1744dfe9b44d",
+    "cardName": "Star-Crowned Stag",
+    "confidence": 0.854,
+    "needsReview": true,
+    "card": {
+      "name": "Star-Crowned Stag",
+      "manaCost": "{3}{W}",
+      "typeLine": "Creature — Elk",
+      "oracleText": "Whenever this creature attacks, tap target creature defending player controls.",
+      "image": "https://cards.scryfall.io/normal/front/c/5/c57417c7-867b-4b64-bfe3-1744dfe9b44d.jpg?1783934597"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1410.98,
+    "end": 1440.98,
+    "cardId": "a469d7ec-42de-45de-9d8f-469bb979de58",
+    "cardName": "Mishra, Claimed by Gix",
+    "confidence": 0.7,
+    "needsReview": true,
+    "card": {
+      "name": "Mishra, Claimed by Gix",
+      "manaCost": "{2}{B}{R}",
+      "typeLine": "Legendary Creature — Phyrexian Human Artificer",
+      "oracleText": "Whenever you attack, each opponent loses X life and you gain X life, where X is the number of attacking creatures. If Mishra, Claimed by Gix and a creature named Phyrexian Dragon Engine are attacking, and you both own and control them, exile them, then meld them into Mishra, Lost to Phyrexia. It enters tapped and attacking.",
+      "image": "https://cards.scryfall.io/normal/front/a/4/a469d7ec-42de-45de-9d8f-469bb979de58.jpg?1783920028"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1412.18,
+    "end": 1442.18,
+    "cardId": "8aefe8bd-216a-4ec1-9362-3f9dbf7fd083",
+    "cardName": "Urza, Lord Protector",
+    "confidence": 0.75,
+    "needsReview": true,
+    "card": {
+      "name": "Urza, Lord Protector",
+      "manaCost": "{1}{W}{U}",
+      "typeLine": "Legendary Creature — Human Artificer",
+      "oracleText": "Artifact, instant, and sorcery spells you cast cost {1} less to cast.\n{7}: If you both own and control Urza, Lord Protector and an artifact named The Mightstone and Weakstone, exile them, then meld them into Urza, Planeswalker. Activate only as a sorcery.",
+      "image": "https://cards.scryfall.io/normal/front/8/a/8aefe8bd-216a-4ec1-9362-3f9dbf7fd083.jpg?1783920024"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1429.88,
+    "end": 1459.88,
+    "cardId": "ba4106de-20c7-48cf-8a36-8c6913b46c89",
+    "cardName": "Sliver Hivelord",
+    "confidence": 0.828,
+    "needsReview": true,
+    "card": {
+      "name": "Sliver Hivelord",
+      "manaCost": "{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Sliver",
+      "oracleText": "Sliver creatures you control have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+      "image": "https://cards.scryfall.io/normal/front/b/a/ba4106de-20c7-48cf-8a36-8c6913b46c89.jpg?1783939159"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1437.36,
+    "end": 1467.36,
+    "cardId": "ba4106de-20c7-48cf-8a36-8c6913b46c89",
+    "cardName": "Sliver Hivelord",
+    "confidence": 0.828,
+    "needsReview": true,
+    "card": {
+      "name": "Sliver Hivelord",
+      "manaCost": "{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Sliver",
+      "oracleText": "Sliver creatures you control have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+      "image": "https://cards.scryfall.io/normal/front/b/a/ba4106de-20c7-48cf-8a36-8c6913b46c89.jpg?1783939159"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1452.5,
+    "end": 1482.5,
+    "cardId": "034e0929-b2c7-4b5f-94f2-8eaf4fb1a2a1",
+    "cardName": "Sauron, the Dark Lord",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Sauron, the Dark Lord",
+      "manaCost": "{3}{U}{B}{R}",
+      "typeLine": "Legendary Creature — Avatar Horror",
+      "oracleText": "Ward—Sacrifice a legendary artifact or legendary creature.\nWhenever an opponent casts a spell, amass Orcs 1.\nWhenever an Army you control deals combat damage to a player, the Ring tempts you.\nWhenever the Ring tempts you, you may discard your hand. If you do, draw four cards.",
+      "image": "https://cards.scryfall.io/normal/front/0/3/034e0929-b2c7-4b5f-94f2-8eaf4fb1a2a1.jpg?1783916249"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1457.86,
+    "end": 1487.86,
+    "cardId": "e98d5321-ec09-456c-a9ea-c8ca2cfc6205",
+    "cardName": "Aragorn, the Uniter",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Aragorn, the Uniter",
+      "manaCost": "{R}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Human Noble",
+      "oracleText": "Whenever you cast a white spell, create a 1/1 white Human Soldier creature token.\nWhenever you cast a blue spell, scry 2.\nWhenever you cast a red spell, Aragorn deals 3 damage to target opponent.\nWhenever you cast a green spell, target creature gets +4/+4 until end of turn.",
+      "image": "https://cards.scryfall.io/normal/front/e/9/e98d5321-ec09-456c-a9ea-c8ca2cfc6205.jpg?1783916262"
+    },
+    "cards": [
+      {
+        "cardId": "e98d5321-ec09-456c-a9ea-c8ca2cfc6205",
+        "cardName": "Aragorn, the Uniter",
+        "confidence": 0.97,
+        "needsReview": false,
+        "card": {
+          "name": "Aragorn, the Uniter",
+          "manaCost": "{R}{G}{W}{U}",
+          "typeLine": "Legendary Creature — Human Noble",
+          "oracleText": "Whenever you cast a white spell, create a 1/1 white Human Soldier creature token.\nWhenever you cast a blue spell, scry 2.\nWhenever you cast a red spell, Aragorn deals 3 damage to target opponent.\nWhenever you cast a green spell, target creature gets +4/+4 until end of turn.",
+          "image": "https://cards.scryfall.io/normal/front/e/9/e98d5321-ec09-456c-a9ea-c8ca2cfc6205.jpg?1783916262"
+        }
+      },
+      {
+        "cardId": "328df403-7428-4b17-bdd1-9759fc0f32d8",
+        "cardName": "Frodo, Adventurous Hobbit",
+        "confidence": 0.96,
+        "needsReview": false,
+        "card": {
+          "name": "Frodo, Adventurous Hobbit",
+          "manaCost": "{W}{B}",
+          "typeLine": "Legendary Creature — Halfling Scout",
+          "oracleText": "Partner with Sam, Loyal Attendant\nVigilance\nWhenever Frodo attacks, if you gained 3 or more life this turn, the Ring tempts you. Then if Frodo is your Ring-bearer and the Ring has tempted you two or more times this game, draw a card.",
+          "image": "https://cards.scryfall.io/normal/front/3/2/328df403-7428-4b17-bdd1-9759fc0f32d8.jpg?1783916041"
+        }
+      },
+      {
+        "cardId": "687a2b76-3f05-4732-bd9b-513d06d16300",
+        "cardName": "Sam, Loyal Attendant",
+        "confidence": 0.97,
+        "needsReview": false,
+        "card": {
+          "name": "Sam, Loyal Attendant",
+          "manaCost": "{1}{G}{W}",
+          "typeLine": "Legendary Creature — Halfling Peasant",
+          "oracleText": "Partner with Frodo, Adventurous Hobbit (When this creature enters, target player may put Frodo into their hand from their library, then shuffle.)\nAt the beginning of combat on your turn, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\nActivated abilities of Foods you control cost {1} less to activate.",
+          "image": "https://cards.scryfall.io/normal/front/6/8/687a2b76-3f05-4732-bd9b-513d06d16300.jpg?1783916039"
+        }
+      },
+      {
+        "cardId": "2ab04c49-76a1-4896-8dca-8cb4c615f489",
+        "cardName": "Tom Bombadil",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Tom Bombadil",
+          "manaCost": "{W}{U}{B}{R}{G}",
+          "typeLine": "Legendary Creature — God Bard",
+          "oracleText": "As long as there are four or more lore counters among Sagas you control, Tom Bombadil has hexproof and indestructible.\nWhenever the final chapter ability of a Saga you control resolves, reveal cards from the top of your library until you reveal a Saga card. Put that card onto the battlefield and the rest on the bottom of your library in a random order. This ability triggers only once each turn.",
+          "image": "https://cards.scryfall.io/normal/front/2/a/2ab04c49-76a1-4896-8dca-8cb4c615f489.jpg?1783916244"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1463.86,
+    "end": 1493.86,
+    "cardId": "80a04912-633d-4f67-b200-d55735438f76",
+    "cardName": "Delighted Halfling",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Delighted Halfling",
+      "manaCost": "{G}",
+      "typeLine": "Creature — Halfling Citizen",
+      "oracleText": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.",
+      "image": "https://cards.scryfall.io/normal/front/8/0/80a04912-633d-4f67-b200-d55735438f76.jpg?1783916189"
+    },
+    "cards": [
+      {
+        "cardId": "80a04912-633d-4f67-b200-d55735438f76",
+        "cardName": "Delighted Halfling",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Delighted Halfling",
+          "manaCost": "{G}",
+          "typeLine": "Creature — Halfling Citizen",
+          "oracleText": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.",
+          "image": "https://cards.scryfall.io/normal/front/8/0/80a04912-633d-4f67-b200-d55735438f76.jpg?1783916189"
+        }
+      },
+      {
+        "cardId": "15f035df-784a-4dc8-b7f5-77139a4e6e99",
+        "cardName": "Mirkwood Bats",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mirkwood Bats",
+          "manaCost": "{3}{B}",
+          "typeLine": "Creature — Bat",
+          "oracleText": "Flying\nWhenever you create or sacrifice a token, each opponent loses 1 life.",
+          "image": "https://cards.scryfall.io/normal/front/1/5/15f035df-784a-4dc8-b7f5-77139a4e6e99.jpg?1783916303"
+        }
+      },
+      {
+        "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+        "cardName": "Orcish Bowmasters",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Orcish Bowmasters",
+          "manaCost": "{1}{B}",
+          "typeLine": "Creature — Orc Archer",
+          "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+          "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+        }
+      },
+      {
+        "cardId": "db80391f-1643-4b72-a397-d141bb5702ee",
+        "cardName": "The One Ring",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "The One Ring",
+          "manaCost": "{4}",
+          "typeLine": "Legendary Artifact",
+          "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+          "image": "https://cards.scryfall.io/normal/front/d/b/db80391f-1643-4b72-a397-d141bb5702ee.jpg?1783916179"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1551.38,
+    "end": 1581.38,
+    "cardId": "e2b975e6-e709-481f-bfbc-41a832508283",
+    "cardName": "Gandalf the Grey",
+    "confidence": 0.6,
+    "needsReview": true,
+    "card": {
+      "name": "Gandalf the Grey",
+      "manaCost": "{3}{U}{R}",
+      "typeLine": "Legendary Creature — Avatar Wizard",
+      "oracleText": "Whenever you cast an instant or sorcery spell, choose one that hasn't been chosen —\n• You may tap or untap target permanent.\n• Gandalf deals 3 damage to each opponent.\n• Copy target instant or sorcery spell you control. You may choose new targets for the copy.\n• Put Gandalf on top of its owner's library.",
+      "image": "https://cards.scryfall.io/normal/front/e/2/e2b975e6-e709-481f-bfbc-41a832508283.jpg?1783916255"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1572.42,
+    "end": 1602.42,
+    "cardId": "3a14d6c5-cfd1-4860-834a-5a0dc9df0320",
+    "cardName": "Deadpool, Trading Card",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Deadpool, Trading Card",
+      "manaCost": "{2}{B}{R}",
+      "typeLine": "Legendary Creature — Mutant Mercenary Hero",
+      "oracleText": "As Deadpool enters, you may exchange his text box and another creature's.\nAt the beginning of your upkeep, you lose 3 life.\n{3}, Sacrifice this creature: Each other player draws a card.",
+      "image": "https://cards.scryfall.io/normal/front/3/a/3a14d6c5-cfd1-4860-834a-5a0dc9df0320.jpg?1783907438"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1626.86,
+    "end": 1656.86,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1639.56,
+    "end": 1669.56,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1669.66,
+    "end": 1699.66,
+    "cardId": "db80391f-1643-4b72-a397-d141bb5702ee",
+    "cardName": "The One Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "The One Ring",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact",
+      "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "image": "https://cards.scryfall.io/normal/front/d/b/db80391f-1643-4b72-a397-d141bb5702ee.jpg?1783916179"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1683.36,
+    "end": 1713.36,
+    "cardId": "db80391f-1643-4b72-a397-d141bb5702ee",
+    "cardName": "The One Ring",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "The One Ring",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact",
+      "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "image": "https://cards.scryfall.io/normal/front/d/b/db80391f-1643-4b72-a397-d141bb5702ee.jpg?1783916179"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1685.28,
+    "end": 1715.28,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    },
+    "cards": [
+      {
+        "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+        "cardName": "Orcish Bowmasters",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Orcish Bowmasters",
+          "manaCost": "{1}{B}",
+          "typeLine": "Creature — Orc Archer",
+          "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+          "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+        }
+      },
+      {
+        "cardId": "db80391f-1643-4b72-a397-d141bb5702ee",
+        "cardName": "The One Ring",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "The One Ring",
+          "manaCost": "{4}",
+          "typeLine": "Legendary Artifact",
+          "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+          "image": "https://cards.scryfall.io/normal/front/d/b/db80391f-1643-4b72-a397-d141bb5702ee.jpg?1783916179"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1708.44,
+    "end": 1738.44,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1711.66,
+    "end": 1741.66,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1712.94,
+    "end": 1742.94,
+    "cardId": "db80391f-1643-4b72-a397-d141bb5702ee",
+    "cardName": "The One Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "The One Ring",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact",
+      "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "image": "https://cards.scryfall.io/normal/front/d/b/db80391f-1643-4b72-a397-d141bb5702ee.jpg?1783916179"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1736.92,
+    "end": 1766.92,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1781.64,
+    "end": 1811.64,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    },
+    "cards": [
+      {
+        "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+        "cardName": "Orcish Bowmasters",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Orcish Bowmasters",
+          "manaCost": "{1}{B}",
+          "typeLine": "Creature — Orc Archer",
+          "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+          "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+        }
+      },
+      {
+        "cardId": "db80391f-1643-4b72-a397-d141bb5702ee",
+        "cardName": "The One Ring",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "The One Ring",
+          "manaCost": "{4}",
+          "typeLine": "Legendary Artifact",
+          "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+          "image": "https://cards.scryfall.io/normal/front/d/b/db80391f-1643-4b72-a397-d141bb5702ee.jpg?1783916179"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1828.08,
+    "end": 1858.08,
+    "cardId": "de1c0399-9db8-4901-b72e-0010eb9b92b0",
+    "cardName": "Frodo Baggins",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Frodo Baggins",
+      "manaCost": "{G}{W}",
+      "typeLine": "Legendary Creature — Halfling Scout",
+      "oracleText": "Whenever Frodo Baggins or another legendary creature you control enters, the Ring tempts you.\nAs long as Frodo Baggins is your Ring-bearer, it must be blocked if able.",
+      "image": "https://cards.scryfall.io/normal/front/d/e/de1c0399-9db8-4901-b72e-0010eb9b92b0.jpg?1783916257"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1877.48,
+    "end": 1907.48,
+    "cardId": "db80391f-1643-4b72-a397-d141bb5702ee",
+    "cardName": "The One Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "The One Ring",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact",
+      "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "image": "https://cards.scryfall.io/normal/front/d/b/db80391f-1643-4b72-a397-d141bb5702ee.jpg?1783916179"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1879.7,
+    "end": 1909.7,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2023.22,
+    "end": 2053.2200000000003,
+    "cardId": "497f3315-13d2-41be-bf3a-a75de57a5e08",
+    "cardName": "Quantum Misalignment",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Quantum Misalignment",
+      "manaCost": "{4}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Create a token that's a copy of target creature you control, except it isn't legendary.\nRebound (If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)",
+      "image": "https://cards.scryfall.io/normal/front/4/9/497f3315-13d2-41be-bf3a-a75de57a5e08.jpg?1783914551"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2031.22,
+    "end": 2061.2200000000003,
+    "cardId": "29727e54-94d4-4606-91a3-2d11b463a9f4",
+    "cardName": "Impending Flux",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Impending Flux",
+      "manaCost": "{2}{R}",
+      "typeLine": "Sorcery",
+      "oracleText": "Paradox — Impending Flux deals X damage to each opponent and each creature they control, where X is 1 plus the number of spells you've cast from anywhere other than your hand this turn.\nForetell {1}{R}{R} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
+      "image": "https://cards.scryfall.io/normal/front/2/9/29727e54-94d4-4606-91a3-2d11b463a9f4.jpg?1783914546"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2033.32,
+    "end": 2063.3199999999997,
+    "cardId": "29727e54-94d4-4606-91a3-2d11b463a9f4",
+    "cardName": "Impending Flux",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Impending Flux",
+      "manaCost": "{2}{R}",
+      "typeLine": "Sorcery",
+      "oracleText": "Paradox — Impending Flux deals X damage to each opponent and each creature they control, where X is 1 plus the number of spells you've cast from anywhere other than your hand this turn.\nForetell {1}{R}{R} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
+      "image": "https://cards.scryfall.io/normal/front/2/9/29727e54-94d4-4606-91a3-2d11b463a9f4.jpg?1783914546"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2036.12,
+    "end": 2066.12,
+    "cardId": "29727e54-94d4-4606-91a3-2d11b463a9f4",
+    "cardName": "Impending Flux",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Impending Flux",
+      "manaCost": "{2}{R}",
+      "typeLine": "Sorcery",
+      "oracleText": "Paradox — Impending Flux deals X damage to each opponent and each creature they control, where X is 1 plus the number of spells you've cast from anywhere other than your hand this turn.\nForetell {1}{R}{R} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
+      "image": "https://cards.scryfall.io/normal/front/2/9/29727e54-94d4-4606-91a3-2d11b463a9f4.jpg?1783914546"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2075.7,
+    "end": 2105.7,
+    "cardId": "29727e54-94d4-4606-91a3-2d11b463a9f4",
+    "cardName": "Impending Flux",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Impending Flux",
+      "manaCost": "{2}{R}",
+      "typeLine": "Sorcery",
+      "oracleText": "Paradox — Impending Flux deals X damage to each opponent and each creature they control, where X is 1 plus the number of spells you've cast from anywhere other than your hand this turn.\nForetell {1}{R}{R} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
+      "image": "https://cards.scryfall.io/normal/front/2/9/29727e54-94d4-4606-91a3-2d11b463a9f4.jpg?1783914546"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2107.86,
+    "end": 2137.86,
+    "cardId": "07c6b33d-c1c7-442b-91ac-d7ef56ce8fdd",
+    "cardName": "The Flood of Mars",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "The Flood of Mars",
+      "manaCost": "{2}{U}{U}",
+      "typeLine": "Creature — Alien Zombie Horror",
+      "oracleText": "Islandwalk (This creature can't be blocked as long as defending player controls an Island.)\nWater Always Wins — Whenever this creature attacks, put a flood counter on another target creature or land. If it's a creature, it becomes a copy of this creature. If it's a land, it becomes an Island in addition to its other types.",
+      "image": "https://cards.scryfall.io/normal/front/0/7/07c6b33d-c1c7-442b-91ac-d7ef56ce8fdd.jpg?1783914553"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2113.96,
+    "end": 2143.96,
+    "cardId": "07c6b33d-c1c7-442b-91ac-d7ef56ce8fdd",
+    "cardName": "The Flood of Mars",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "The Flood of Mars",
+      "manaCost": "{2}{U}{U}",
+      "typeLine": "Creature — Alien Zombie Horror",
+      "oracleText": "Islandwalk (This creature can't be blocked as long as defending player controls an Island.)\nWater Always Wins — Whenever this creature attacks, put a flood counter on another target creature or land. If it's a creature, it becomes a copy of this creature. If it's a land, it becomes an Island in addition to its other types.",
+      "image": "https://cards.scryfall.io/normal/front/0/7/07c6b33d-c1c7-442b-91ac-d7ef56ce8fdd.jpg?1783914553"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2125.78,
+    "end": 2155.78,
+    "cardId": "26393e65-d137-4c36-ba39-6da7e32b16d0",
+    "cardName": "Sergeant John Benton",
+    "confidence": 0.92,
+    "needsReview": true,
+    "card": {
+      "name": "Sergeant John Benton",
+      "manaCost": "{1}{G}{W}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "oracleText": "Trample, haste\nShare Intelligence — Whenever Sergeant John Benton deals combat damage to a player, you and that player each draw that many cards.",
+      "image": "https://cards.scryfall.io/normal/front/2/6/26393e65-d137-4c36-ba39-6da7e32b16d0.jpg?1783914292"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2136.88,
+    "end": 2166.88,
+    "cardId": "26393e65-d137-4c36-ba39-6da7e32b16d0",
+    "cardName": "Sergeant John Benton",
+    "confidence": 0.81,
+    "needsReview": true,
+    "card": {
+      "name": "Sergeant John Benton",
+      "manaCost": "{1}{G}{W}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "oracleText": "Trample, haste\nShare Intelligence — Whenever Sergeant John Benton deals combat damage to a player, you and that player each draw that many cards.",
+      "image": "https://cards.scryfall.io/normal/front/2/6/26393e65-d137-4c36-ba39-6da7e32b16d0.jpg?1783914292"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2138,
+    "end": 2168,
+    "cardId": "26393e65-d137-4c36-ba39-6da7e32b16d0",
+    "cardName": "Sergeant John Benton",
+    "confidence": 0.92,
+    "needsReview": true,
+    "card": {
+      "name": "Sergeant John Benton",
+      "manaCost": "{1}{G}{W}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "oracleText": "Trample, haste\nShare Intelligence — Whenever Sergeant John Benton deals combat damage to a player, you and that player each draw that many cards.",
+      "image": "https://cards.scryfall.io/normal/front/2/6/26393e65-d137-4c36-ba39-6da7e32b16d0.jpg?1783914292"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2529.18,
+    "end": 2559.18,
+    "cardId": "5dfd08da-6717-49ee-94ba-2562224f5baa",
+    "cardName": "Lonis, Cryptozoologist",
+    "confidence": 0.86,
+    "needsReview": true,
+    "card": {
+      "name": "Lonis, Cryptozoologist",
+      "manaCost": "{G}{U}",
+      "typeLine": "Legendary Creature — Snake Elf Scout",
+      "oracleText": "Whenever another nontoken creature you control enters, investigate.\n{T}, Sacrifice X Clues: Target opponent reveals the top X cards of their library. You may put a nonland permanent card with mana value X or less from among them onto the battlefield under your control. That player puts the rest on the bottom of their library in a random order.",
+      "image": "https://cards.scryfall.io/normal/front/5/d/5dfd08da-6717-49ee-94ba-2562224f5baa.jpg?1783926813"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2607.46,
+    "end": 2637.46,
+    "cardId": "c1fa8c23-5501-476f-9614-162d7bd95b23",
+    "cardName": "Commander Mustard",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Commander Mustard",
+      "manaCost": "{3}{R}{W}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "oracleText": "Vigilance\nOther Soldiers you control have vigilance, trample, and haste.\n{2}{R}{W}: Until end of turn, Soldiers you control gain \"Whenever this creature attacks, it deals 1 damage to defending player.\"",
+      "image": "https://cards.scryfall.io/normal/front/c/1/c1fa8c23-5501-476f-9614-162d7bd95b23.jpg?1783912584"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2630.94,
+    "end": 2660.94,
+    "cardId": "246a7176-98bc-4f54-aa61-38747420f178",
+    "cardName": "Caesar, Legion's Emperor",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Caesar, Legion's Emperor",
+      "manaCost": "{1}{R}{W}{B}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "oracleText": "Whenever you attack, you may sacrifice another creature. When you do, choose two —\n• Create two 1/1 red and white Soldier creature tokens with haste that are tapped and attacking.\n• You draw a card and you lose 1 life.\n• Caesar deals damage equal to the number of creature tokens you control to target opponent.",
+      "image": "https://cards.scryfall.io/normal/front/2/4/246a7176-98bc-4f54-aa61-38747420f178.jpg?1783912422"
+    },
+    "cards": [
+      {
+        "cardId": "246a7176-98bc-4f54-aa61-38747420f178",
+        "cardName": "Caesar, Legion's Emperor",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Caesar, Legion's Emperor",
+          "manaCost": "{1}{R}{W}{B}",
+          "typeLine": "Legendary Creature — Human Soldier",
+          "oracleText": "Whenever you attack, you may sacrifice another creature. When you do, choose two —\n• Create two 1/1 red and white Soldier creature tokens with haste that are tapped and attacking.\n• You draw a card and you lose 1 life.\n• Caesar deals damage equal to the number of creature tokens you control to target opponent.",
+          "image": "https://cards.scryfall.io/normal/front/2/4/246a7176-98bc-4f54-aa61-38747420f178.jpg?1783912422"
+        }
+      },
+      {
+        "cardId": "ac318a61-40c5-4772-b8a6-6843dfb62ef4",
+        "cardName": "Mr. House, President and CEO",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mr. House, President and CEO",
+          "manaCost": "{R}{W}{B}",
+          "typeLine": "Legendary Artifact Creature — Human",
+          "oracleText": "Whenever you roll a 4 or higher, create a 3/3 colorless Robot artifact creature token. If you rolled 6 or higher, instead create that token and a Treasure token.\n{4}, {T}: Roll a six-sided die plus an additional six-sided die for each mana from Treasures spent to activate this ability.",
+          "image": "https://cards.scryfall.io/normal/front/a/c/ac318a61-40c5-4772-b8a6-6843dfb62ef4.jpg?1783912274"
+        }
+      },
+      {
+        "cardId": "28686dda-64b0-4ffe-b71a-58e7f901c4eb",
+        "cardName": "The Wise Mothman",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "The Wise Mothman",
+          "manaCost": "{1}{B}{G}{U}",
+          "typeLine": "Legendary Creature — Insect Mutant",
+          "oracleText": "Flying\nWhenever The Wise Mothman enters or attacks, each player gets a rad counter.\nWhenever one or more nonland cards are milled, put a +1/+1 counter on each of up to X target creatures, where X is the number of nonland cards milled this way.",
+          "image": "https://cards.scryfall.io/normal/front/2/8/28686dda-64b0-4ffe-b71a-58e7f901c4eb.jpg?1783912048"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2836.52,
+    "end": 2866.52,
+    "cardId": "48d73cb5-22ac-43df-9c4b-0c860bb80b3e",
+    "cardName": "Gravecrawler",
+    "confidence": 0.72,
+    "needsReview": true,
+    "card": {
+      "name": "Gravecrawler",
+      "manaCost": "{B}",
+      "typeLine": "Creature — Zombie",
+      "oracleText": "This creature can't block.\nYou may cast this card from your graveyard as long as you control a Zombie.",
+      "image": "https://cards.scryfall.io/normal/front/4/8/48d73cb5-22ac-43df-9c4b-0c860bb80b3e.jpg?1783940829"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2888.82,
+    "end": 2918.82,
+    "cardId": "3b54844c-f757-426c-8d4b-5636673cb87a",
+    "cardName": "Sokrates, Athenian Teacher",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Sokrates, Athenian Teacher",
+      "manaCost": "{1}{W}{U}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "oracleText": "Defender\nSokrates has hexproof as long as it's untapped.\nSokratic Dialogue — {T}: Until end of turn, target creature gains \"If this creature would deal combat damage to a player, prevent that damage. This creature's controller and that player each draw half that many cards, rounded down.\"",
+      "image": "https://cards.scryfall.io/normal/front/3/b/3b54844c-f757-426c-8d4b-5636673cb87a.jpg?1783910906"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2901.9,
+    "end": 2931.9,
+    "cardId": "3b54844c-f757-426c-8d4b-5636673cb87a",
+    "cardName": "Sokrates, Athenian Teacher",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Sokrates, Athenian Teacher",
+      "manaCost": "{1}{W}{U}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "oracleText": "Defender\nSokrates has hexproof as long as it's untapped.\nSokratic Dialogue — {T}: Until end of turn, target creature gains \"If this creature would deal combat damage to a player, prevent that damage. This creature's controller and that player each draw half that many cards, rounded down.\"",
+      "image": "https://cards.scryfall.io/normal/front/3/b/3b54844c-f757-426c-8d4b-5636673cb87a.jpg?1783910906"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2932.44,
+    "end": 2962.44,
+    "cardId": "3b54844c-f757-426c-8d4b-5636673cb87a",
+    "cardName": "Sokrates, Athenian Teacher",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Sokrates, Athenian Teacher",
+      "manaCost": "{1}{W}{U}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "oracleText": "Defender\nSokrates has hexproof as long as it's untapped.\nSokratic Dialogue — {T}: Until end of turn, target creature gains \"If this creature would deal combat damage to a player, prevent that damage. This creature's controller and that player each draw half that many cards, rounded down.\"",
+      "image": "https://cards.scryfall.io/normal/front/3/b/3b54844c-f757-426c-8d4b-5636673cb87a.jpg?1783910906"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2950.96,
+    "end": 2980.96,
+    "cardId": "6ef2b03a-0956-4086-85cf-c32cce09d6ef",
+    "cardName": "Cleopatra, Exiled Pharaoh",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Cleopatra, Exiled Pharaoh",
+      "manaCost": "{2}{B}{G}",
+      "typeLine": "Legendary Creature — Human Noble",
+      "oracleText": "Allies — At the beginning of your end step, put a +1/+1 counter on each of up to two other target legendary creatures.\nBetrayal — Whenever a legendary creature with counters on it dies, draw a card for each counter on it. You lose 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/6/e/6ef2b03a-0956-4086-85cf-c32cce09d6ef.jpg?1783910912"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2952.46,
+    "end": 2982.46,
+    "cardId": "6ef2b03a-0956-4086-85cf-c32cce09d6ef",
+    "cardName": "Cleopatra, Exiled Pharaoh",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Cleopatra, Exiled Pharaoh",
+      "manaCost": "{2}{B}{G}",
+      "typeLine": "Legendary Creature — Human Noble",
+      "oracleText": "Allies — At the beginning of your end step, put a +1/+1 counter on each of up to two other target legendary creatures.\nBetrayal — Whenever a legendary creature with counters on it dies, draw a card for each counter on it. You lose 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/6/e/6ef2b03a-0956-4086-85cf-c32cce09d6ef.jpg?1783910912"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2967.68,
+    "end": 2997.68,
+    "cardId": "a3f8996b-bb80-4722-9b47-3b54472155e0",
+    "cardName": "Leonardo da Vinci",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Leonardo da Vinci",
+      "manaCost": "{2}{U}",
+      "typeLine": "Legendary Creature — Human Artificer",
+      "oracleText": "{3}{U}{U}: Until end of turn, Thopters you control have base power and toughness X/X, where X is the number of cards in your hand.\n{2}{U}, {T}: Draw a card, then discard a card. If the discarded card was an artifact card, exile it from your graveyard. If you do, create a token that's a copy of it, except it's a 0/2 Thopter artifact creature with flying in addition to its other types.",
+      "image": "https://cards.scryfall.io/normal/front/a/3/a3f8996b-bb80-4722-9b47-3b54472155e0.jpg?1783910926"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2994.18,
+    "end": 3024.18,
+    "cardId": "5a5184ac-f73a-4fdc-a531-0f577892997a",
+    "cardName": "Ezio Auditore da Firenze",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Ezio Auditore da Firenze",
+      "manaCost": "{1}{B}",
+      "typeLine": "Legendary Creature — Human Assassin",
+      "oracleText": "Menace\nAssassin spells you cast have freerunning {B}{B}. (You may cast a spell for its freerunning cost if you dealt combat damage to a player this turn with an Assassin or commander.)\nWhenever Ezio deals combat damage to a player, you may pay {W}{U}{B}{R}{G} if that player has 10 or less life. When you do, that player loses the game.",
+      "image": "https://cards.scryfall.io/normal/front/5/a/5a5184ac-f73a-4fdc-a531-0f577892997a.jpg?1783910922"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2999.74,
+    "end": 3029.74,
+    "cardId": "fd57bdd4-9b93-4a0c-8c80-46bc02af9a3c",
+    "cardName": "Smoke Bomb",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Smoke Bomb",
+      "manaCost": "{3}",
+      "typeLine": "Artifact",
+      "oracleText": "Flash\nAll creatures have shroud. (They can't be the targets of spells or abilities.)\nAt the beginning of your upkeep, sacrifice this artifact. When you do, target creature you control can't be blocked this turn.",
+      "image": "https://cards.scryfall.io/normal/front/f/d/fd57bdd4-9b93-4a0c-8c80-46bc02af9a3c.jpg?1783910903"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3001.1,
+    "end": 3031.1,
+    "cardId": "fd57bdd4-9b93-4a0c-8c80-46bc02af9a3c",
+    "cardName": "Smoke Bomb",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Smoke Bomb",
+      "manaCost": "{3}",
+      "typeLine": "Artifact",
+      "oracleText": "Flash\nAll creatures have shroud. (They can't be the targets of spells or abilities.)\nAt the beginning of your upkeep, sacrifice this artifact. When you do, target creature you control can't be blocked this turn.",
+      "image": "https://cards.scryfall.io/normal/front/f/d/fd57bdd4-9b93-4a0c-8c80-46bc02af9a3c.jpg?1783910903"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3191.96,
+    "end": 3221.96,
+    "cardId": "a3f8996b-bb80-4722-9b47-3b54472155e0",
+    "cardName": "Leonardo da Vinci",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Leonardo da Vinci",
+      "manaCost": "{2}{U}",
+      "typeLine": "Legendary Creature — Human Artificer",
+      "oracleText": "{3}{U}{U}: Until end of turn, Thopters you control have base power and toughness X/X, where X is the number of cards in your hand.\n{2}{U}, {T}: Draw a card, then discard a card. If the discarded card was an artifact card, exile it from your graveyard. If you do, create a token that's a copy of it, except it's a 0/2 Thopter artifact creature with flying in addition to its other types.",
+      "image": "https://cards.scryfall.io/normal/front/a/3/a3f8996b-bb80-4722-9b47-3b54472155e0.jpg?1783910926"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3201.76,
+    "end": 3231.76,
+    "cardId": "6ef2b03a-0956-4086-85cf-c32cce09d6ef",
+    "cardName": "Cleopatra, Exiled Pharaoh",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Cleopatra, Exiled Pharaoh",
+      "manaCost": "{2}{B}{G}",
+      "typeLine": "Legendary Creature — Human Noble",
+      "oracleText": "Allies — At the beginning of your end step, put a +1/+1 counter on each of up to two other target legendary creatures.\nBetrayal — Whenever a legendary creature with counters on it dies, draw a card for each counter on it. You lose 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/6/e/6ef2b03a-0956-4086-85cf-c32cce09d6ef.jpg?1783910912"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3214.12,
+    "end": 3244.12,
+    "cardId": "b5e81649-9954-424c-89d1-f87d73b66047",
+    "cardName": "Fatal Push",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Fatal Push",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Destroy target creature if it has mana value 2 or less.\nRevolt — Destroy that creature if it has mana value 4 or less instead if a permanent left the battlefield under your control this turn.",
+      "image": "https://cards.scryfall.io/normal/front/b/5/b5e81649-9954-424c-89d1-f87d73b66047.jpg?1783936764"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3292.38,
+    "end": 3322.38,
+    "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+    "cardName": "Vivi Ornitier",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+    },
+    "cards": [
+      {
+        "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+        "cardName": "Vivi Ornitier",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Vivi Ornitier",
+          "manaCost": "{1}{U}{R}",
+          "typeLine": "Legendary Creature — Wizard",
+          "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+          "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+        }
+      },
+      {
+        "cardId": "0bda4de9-d0ec-4d27-b92b-8a76779747cf",
+        "cardName": "Y'shtola, Night's Blessed",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Y'shtola, Night's Blessed",
+          "manaCost": "{1}{W}{U}{B}",
+          "typeLine": "Legendary Creature — Cat Warlock",
+          "oracleText": "Vigilance\nAt the beginning of each end step, if a player lost 4 or more life this turn, you draw a card.\nWhenever you cast a noncreature spell with mana value 3 or greater, Y'shtola deals 2 damage to each opponent and you gain 2 life.",
+          "image": "https://cards.scryfall.io/normal/front/0/b/0bda4de9-d0ec-4d27-b92b-8a76779747cf.jpg?1783906309"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3294.22,
+    "end": 3324.22,
+    "cardId": "955189c4-cfbc-47be-9681-cfffab403443",
+    "cardName": "Cloud, Ex-SOLDIER",
+    "confidence": 0.83,
+    "needsReview": true,
+    "card": {
+      "name": "Cloud, Ex-SOLDIER",
+      "manaCost": "{2}{R}{G}{W}",
+      "typeLine": "Legendary Creature — Human Soldier Mercenary",
+      "oracleText": "Haste\nWhen Cloud enters, attach up to one target Equipment you control to it.\nWhenever Cloud attacks, draw a card for each equipped attacking creature you control. Then if Cloud has power 7 or greater, create two Treasure tokens.",
+      "image": "https://cards.scryfall.io/normal/front/9/5/955189c4-cfbc-47be-9681-cfffab403443.jpg?1783906316"
+    },
+    "cards": [
+      {
+        "cardId": "955189c4-cfbc-47be-9681-cfffab403443",
+        "cardName": "Cloud, Ex-SOLDIER",
+        "confidence": 0.83,
+        "needsReview": true,
+        "card": {
+          "name": "Cloud, Ex-SOLDIER",
+          "manaCost": "{2}{R}{G}{W}",
+          "typeLine": "Legendary Creature — Human Soldier Mercenary",
+          "oracleText": "Haste\nWhen Cloud enters, attach up to one target Equipment you control to it.\nWhenever Cloud attacks, draw a card for each equipped attacking creature you control. Then if Cloud has power 7 or greater, create two Treasure tokens.",
+          "image": "https://cards.scryfall.io/normal/front/9/5/955189c4-cfbc-47be-9681-cfffab403443.jpg?1783906316"
+        }
+      },
+      {
+        "cardId": "76f9dd01-0adb-4dbd-9930-fb6546e569ab",
+        "cardName": "Kefka, Dancing Mad",
+        "confidence": 0.821,
+        "needsReview": true,
+        "card": {
+          "name": "Kefka, Dancing Mad",
+          "manaCost": "{5}{B}{R}",
+          "typeLine": "Legendary Creature — Human Wizard",
+          "oracleText": "During your turn, Kefka has indestructible.\nAt the beginning of your end step, exile a card at random from each opponent's graveyard. You may cast any number of spells from among cards exiled this way without paying their mana costs. Then each player who owns a spell you cast this way loses life equal to its mana value.",
+          "image": "https://cards.scryfall.io/normal/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3295.8,
+    "end": 3325.8,
+    "cardId": "a8664c65-77ca-4881-959a-e1923e1a6b98",
+    "cardName": "Kujar Seedsculptor",
+    "confidence": 0.787,
+    "needsReview": true,
+    "card": {
+      "name": "Kujar Seedsculptor",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Elf Druid",
+      "oracleText": "When this creature enters, put a +1/+1 counter on target creature you control.",
+      "image": "https://cards.scryfall.io/normal/front/a/8/a8664c65-77ca-4881-959a-e1923e1a6b98.jpg?1783937178"
+    },
+    "cards": [
+      {
+        "cardId": "a8664c65-77ca-4881-959a-e1923e1a6b98",
+        "cardName": "Kujar Seedsculptor",
+        "confidence": 0.787,
+        "needsReview": true,
+        "card": {
+          "name": "Kujar Seedsculptor",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Elf Druid",
+          "oracleText": "When this creature enters, put a +1/+1 counter on target creature you control.",
+          "image": "https://cards.scryfall.io/normal/front/a/8/a8664c65-77ca-4881-959a-e1923e1a6b98.jpg?1783937178"
+        }
+      },
+      {
+        "cardId": "42edc09b-29e7-41d1-ad4b-b904f2976a66",
+        "cardName": "Sephiroth, Fallen Hero",
+        "confidence": 0.908,
+        "needsReview": true,
+        "card": {
+          "name": "Sephiroth, Fallen Hero",
+          "manaCost": "{3}{R}{W}",
+          "typeLine": "Legendary Creature — Human Avatar Soldier",
+          "oracleText": "Jenova Cells — Whenever Sephiroth attacks, you may put a cell counter on target creature. Until end of turn, each modified creature you control has base power and toughness 7/5. (Equipment, Auras you control, and counters are modifications.)\nThe Reunion — {3}, Sacrifice a modified creature: Return this card from your graveyard to the battlefield tapped.",
+          "image": "https://cards.scryfall.io/normal/front/4/2/42edc09b-29e7-41d1-ad4b-b904f2976a66.jpg?1783906312"
+        }
+      },
+      {
+        "cardId": "77248a4b-0823-4d33-8355-30d0ed158796",
+        "cardName": "Tidus, Yuna's Guardian",
+        "confidence": 0.98,
+        "needsReview": false,
+        "card": {
+          "name": "Tidus, Yuna's Guardian",
+          "manaCost": "{G}{W}{U}",
+          "typeLine": "Legendary Creature — Human Warrior",
+          "oracleText": "At the beginning of combat on your turn, you may move a counter from target creature you control onto a second target creature you control.\nCheer — Whenever one or more creatures you control with counters on them deal combat damage to a player, you may draw a card and proliferate. Do this only once each turn.",
+          "image": "https://cards.scryfall.io/normal/front/7/7/77248a4b-0823-4d33-8355-30d0ed158796.jpg?1783906310"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3297.88,
+    "end": 3327.88,
+    "cardId": "e0946131-2cda-4850-912e-cb8a8124685b",
+    "cardName": "Terra, Herald of Hope",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Terra, Herald of Hope",
+      "manaCost": "{R}{W}{B}",
+      "typeLine": "Legendary Creature — Human Wizard Warrior",
+      "oracleText": "Trance — At the beginning of combat on your turn, mill two cards. Terra gains flying until end of turn.\nWhenever Terra deals combat damage to a player, you may pay {2}. When you do, return target creature card with power 3 or less from your graveyard to the battlefield tapped.",
+      "image": "https://cards.scryfall.io/normal/front/e/0/e0946131-2cda-4850-912e-cb8a8124685b.jpg?1783906309"
+    },
+    "cards": [
+      {
+        "cardId": "e0946131-2cda-4850-912e-cb8a8124685b",
+        "cardName": "Terra, Herald of Hope",
+        "confidence": 0.97,
+        "needsReview": false,
+        "card": {
+          "name": "Terra, Herald of Hope",
+          "manaCost": "{R}{W}{B}",
+          "typeLine": "Legendary Creature — Human Wizard Warrior",
+          "oracleText": "Trance — At the beginning of combat on your turn, mill two cards. Terra gains flying until end of turn.\nWhenever Terra deals combat damage to a player, you may pay {2}. When you do, return target creature card with power 3 or less from your graveyard to the battlefield tapped.",
+          "image": "https://cards.scryfall.io/normal/front/e/0/e0946131-2cda-4850-912e-cb8a8124685b.jpg?1783906309"
+        }
+      },
+      {
+        "cardId": "124dd668-ad84-45b9-9e04-1ea7cd2d7024",
+        "cardName": "Terra Ravager",
+        "confidence": 0.839,
+        "needsReview": true,
+        "card": {
+          "name": "Terra Ravager",
+          "manaCost": "{2}{R}{R}",
+          "typeLine": "Creature — Elemental Beast",
+          "oracleText": "Whenever this creature attacks, it gets +X/+0 until end of turn, where X is the number of lands defending player controls.",
+          "image": "https://cards.scryfall.io/normal/front/1/2/124dd668-ad84-45b9-9e04-1ea7cd2d7024.jpg?1783939665"
+        }
+      },
+      {
+        "cardId": "77bc419d-ff69-4e7c-afe6-faca383a5ed7",
+        "cardName": "The Wandering Minstrel",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "The Wandering Minstrel",
+          "manaCost": "{G}{U}",
+          "typeLine": "Legendary Creature — Human Bard",
+          "oracleText": "Lands you control enter untapped.\nThe Minstrel's Ballad — At the beginning of combat on your turn, if you control five or more Towns, create a 2/2 Elemental creature token that's all colors.\n{3}{W}{U}{B}{R}{G}: Other creatures you control get +X/+X until end of turn, where X is the number of Towns you control.",
+          "image": "https://cards.scryfall.io/normal/front/7/7/77bc419d-ff69-4e7c-afe6-faca383a5ed7.jpg?1783906560"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3299.92,
+    "end": 3329.92,
+    "cardId": "409c305a-52dc-4538-8e72-efcd568eaf49",
+    "cardName": "Choco, Seeker of Paradise",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Choco, Seeker of Paradise",
+      "manaCost": "{1}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Bird",
+      "oracleText": "Whenever one or more Birds you control attack, look at that many cards from the top of your library. You may put one of them into your hand. Then put any number of land cards from among them onto the battlefield tapped and the rest into your graveyard.\nLandfall — Whenever a land you control enters, Choco gets +1/+0 until end of turn.",
+      "image": "https://cards.scryfall.io/normal/front/4/0/409c305a-52dc-4538-8e72-efcd568eaf49.jpg?1783906575"
+    },
+    "cards": [
+      {
+        "cardId": "409c305a-52dc-4538-8e72-efcd568eaf49",
+        "cardName": "Choco, Seeker of Paradise",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Choco, Seeker of Paradise",
+          "manaCost": "{1}{G}{W}{U}",
+          "typeLine": "Legendary Creature — Bird",
+          "oracleText": "Whenever one or more Birds you control attack, look at that many cards from the top of your library. You may put one of them into your hand. Then put any number of land cards from among them onto the battlefield tapped and the rest into your graveyard.\nLandfall — Whenever a land you control enters, Choco gets +1/+0 until end of turn.",
+          "image": "https://cards.scryfall.io/normal/front/4/0/409c305a-52dc-4538-8e72-efcd568eaf49.jpg?1783906575"
+        }
+      },
+      {
+        "cardId": "fbdb68cc-5516-481a-94c5-59f6c69b8a17",
+        "cardName": "Hope Estheim",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Hope Estheim",
+          "manaCost": "{W}{U}",
+          "typeLine": "Legendary Creature — Human Wizard",
+          "oracleText": "Lifelink\nAt the beginning of your end step, each opponent mills X cards, where X is the amount of life you gained this turn.",
+          "image": "https://cards.scryfall.io/normal/front/f/b/fbdb68cc-5516-481a-94c5-59f6c69b8a17.jpg?1783906569"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3357.44,
+    "end": 3387.44,
+    "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+    "cardName": "Vivi Ornitier",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3360.84,
+    "end": 3390.84,
+    "cardId": "42edc09b-29e7-41d1-ad4b-b904f2976a66",
+    "cardName": "Sephiroth, Fallen Hero",
+    "confidence": 0.908,
+    "needsReview": true,
+    "card": {
+      "name": "Sephiroth, Fallen Hero",
+      "manaCost": "{3}{R}{W}",
+      "typeLine": "Legendary Creature — Human Avatar Soldier",
+      "oracleText": "Jenova Cells — Whenever Sephiroth attacks, you may put a cell counter on target creature. Until end of turn, each modified creature you control has base power and toughness 7/5. (Equipment, Auras you control, and counters are modifications.)\nThe Reunion — {3}, Sacrifice a modified creature: Return this card from your graveyard to the battlefield tapped.",
+      "image": "https://cards.scryfall.io/normal/front/4/2/42edc09b-29e7-41d1-ad4b-b904f2976a66.jpg?1783906312"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3375.88,
+    "end": 3405.88,
+    "cardId": "5e43c36f-b8a2-4b2b-b2ea-57e6fa97521c",
+    "cardName": "Clive's Hideaway",
+    "confidence": 0.819,
+    "needsReview": true,
+    "card": {
+      "name": "Clive's Hideaway",
+      "manaCost": "",
+      "typeLine": "Land — Town",
+      "oracleText": "Hideaway 4 (When this land enters, look at the top four cards of your library, exile one face down, then put the rest on the bottom in a random order.)\n{T}: Add {C}.\n{2}, {T}: You may play the exiled card without paying its mana cost if you control four or more legendary creatures.",
+      "image": "https://cards.scryfall.io/normal/front/5/e/5e43c36f-b8a2-4b2b-b2ea-57e6fa97521c.jpg?1783906550"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3405.46,
+    "end": 3435.46,
+    "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+    "cardName": "Vivi Ornitier",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3481.44,
+    "end": 3511.44,
+    "cardId": "5e43c36f-b8a2-4b2b-b2ea-57e6fa97521c",
+    "cardName": "Clive's Hideaway",
+    "confidence": 0.819,
+    "needsReview": true,
+    "card": {
+      "name": "Clive's Hideaway",
+      "manaCost": "",
+      "typeLine": "Land — Town",
+      "oracleText": "Hideaway 4 (When this land enters, look at the top four cards of your library, exile one face down, then put the rest on the bottom in a random order.)\n{T}: Add {C}.\n{2}, {T}: You may play the exiled card without paying its mana cost if you control four or more legendary creatures.",
+      "image": "https://cards.scryfall.io/normal/front/5/e/5e43c36f-b8a2-4b2b-b2ea-57e6fa97521c.jpg?1783906550"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3482.66,
+    "end": 3512.66,
+    "cardId": "5e43c36f-b8a2-4b2b-b2ea-57e6fa97521c",
+    "cardName": "Clive's Hideaway",
+    "confidence": 0.819,
+    "needsReview": true,
+    "card": {
+      "name": "Clive's Hideaway",
+      "manaCost": "",
+      "typeLine": "Land — Town",
+      "oracleText": "Hideaway 4 (When this land enters, look at the top four cards of your library, exile one face down, then put the rest on the bottom in a random order.)\n{T}: Add {C}.\n{2}, {T}: You may play the exiled card without paying its mana cost if you control four or more legendary creatures.",
+      "image": "https://cards.scryfall.io/normal/front/5/e/5e43c36f-b8a2-4b2b-b2ea-57e6fa97521c.jpg?1783906550"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3575.96,
+    "end": 3605.96,
+    "cardId": "76f9dd01-0adb-4dbd-9930-fb6546e569ab",
+    "cardName": "Kefka, Dancing Mad",
+    "confidence": 0.821,
+    "needsReview": true,
+    "card": {
+      "name": "Kefka, Dancing Mad",
+      "manaCost": "{5}{B}{R}",
+      "typeLine": "Legendary Creature — Human Wizard",
+      "oracleText": "During your turn, Kefka has indestructible.\nAt the beginning of your end step, exile a card at random from each opponent's graveyard. You may cast any number of spells from among cards exiled this way without paying their mana costs. Then each player who owns a spell you cast this way loses life equal to its mana value.",
+      "image": "https://cards.scryfall.io/normal/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3578.6,
+    "end": 3608.6,
+    "cardId": "42edc09b-29e7-41d1-ad4b-b904f2976a66",
+    "cardName": "Sephiroth, Fallen Hero",
+    "confidence": 0.908,
+    "needsReview": true,
+    "card": {
+      "name": "Sephiroth, Fallen Hero",
+      "manaCost": "{3}{R}{W}",
+      "typeLine": "Legendary Creature — Human Avatar Soldier",
+      "oracleText": "Jenova Cells — Whenever Sephiroth attacks, you may put a cell counter on target creature. Until end of turn, each modified creature you control has base power and toughness 7/5. (Equipment, Auras you control, and counters are modifications.)\nThe Reunion — {3}, Sacrifice a modified creature: Return this card from your graveyard to the battlefield tapped.",
+      "image": "https://cards.scryfall.io/normal/front/4/2/42edc09b-29e7-41d1-ad4b-b904f2976a66.jpg?1783906312"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3581.06,
+    "end": 3611.06,
+    "cardId": "42edc09b-29e7-41d1-ad4b-b904f2976a66",
+    "cardName": "Sephiroth, Fallen Hero",
+    "confidence": 0.908,
+    "needsReview": true,
+    "card": {
+      "name": "Sephiroth, Fallen Hero",
+      "manaCost": "{3}{R}{W}",
+      "typeLine": "Legendary Creature — Human Avatar Soldier",
+      "oracleText": "Jenova Cells — Whenever Sephiroth attacks, you may put a cell counter on target creature. Until end of turn, each modified creature you control has base power and toughness 7/5. (Equipment, Auras you control, and counters are modifications.)\nThe Reunion — {3}, Sacrifice a modified creature: Return this card from your graveyard to the battlefield tapped.",
+      "image": "https://cards.scryfall.io/normal/front/4/2/42edc09b-29e7-41d1-ad4b-b904f2976a66.jpg?1783906312"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3596.52,
+    "end": 3626.52,
+    "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+    "cardName": "Vivi Ornitier",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3598.76,
+    "end": 3628.76,
+    "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+    "cardName": "Vivi Ornitier",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3612.3,
+    "end": 3642.3,
+    "cardId": "fb781323-2746-405d-a9b2-e778c037a6e9",
+    "cardName": "Tifa Lockhart",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Tifa Lockhart",
+      "manaCost": "{1}{G}",
+      "typeLine": "Legendary Creature — Human Monk",
+      "oracleText": "Trample\nLandfall — Whenever a land you control enters, double Tifa Lockhart's power until end of turn.",
+      "image": "https://cards.scryfall.io/normal/front/f/b/fb781323-2746-405d-a9b2-e778c037a6e9.jpg?1783906580"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3620.38,
+    "end": 3650.38,
+    "cardId": "dda6b4d0-1b60-46b0-b321-b9ffe15afff4",
+    "cardName": "Sazh's Chocobo",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Sazh's Chocobo",
+      "manaCost": "{G}",
+      "typeLine": "Creature — Bird",
+      "oracleText": "Landfall — Whenever a land you control enters, put a +1/+1 counter on this creature.",
+      "image": "https://cards.scryfall.io/normal/front/d/d/dda6b4d0-1b60-46b0-b321-b9ffe15afff4.jpg?1783906582"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3735.66,
+    "end": 3765.66,
+    "cardId": "955189c4-cfbc-47be-9681-cfffab403443",
+    "cardName": "Cloud, Ex-SOLDIER",
+    "confidence": 0.76,
+    "needsReview": true,
+    "card": {
+      "name": "Cloud, Ex-SOLDIER",
+      "manaCost": "{2}{R}{G}{W}",
+      "typeLine": "Legendary Creature — Human Soldier Mercenary",
+      "oracleText": "Haste\nWhen Cloud enters, attach up to one target Equipment you control to it.\nWhenever Cloud attacks, draw a card for each equipped attacking creature you control. Then if Cloud has power 7 or greater, create two Treasure tokens.",
+      "image": "https://cards.scryfall.io/normal/front/9/5/955189c4-cfbc-47be-9681-cfffab403443.jpg?1783906316"
+    },
+    "cards": [
+      {
+        "cardId": "955189c4-cfbc-47be-9681-cfffab403443",
+        "cardName": "Cloud, Ex-SOLDIER",
+        "confidence": 0.76,
+        "needsReview": true,
+        "card": {
+          "name": "Cloud, Ex-SOLDIER",
+          "manaCost": "{2}{R}{G}{W}",
+          "typeLine": "Legendary Creature — Human Soldier Mercenary",
+          "oracleText": "Haste\nWhen Cloud enters, attach up to one target Equipment you control to it.\nWhenever Cloud attacks, draw a card for each equipped attacking creature you control. Then if Cloud has power 7 or greater, create two Treasure tokens.",
+          "image": "https://cards.scryfall.io/normal/front/9/5/955189c4-cfbc-47be-9681-cfffab403443.jpg?1783906316"
+        }
+      },
+      {
+        "cardId": "76f9dd01-0adb-4dbd-9930-fb6546e569ab",
+        "cardName": "Kefka, Dancing Mad",
+        "confidence": 0.821,
+        "needsReview": true,
+        "card": {
+          "name": "Kefka, Dancing Mad",
+          "manaCost": "{5}{B}{R}",
+          "typeLine": "Legendary Creature — Human Wizard",
+          "oracleText": "During your turn, Kefka has indestructible.\nAt the beginning of your end step, exile a card at random from each opponent's graveyard. You may cast any number of spells from among cards exiled this way without paying their mana costs. Then each player who owns a spell you cast this way loses life equal to its mana value.",
+          "image": "https://cards.scryfall.io/normal/front/7/6/76f9dd01-0adb-4dbd-9930-fb6546e569ab.jpg?1783906313"
+        }
+      },
+      {
+        "cardId": "42edc09b-29e7-41d1-ad4b-b904f2976a66",
+        "cardName": "Sephiroth, Fallen Hero",
+        "confidence": 0.908,
+        "needsReview": true,
+        "card": {
+          "name": "Sephiroth, Fallen Hero",
+          "manaCost": "{3}{R}{W}",
+          "typeLine": "Legendary Creature — Human Avatar Soldier",
+          "oracleText": "Jenova Cells — Whenever Sephiroth attacks, you may put a cell counter on target creature. Until end of turn, each modified creature you control has base power and toughness 7/5. (Equipment, Auras you control, and counters are modifications.)\nThe Reunion — {3}, Sacrifice a modified creature: Return this card from your graveyard to the battlefield tapped.",
+          "image": "https://cards.scryfall.io/normal/front/4/2/42edc09b-29e7-41d1-ad4b-b904f2976a66.jpg?1783906312"
+        }
+      },
+      {
+        "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+        "cardName": "Vivi Ornitier",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Vivi Ornitier",
+          "manaCost": "{1}{U}{R}",
+          "typeLine": "Legendary Creature — Wizard",
+          "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+          "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3739.74,
+    "end": 3769.74,
+    "cardId": "a8664c65-77ca-4881-959a-e1923e1a6b98",
+    "cardName": "Kujar Seedsculptor",
+    "confidence": 0.787,
+    "needsReview": true,
+    "card": {
+      "name": "Kujar Seedsculptor",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Elf Druid",
+      "oracleText": "When this creature enters, put a +1/+1 counter on target creature you control.",
+      "image": "https://cards.scryfall.io/normal/front/a/8/a8664c65-77ca-4881-959a-e1923e1a6b98.jpg?1783937178"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3746.48,
+    "end": 3776.48,
+    "cardId": "42edc09b-29e7-41d1-ad4b-b904f2976a66",
+    "cardName": "Sephiroth, Fallen Hero",
+    "confidence": 0.908,
+    "needsReview": true,
+    "card": {
+      "name": "Sephiroth, Fallen Hero",
+      "manaCost": "{3}{R}{W}",
+      "typeLine": "Legendary Creature — Human Avatar Soldier",
+      "oracleText": "Jenova Cells — Whenever Sephiroth attacks, you may put a cell counter on target creature. Until end of turn, each modified creature you control has base power and toughness 7/5. (Equipment, Auras you control, and counters are modifications.)\nThe Reunion — {3}, Sacrifice a modified creature: Return this card from your graveyard to the battlefield tapped.",
+      "image": "https://cards.scryfall.io/normal/front/4/2/42edc09b-29e7-41d1-ad4b-b904f2976a66.jpg?1783906312"
+    },
+    "cards": [
+      {
+        "cardId": "42edc09b-29e7-41d1-ad4b-b904f2976a66",
+        "cardName": "Sephiroth, Fallen Hero",
+        "confidence": 0.908,
+        "needsReview": true,
+        "card": {
+          "name": "Sephiroth, Fallen Hero",
+          "manaCost": "{3}{R}{W}",
+          "typeLine": "Legendary Creature — Human Avatar Soldier",
+          "oracleText": "Jenova Cells — Whenever Sephiroth attacks, you may put a cell counter on target creature. Until end of turn, each modified creature you control has base power and toughness 7/5. (Equipment, Auras you control, and counters are modifications.)\nThe Reunion — {3}, Sacrifice a modified creature: Return this card from your graveyard to the battlefield tapped.",
+          "image": "https://cards.scryfall.io/normal/front/4/2/42edc09b-29e7-41d1-ad4b-b904f2976a66.jpg?1783906312"
+        }
+      },
+      {
+        "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+        "cardName": "Vivi Ornitier",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Vivi Ornitier",
+          "manaCost": "{1}{U}{R}",
+          "typeLine": "Legendary Creature — Wizard",
+          "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+          "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3751.88,
+    "end": 3781.88,
+    "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+    "cardName": "Vivi Ornitier",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3753.54,
+    "end": 3783.54,
+    "cardId": "ecc1027a-8c07-44a0-bdde-fa2844cff694",
+    "cardName": "Vivi Ornitier",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3784.74,
+    "end": 3814.74,
+    "cardId": "b82666ab-bf22-4471-90af-1da24f809e77",
+    "cardName": "Norn's Dominion",
+    "confidence": 0.798,
+    "needsReview": true,
+    "card": {
+      "name": "Norn's Dominion",
+      "manaCost": "",
+      "typeLine": "Plane — New Phyrexia",
+      "oracleText": "When you planeswalk away from Norn's Dominion, destroy each nonland permanent without a fate counter on it, then remove all fate counters from all permanents.\nWhenever chaos ensues, you may put a fate counter on target permanent.",
+      "image": "https://cards.scryfall.io/normal/front/b/8/b82666ab-bf22-4471-90af-1da24f809e77.jpg?1783940542"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3872.6,
+    "end": 3902.6,
+    "cardId": "560384fe-7be0-4b93-a515-2fe687ab2492",
+    "cardName": "Anti-Venom, Horrifying Healer",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Anti-Venom, Horrifying Healer",
+      "manaCost": "{W}{W}{W}{W}{W}",
+      "typeLine": "Legendary Creature — Symbiote Hero",
+      "oracleText": "When Anti-Venom enters, if he was cast, return target creature card from your graveyard to the battlefield.\nIf damage would be dealt to Anti-Venom, prevent that damage and put that many +1/+1 counters on him.",
+      "image": "https://cards.scryfall.io/normal/front/5/6/560384fe-7be0-4b93-a515-2fe687ab2492.jpg?1783905365"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3874.46,
+    "end": 3904.46,
+    "cardId": "2c9cb13d-55ff-4e26-aa49-755f8bcebc11",
+    "cardName": "Mister Negative",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Mister Negative",
+      "manaCost": "{5}{W}{B}",
+      "typeLine": "Legendary Creature — Human Villain",
+      "oracleText": "Vigilance, lifelink\nDarkforce Inversion — When Mister Negative enters, you may exchange life totals with target opponent. If you lost life this way, draw that many cards.",
+      "image": "https://cards.scryfall.io/normal/front/2/c/2c9cb13d-55ff-4e26-aa49-755f8bcebc11.jpg?1783905315"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3878.26,
+    "end": 3908.26,
+    "cardId": "ad4adc3e-ec41-4406-8ff2-59ba8067cf4e",
+    "cardName": "Superior Spider-Man",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Superior Spider-Man",
+      "manaCost": "{2}{U}{B}",
+      "typeLine": "Legendary Creature — Spider Human Hero",
+      "oracleText": "Mind Swap — You may have Superior Spider-Man enter as a copy of any creature card in a graveyard, except his name is Superior Spider-Man and he's a 4/4 Spider Human Hero in addition to his other types. When you do, exile that card.",
+      "image": "https://cards.scryfall.io/normal/front/a/d/ad4adc3e-ec41-4406-8ff2-59ba8067cf4e.jpg?1783905308"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3881.08,
+    "end": 3911.08,
+    "cardId": "b97323cd-236e-44c6-b24c-d81454d38286",
+    "cardName": "The Ancient Dingus",
+    "confidence": 0.868,
+    "needsReview": true,
+    "card": {
+      "name": "The Ancient Dingus",
+      "manaCost": "{2}{R}{G}",
+      "typeLine": "Legendary Artifact Creature — Elder Construct",
+      "oracleText": "If a player would create a Food token, instead The Ancient Dingus deals 2 damage to that player and they put a random card from a stack of visible unsleeved cards they own from outside the game into their hand.\nWhenever The Ancient Dingus attacks, target player creates a Food token.",
+      "image": "https://cards.scryfall.io/normal/front/b/9/b97323cd-236e-44c6-b24c-d81454d38286.jpg?1783903488"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3898.12,
+    "end": 3928.12,
+    "cardId": "40466912-0d20-42ff-8232-807bf947030b",
+    "cardName": "Electro, Assaulting Battery",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Electro, Assaulting Battery",
+      "manaCost": "{1}{R}{R}",
+      "typeLine": "Legendary Creature — Human Villain",
+      "oracleText": "Flying\nYou don't lose unspent red mana as steps and phases end.\nWhenever you cast an instant or sorcery spell, add {R}.\nWhen Electro leaves the battlefield, you may pay {X}. When you do, he deals X damage to target player.",
+      "image": "https://cards.scryfall.io/normal/front/4/0/40466912-0d20-42ff-8232-807bf947030b.jpg?1783905270"
+    },
+    "cards": [
+      {
+        "cardId": "40466912-0d20-42ff-8232-807bf947030b",
+        "cardName": "Electro, Assaulting Battery",
+        "confidence": 0.97,
+        "needsReview": false,
+        "card": {
+          "name": "Electro, Assaulting Battery",
+          "manaCost": "{1}{R}{R}",
+          "typeLine": "Legendary Creature — Human Villain",
+          "oracleText": "Flying\nYou don't lose unspent red mana as steps and phases end.\nWhenever you cast an instant or sorcery spell, add {R}.\nWhen Electro leaves the battlefield, you may pay {X}. When you do, he deals X damage to target player.",
+          "image": "https://cards.scryfall.io/normal/front/4/0/40466912-0d20-42ff-8232-807bf947030b.jpg?1783905270"
+        }
+      },
+      {
+        "cardId": "1982f910-a9bd-4e94-a187-84381b22aacc",
+        "cardName": "The Soul Stone",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "The Soul Stone",
+          "manaCost": "{1}{B}",
+          "typeLine": "Legendary Artifact — Infinity Stone",
+          "oracleText": "Indestructible\n{T}: Add {B}.\n{6}{B}, {T}, Exile a creature you control: Harness The Soul Stone. (Once harnessed, its ∞ ability is active.)\n∞ — At the beginning of your upkeep, return target creature card from your graveyard to the battlefield.",
+          "image": "https://cards.scryfall.io/normal/front/1/9/1982f910-a9bd-4e94-a187-84381b22aacc.jpg?1783905342"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3984.7,
+    "end": 4014.7,
+    "cardId": "bc6146bf-f0c6-4557-af6a-74c643d5fc01",
+    "cardName": "Fire Lord Azula",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Fire Lord Azula",
+      "manaCost": "{1}{U}{B}{R}",
+      "typeLine": "Legendary Creature — Human Noble",
+      "oracleText": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)\nWhenever you cast a spell while Fire Lord Azula is attacking, copy that spell. You may choose new targets for the copy. (A copy of a permanent spell becomes a token.)",
+      "image": "https://cards.scryfall.io/normal/front/b/c/bc6146bf-f0c6-4557-af6a-74c643d5fc01.jpg?1783904927"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3986.06,
+    "end": 4016.06,
+    "cardId": "70b6670f-a9fa-4d75-b0a7-c01b5071a514",
+    "cardName": "Toph, the First Metalbender",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Toph, the First Metalbender",
+      "manaCost": "{1}{R}{G}{W}",
+      "typeLine": "Legendary Creature — Human Warrior Ally",
+      "oracleText": "Nontoken artifacts you control are lands in addition to their other types. (They don't gain the ability to {T} for mana.)\nAt the beginning of your end step, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+      "image": "https://cards.scryfall.io/normal/front/7/0/70b6670f-a9fa-4d75-b0a7-c01b5071a514.jpg?1783904920"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3987.2,
+    "end": 4017.2,
+    "cardId": "4d74da72-8443-4fce-9d64-d2041f6a3292",
+    "cardName": "Avatar Destiny",
+    "confidence": 0.86,
+    "needsReview": true,
+    "card": {
+      "name": "Avatar Destiny",
+      "manaCost": "{2}{G}{G}",
+      "typeLine": "Enchantment — Aura",
+      "oracleText": "Enchant creature you control\nEnchanted creature gets +1/+1 for each creature card in your graveyard and is an Avatar in addition to its other types.\nWhen enchanted creature dies, mill cards equal to its power. Return this card to its owner's hand and up to one creature card milled this way to the battlefield under your control.",
+      "image": "https://cards.scryfall.io/normal/front/4/d/4d74da72-8443-4fce-9d64-d2041f6a3292.jpg?1783904948"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3990.32,
+    "end": 4020.32,
+    "cardId": "2b5b14a7-1fdd-4efc-b197-cadfa7f7c860",
+    "cardName": "Redirect Lightning",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Redirect Lightning",
+      "manaCost": "{R}",
+      "typeLine": "Instant — Lesson",
+      "oracleText": "As an additional cost to cast this spell, pay 5 life or pay {2}.\nChange the target of target spell or ability with a single target.",
+      "image": "https://cards.scryfall.io/normal/front/2/b/2b5b14a7-1fdd-4efc-b197-cadfa7f7c860.jpg?1783904953"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3991.22,
+    "end": 4021.22,
+    "cardId": "e7847ba5-e85e-417f-96c0-aef2e6f83994",
+    "cardName": "Shared Roots",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Shared Roots",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery — Lesson",
+      "oracleText": "Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+      "image": "https://cards.scryfall.io/normal/front/e/7/e7847ba5-e85e-417f-96c0-aef2e6f83994.jpg?1789543862"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3991.82,
+    "end": 4021.82,
+    "cardId": "340c5799-4964-44dd-8c48-8f3f3aba5211",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://cards.scryfall.io/normal/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg?1786399172"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3992.62,
+    "end": 4022.62,
+    "cardId": "e20da6b5-1057-4a28-9e85-07de714e262f",
+    "cardName": "Wan Shi Tong, Librarian",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Wan Shi Tong, Librarian",
+      "manaCost": "{X}{U}{U}",
+      "typeLine": "Legendary Creature — Bird Spirit",
+      "oracleText": "Flash\nFlying, vigilance\nWhen Wan Shi Tong enters, put X +1/+1 counters on him. Then draw half X cards, rounded down.\nWhenever an opponent searches their library, put a +1/+1 counter on Wan Shi Tong and draw a card.",
+      "image": "https://cards.scryfall.io/normal/front/e/2/e20da6b5-1057-4a28-9e85-07de714e262f.jpg?1783904979"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3994.06,
+    "end": 4024.06,
+    "cardId": "4811072d-fac0-40dd-a5cf-9694d51b12cf",
+    "cardName": "Avatar's Wrath",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Avatar's Wrath",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Sorcery",
+      "oracleText": "Choose up to one target creature, then airbend all other creatures. (Exile them. While each one is exiled, its owner may cast it for {2} rather than its mana cost.)\nUntil your next turn, your opponents can't cast spells from anywhere other than their hands.\nExile Avatar's Wrath.",
+      "image": "https://cards.scryfall.io/normal/front/4/8/4811072d-fac0-40dd-a5cf-9694d51b12cf.jpg?1783905002"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4024.5,
+    "end": 4054.5,
+    "cardId": "e20da6b5-1057-4a28-9e85-07de714e262f",
+    "cardName": "Wan Shi Tong, Librarian",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Wan Shi Tong, Librarian",
+      "manaCost": "{X}{U}{U}",
+      "typeLine": "Legendary Creature — Bird Spirit",
+      "oracleText": "Flash\nFlying, vigilance\nWhen Wan Shi Tong enters, put X +1/+1 counters on him. Then draw half X cards, rounded down.\nWhenever an opponent searches their library, put a +1/+1 counter on Wan Shi Tong and draw a card.",
+      "image": "https://cards.scryfall.io/normal/front/e/2/e20da6b5-1057-4a28-9e85-07de714e262f.jpg?1783904979"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4250.08,
+    "end": 4280.08,
+    "cardId": "8795fba4-0ff3-4c04-a81c-60408608a00c",
+    "cardName": "Raph & Mikey, Troublemakers",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Raph & Mikey, Troublemakers",
+      "manaCost": "{5}{R/G}{R/G}",
+      "typeLine": "Legendary Creature — Mutant Ninja Turtle",
+      "oracleText": "Trample, haste\nWhenever Raph & Mikey attack, reveal cards from the top of your library until you reveal a creature card. Put that card onto the battlefield tapped and attacking and the rest on the bottom of your library in a random order.",
+      "image": "https://cards.scryfall.io/normal/front/8/7/8795fba4-0ff3-4c04-a81c-60408608a00c.jpg?1783904069"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4255.86,
+    "end": 4285.86,
+    "cardId": "0f886117-aff3-4db7-9cf5-7cbe94c8cd02",
+    "cardName": "Lessons from Life",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Lessons from Life",
+      "manaCost": "{2}{G}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Draw three cards. You may put a land card from your hand onto the battlefield tapped.",
+      "image": "https://cards.scryfall.io/normal/front/0/f/0f886117-aff3-4db7-9cf5-7cbe94c8cd02.jpg?1783904074"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4273.72,
+    "end": 4303.72,
+    "cardId": "0f886117-aff3-4db7-9cf5-7cbe94c8cd02",
+    "cardName": "Lessons from Life",
+    "confidence": 0.65,
+    "needsReview": true,
+    "card": {
+      "name": "Lessons from Life",
+      "manaCost": "{2}{G}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Draw three cards. You may put a land card from your hand onto the battlefield tapped.",
+      "image": "https://cards.scryfall.io/normal/front/0/f/0f886117-aff3-4db7-9cf5-7cbe94c8cd02.jpg?1783904074"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4503.44,
+    "end": 4533.44,
+    "cardId": "d27fa497-e842-4812-80fe-28517544e1c5",
+    "cardName": "Krang, Master Mind",
+    "confidence": 0.78,
+    "needsReview": true,
+    "card": {
+      "name": "Krang, Master Mind",
+      "manaCost": "{6}{U}{U}",
+      "typeLine": "Legendary Artifact Creature — Utrom Warrior",
+      "oracleText": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nWhen Krang enters, if you have fewer than four cards in hand, draw cards equal to the difference.\nKrang gets +1/+0 for each other artifact you control.",
+      "image": "https://cards.scryfall.io/normal/front/d/2/d27fa497-e842-4812-80fe-28517544e1c5.jpg?1783904114"
+    },
+    "cards": [
+      {
+        "cardId": "d27fa497-e842-4812-80fe-28517544e1c5",
+        "cardName": "Krang, Master Mind",
+        "confidence": 0.78,
+        "needsReview": true,
+        "card": {
+          "name": "Krang, Master Mind",
+          "manaCost": "{6}{U}{U}",
+          "typeLine": "Legendary Artifact Creature — Utrom Warrior",
+          "oracleText": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nWhen Krang enters, if you have fewer than four cards in hand, draw cards equal to the difference.\nKrang gets +1/+0 for each other artifact you control.",
+          "image": "https://cards.scryfall.io/normal/front/d/2/d27fa497-e842-4812-80fe-28517544e1c5.jpg?1783904114"
+        }
+      },
+      {
+        "cardId": "37a497b8-e908-4ddc-996e-a8470df72afb",
+        "cardName": "Super Shredder",
+        "confidence": 0.96,
+        "needsReview": false,
+        "card": {
+          "name": "Super Shredder",
+          "manaCost": "{1}{B}",
+          "typeLine": "Legendary Creature — Mutant Ninja Human",
+          "oracleText": "Menace\nWhenever another permanent leaves the battlefield, put a +1/+1 counter on Super Shredder.",
+          "image": "https://cards.scryfall.io/normal/front/3/7/37a497b8-e908-4ddc-996e-a8470df72afb.jpg?1783904099"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 4535.1,
+    "end": 4565.1,
+    "cardId": "19992dbd-7a6a-43d3-b1db-01716b2eed27",
+    "cardName": "Commander's Plate",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Commander's Plate",
+      "manaCost": "{1}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature gets +3/+3 and has protection from each color that's not in your commander's color identity.\nEquip commander {3}\nEquip {5}",
+      "image": "https://cards.scryfall.io/normal/front/1/9/19992dbd-7a6a-43d3-b1db-01716b2eed27.jpg?1783928762"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4539.8,
+    "end": 4569.8,
+    "cardId": "19992dbd-7a6a-43d3-b1db-01716b2eed27",
+    "cardName": "Commander's Plate",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Commander's Plate",
+      "manaCost": "{1}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature gets +3/+3 and has protection from each color that's not in your commander's color identity.\nEquip commander {3}\nEquip {5}",
+      "image": "https://cards.scryfall.io/normal/front/1/9/19992dbd-7a6a-43d3-b1db-01716b2eed27.jpg?1783928762"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4546.96,
+    "end": 4576.96,
+    "cardId": "19992dbd-7a6a-43d3-b1db-01716b2eed27",
+    "cardName": "Commander's Plate",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Commander's Plate",
+      "manaCost": "{1}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature gets +3/+3 and has protection from each color that's not in your commander's color identity.\nEquip commander {3}\nEquip {5}",
+      "image": "https://cards.scryfall.io/normal/front/1/9/19992dbd-7a6a-43d3-b1db-01716b2eed27.jpg?1783928762"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4551.12,
+    "end": 4581.12,
+    "cardId": "19992dbd-7a6a-43d3-b1db-01716b2eed27",
+    "cardName": "Commander's Plate",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Commander's Plate",
+      "manaCost": "{1}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature gets +3/+3 and has protection from each color that's not in your commander's color identity.\nEquip commander {3}\nEquip {5}",
+      "image": "https://cards.scryfall.io/normal/front/1/9/19992dbd-7a6a-43d3-b1db-01716b2eed27.jpg?1783928762"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4582.12,
+    "end": 4612.12,
+    "cardId": "241d8f7d-3981-47c1-b7b8-748277fa452f",
+    "cardName": "Waste Not",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Waste Not",
+      "manaCost": "{1}{B}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent discards a creature card, create a 2/2 black Zombie creature token.\nWhenever an opponent discards a land card, add {B}{B}.\nWhenever an opponent discards a noncreature, nonland card, draw a card.",
+      "image": "https://cards.scryfall.io/normal/front/2/4/241d8f7d-3981-47c1-b7b8-748277fa452f.jpg?1783939178"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4586.24,
+    "end": 4616.24,
+    "cardId": "a16fabbe-4557-4067-b882-f2e5dbd8b458",
+    "cardName": "Sword of Hearth and Home",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Sword of Hearth and Home",
+      "manaCost": "{3}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature gets +2/+2 and has protection from green and from white.\nWhenever equipped creature deals combat damage to a player, exile up to one target creature you own, then search your library for a basic land card. Put both cards onto the battlefield under your control, then shuffle.\nEquip {2}",
+      "image": "https://cards.scryfall.io/normal/front/a/1/a16fabbe-4557-4067-b882-f2e5dbd8b458.jpg?1783926799"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4591.84,
+    "end": 4621.84,
+    "cardId": "a16fabbe-4557-4067-b882-f2e5dbd8b458",
+    "cardName": "Sword of Hearth and Home",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Sword of Hearth and Home",
+      "manaCost": "{3}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature gets +2/+2 and has protection from green and from white.\nWhenever equipped creature deals combat damage to a player, exile up to one target creature you own, then search your library for a basic land card. Put both cards onto the battlefield under your control, then shuffle.\nEquip {2}",
+      "image": "https://cards.scryfall.io/normal/front/a/1/a16fabbe-4557-4067-b882-f2e5dbd8b458.jpg?1783926799"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4598.06,
+    "end": 4628.06,
+    "cardId": "19992dbd-7a6a-43d3-b1db-01716b2eed27",
+    "cardName": "Commander's Plate",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Commander's Plate",
+      "manaCost": "{1}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature gets +3/+3 and has protection from each color that's not in your commander's color identity.\nEquip commander {3}\nEquip {5}",
+      "image": "https://cards.scryfall.io/normal/front/1/9/19992dbd-7a6a-43d3-b1db-01716b2eed27.jpg?1783928762"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4753.3,
+    "end": 4783.3,
+    "cardId": "dec3dd36-b8ca-432b-8973-d37c6efc4c1a",
+    "cardName": "Political Triumph",
+    "confidence": 0.93,
+    "needsReview": true,
+    "card": {
+      "name": "Political Triumph",
+      "manaCost": "{W}",
+      "typeLine": "Enchantment — Plan",
+      "oracleText": "Whenever a creature you control enters, scry 1 and put a plan counter on this enchantment.\nWhen the fourth plan counter is put on this enchantment, sacrifice it, draw a card, and put a +1/+1 counter on each creature you control.",
+      "image": "https://cards.scryfall.io/normal/front/d/e/dec3dd36-b8ca-432b-8973-d37c6efc4c1a.jpg?1783902968"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4803.18,
+    "end": 4833.18,
+    "cardId": "0bda4de9-d0ec-4d27-b92b-8a76779747cf",
+    "cardName": "Y'shtola, Night's Blessed",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Y'shtola, Night's Blessed",
+      "manaCost": "{1}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Cat Warlock",
+      "oracleText": "Vigilance\nAt the beginning of each end step, if a player lost 4 or more life this turn, you draw a card.\nWhenever you cast a noncreature spell with mana value 3 or greater, Y'shtola deals 2 damage to each opponent and you gain 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/0/b/0bda4de9-d0ec-4d27-b92b-8a76779747cf.jpg?1783906309"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5173.56,
+    "end": 5203.56,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5175.6,
+    "end": 5205.6,
+    "cardId": "db80391f-1643-4b72-a397-d141bb5702ee",
+    "cardName": "The One Ring",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "The One Ring",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact",
+      "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "image": "https://cards.scryfall.io/normal/front/d/b/db80391f-1643-4b72-a397-d141bb5702ee.jpg?1783916179"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5181.08,
+    "end": 5211.08,
+    "cardId": "3b087bd4-bbb7-4963-bdb6-0a700ff19a04",
+    "cardName": "Gleaming Splendor",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Gleaming Splendor",
+      "manaCost": "{1}{W}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent draws their second card each turn, you create a Treasure token.\n{2}{W}: Two target players each draw a card.",
+      "image": "https://cards.scryfall.io/normal/front/3/b/3b087bd4-bbb7-4963-bdb6-0a700ff19a04.jpg?1785496942"
+    },
+    "cards": [
+      {
+        "cardId": "3b087bd4-bbb7-4963-bdb6-0a700ff19a04",
+        "cardName": "Gleaming Splendor",
+        "confidence": 0.95,
+        "needsReview": false,
+        "card": {
+          "name": "Gleaming Splendor",
+          "manaCost": "{1}{W}",
+          "typeLine": "Enchantment",
+          "oracleText": "Whenever an opponent draws their second card each turn, you create a Treasure token.\n{2}{W}: Two target players each draw a card.",
+          "image": "https://cards.scryfall.io/normal/front/3/b/3b087bd4-bbb7-4963-bdb6-0a700ff19a04.jpg?1785496942"
+        }
+      },
+      {
+        "cardId": "3562f65a-bd69-47e4-9d9d-ab5c2c6ceb35",
+        "cardName": "Queen's Agent",
+        "confidence": 0.877,
+        "needsReview": true,
+        "card": {
+          "name": "Queen's Agent",
+          "manaCost": "{5}{B}",
+          "typeLine": "Creature — Vampire Scout",
+          "oracleText": "Lifelink\nWhen this creature enters, it explores. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+          "image": "https://cards.scryfall.io/normal/front/3/5/3562f65a-bd69-47e4-9d9d-ab5c2c6ceb35.jpg?1783935758"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 5183.16,
+    "end": 5213.16,
+    "cardId": "3b087bd4-bbb7-4963-bdb6-0a700ff19a04",
+    "cardName": "Gleaming Splendor",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Gleaming Splendor",
+      "manaCost": "{1}{W}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent draws their second card each turn, you create a Treasure token.\n{2}{W}: Two target players each draw a card.",
+      "image": "https://cards.scryfall.io/normal/front/3/b/3b087bd4-bbb7-4963-bdb6-0a700ff19a04.jpg?1785496942"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5185.8,
+    "end": 5215.8,
+    "cardId": "3b087bd4-bbb7-4963-bdb6-0a700ff19a04",
+    "cardName": "Gleaming Splendor",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Gleaming Splendor",
+      "manaCost": "{1}{W}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent draws their second card each turn, you create a Treasure token.\n{2}{W}: Two target players each draw a card.",
+      "image": "https://cards.scryfall.io/normal/front/3/b/3b087bd4-bbb7-4963-bdb6-0a700ff19a04.jpg?1785496942"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5197.04,
+    "end": 5227.04,
+    "cardId": "30e401e3-282b-4524-87e1-c6cd50cd6d00",
+    "cardName": "Ancient Tomb",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Ancient Tomb",
+      "manaCost": "",
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}{C}. This land deals 2 damage to you.",
+      "image": "https://cards.scryfall.io/normal/front/3/0/30e401e3-282b-4524-87e1-c6cd50cd6d00.jpg?1783946598"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5365.96,
+    "end": 5395.96,
+    "cardId": "3faed400-0712-4fc1-b710-144db40a5e11",
+    "cardName": "Thran Vigil",
+    "confidence": 0.7,
+    "needsReview": true,
+    "card": {
+      "name": "Thran Vigil",
+      "manaCost": "{1}{B}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever one or more artifact and/or creature cards leave your graveyard during your turn, put a +1/+1 counter on target creature you control.",
+      "image": "https://cards.scryfall.io/normal/front/3/f/3faed400-0712-4fc1-b710-144db40a5e11.jpg?1783920081"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5372.74,
+    "end": 5402.74,
+    "cardId": "3562f65a-bd69-47e4-9d9d-ab5c2c6ceb35",
+    "cardName": "Queen's Agent",
+    "confidence": 0.75,
+    "needsReview": true,
+    "card": {
+      "name": "Queen's Agent",
+      "manaCost": "{5}{B}",
+      "typeLine": "Creature — Vampire Scout",
+      "oracleText": "Lifelink\nWhen this creature enters, it explores. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",
+      "image": "https://cards.scryfall.io/normal/front/3/5/3562f65a-bd69-47e4-9d9d-ab5c2c6ceb35.jpg?1783935758"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5373.28,
+    "end": 5403.28,
+    "cardId": "3b087bd4-bbb7-4963-bdb6-0a700ff19a04",
+    "cardName": "Gleaming Splendor",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Gleaming Splendor",
+      "manaCost": "{1}{W}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent draws their second card each turn, you create a Treasure token.\n{2}{W}: Two target players each draw a card.",
+      "image": "https://cards.scryfall.io/normal/front/3/b/3b087bd4-bbb7-4963-bdb6-0a700ff19a04.jpg?1785496942"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5374.44,
+    "end": 5404.44,
+    "cardId": "14e69ca4-5148-44ec-bb21-330e656a6833",
+    "cardName": "Wizard's Staff",
+    "confidence": 0.6,
+    "needsReview": true,
+    "card": {
+      "name": "Wizard's Staff",
+      "manaCost": "{1}{U}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has prowess. (Whenever its controller casts a noncreature spell, that creature gets +1/+1 until end of turn.)\nIf a triggered ability of equipped creature triggers, that ability triggers an additional time.\nEquip Wizard {1}\nEquip {3}",
+      "image": "https://cards.scryfall.io/normal/front/1/4/14e69ca4-5148-44ec-bb21-330e656a6833.jpg?1787202428"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5379.14,
+    "end": 5409.14,
+    "cardId": "3b087bd4-bbb7-4963-bdb6-0a700ff19a04",
+    "cardName": "Gleaming Splendor",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Gleaming Splendor",
+      "manaCost": "{1}{W}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent draws their second card each turn, you create a Treasure token.\n{2}{W}: Two target players each draw a card.",
+      "image": "https://cards.scryfall.io/normal/front/3/b/3b087bd4-bbb7-4963-bdb6-0a700ff19a04.jpg?1785496942"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5380.92,
+    "end": 5410.92,
+    "cardId": "b9775175-6763-4826-afc8-dc520a235c36",
+    "cardName": "Master of Death",
+    "confidence": 0.85,
+    "needsReview": true,
+    "card": {
+      "name": "Master of Death",
+      "manaCost": "{1}{U}{B}",
+      "typeLine": "Creature — Zombie Wizard",
+      "oracleText": "When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)\nAt the beginning of your upkeep, if this card is in your graveyard, you may pay 1 life. If you do, return it to your hand.",
+      "image": "https://cards.scryfall.io/normal/front/b/9/b9775175-6763-4826-afc8-dc520a235c36.jpg?1783926815"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5383.2,
+    "end": 5413.2,
+    "cardId": "b9775175-6763-4826-afc8-dc520a235c36",
+    "cardName": "Master of Death",
+    "confidence": 0.85,
+    "needsReview": true,
+    "card": {
+      "name": "Master of Death",
+      "manaCost": "{1}{U}{B}",
+      "typeLine": "Creature — Zombie Wizard",
+      "oracleText": "When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)\nAt the beginning of your upkeep, if this card is in your graveyard, you may pay 1 life. If you do, return it to your hand.",
+      "image": "https://cards.scryfall.io/normal/front/b/9/b9775175-6763-4826-afc8-dc520a235c36.jpg?1783926815"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5390.04,
+    "end": 5420.04,
+    "cardId": "88f0c189-c9ed-4ea3-ae62-3d8ac6c7fecf",
+    "cardName": "Belladonna Took",
+    "confidence": 0.82,
+    "needsReview": true,
+    "card": {
+      "name": "Belladonna Took",
+      "manaCost": "{1}{W}",
+      "typeLine": "Legendary Creature — Halfling Citizen",
+      "oracleText": "Whenever a token you control enters, you gain 1 life if this is the first time this ability has resolved this turn. If it's the second time, draw a card. If it's the third time, put a +1/+1 counter on each creature you control.",
+      "image": "https://cards.scryfall.io/normal/front/8/8/88f0c189-c9ed-4ea3-ae62-3d8ac6c7fecf.jpg?1784894804"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5394.06,
+    "end": 5424.06,
+    "cardId": "ca3dae7d-3880-4c0a-acfb-8fd227cf9fab",
+    "cardName": "Bear",
+    "confidence": 0.827,
+    "needsReview": true,
+    "card": {
+      "name": "Bear",
+      "manaCost": "",
+      "typeLine": "Token Creature — Bear",
+      "oracleText": "",
+      "image": "https://cards.scryfall.io/normal/front/c/a/ca3dae7d-3880-4c0a-acfb-8fd227cf9fab.jpg?1783939036"
+    },
+    "cards": [
+      {
+        "cardId": "ca3dae7d-3880-4c0a-acfb-8fd227cf9fab",
+        "cardName": "Bear",
+        "confidence": 0.827,
+        "needsReview": true,
+        "card": {
+          "name": "Bear",
+          "manaCost": "",
+          "typeLine": "Token Creature — Bear",
+          "oracleText": "",
+          "image": "https://cards.scryfall.io/normal/front/c/a/ca3dae7d-3880-4c0a-acfb-8fd227cf9fab.jpg?1783939036"
+        }
+      },
+      {
+        "cardId": "11144267-15d1-47b4-8c26-d57328e11422",
+        "cardName": "The Sackville-Bagginses",
+        "confidence": 0.7,
+        "needsReview": true,
+        "card": {
+          "name": "The Sackville-Bagginses",
+          "manaCost": "{1}{B}",
+          "typeLine": "Legendary Creature — Halfling Citizen",
+          "oracleText": "When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.\nWhenever you sacrifice a token, target opponent loses 1 life.",
+          "image": "https://cards.scryfall.io/normal/front/1/1/11144267-15d1-47b4-8c26-d57328e11422.jpg?1787202744"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 5406.06,
+    "end": 5436.06,
+    "cardId": "f395278e-6d74-4f35-af9d-21bad7b19763",
+    "cardName": "Elves of Deep Shadow",
+    "confidence": 0.25,
+    "needsReview": true,
+    "card": {
+      "name": "Elves of Deep Shadow",
+      "manaCost": "{G}",
+      "typeLine": "Creature — Elf Druid",
+      "oracleText": "{T}: Add {B}. This creature deals 1 damage to you.",
+      "image": "https://cards.scryfall.io/normal/front/f/3/f395278e-6d74-4f35-af9d-21bad7b19763.jpg?1783947933"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5410.6,
+    "end": 5440.6,
+    "cardId": "5dfd08da-6717-49ee-94ba-2562224f5baa",
+    "cardName": "Lonis, Cryptozoologist",
+    "confidence": 0.8,
+    "needsReview": true,
+    "card": {
+      "name": "Lonis, Cryptozoologist",
+      "manaCost": "{G}{U}",
+      "typeLine": "Legendary Creature — Snake Elf Scout",
+      "oracleText": "Whenever another nontoken creature you control enters, investigate.\n{T}, Sacrifice X Clues: Target opponent reveals the top X cards of their library. You may put a nonland permanent card with mana value X or less from among them onto the battlefield under your control. That player puts the rest on the bottom of their library in a random order.",
+      "image": "https://cards.scryfall.io/normal/front/5/d/5dfd08da-6717-49ee-94ba-2562224f5baa.jpg?1783926813"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5588.48,
+    "end": 5618.48,
+    "cardId": "f9b2ff2a-6dfe-4635-8da2-22d525e82b94",
+    "cardName": "Shock",
+    "confidence": 0.85,
+    "needsReview": true,
+    "card": {
+      "name": "Shock",
+      "manaCost": "{R}",
+      "typeLine": "Instant",
+      "oracleText": "Shock deals 2 damage to any target.",
+      "image": "https://cards.scryfall.io/normal/front/f/9/f9b2ff2a-6dfe-4635-8da2-22d525e82b94.jpg?1783946552"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5598.14,
+    "end": 5628.14,
+    "cardId": "0bda4de9-d0ec-4d27-b92b-8a76779747cf",
+    "cardName": "Y'shtola, Night's Blessed",
+    "confidence": 0.94,
+    "needsReview": false,
+    "card": {
+      "name": "Y'shtola, Night's Blessed",
+      "manaCost": "{1}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Cat Warlock",
+      "oracleText": "Vigilance\nAt the beginning of each end step, if a player lost 4 or more life this turn, you draw a card.\nWhenever you cast a noncreature spell with mana value 3 or greater, Y'shtola deals 2 damage to each opponent and you gain 2 life.",
+      "image": "https://cards.scryfall.io/normal/front/0/b/0bda4de9-d0ec-4d27-b92b-8a76779747cf.jpg?1783906309"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5811.32,
+    "end": 5841.32,
+    "cardId": "01383c7f-685f-4e77-a143-8418fe1fe436",
+    "cardName": "Humble",
+    "confidence": 0.72,
+    "needsReview": true,
+    "card": {
+      "name": "Humble",
+      "manaCost": "{1}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Until end of turn, target creature loses all abilities and has base power and toughness 0/1.",
+      "image": "https://cards.scryfall.io/normal/front/0/1/01383c7f-685f-4e77-a143-8418fe1fe436.jpg?1783946373"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5996.18,
+    "end": 6026.18,
+    "cardId": "40a0466d-20bb-4ed5-858d-947fb9144580",
+    "cardName": "Captain James T. Kirk",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Captain James T. Kirk",
+      "manaCost": "{2}{R}",
+      "typeLine": "Legendary Creature — Human Officer",
+      "oracleText": "Whenever Captain Kirk enters or attacks, choose one. If you have no cards in hand, choose one or more instead.\n• Discard a card, then draw a card.\n• Create a 1/1 red Officer creature token.\n• Creatures you control get +1/+0 until end of turn.",
+      "image": "https://cards.scryfall.io/normal/front/4/0/40a0466d-20bb-4ed5-858d-947fb9144580.jpg?1784036779"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 6117.3,
+    "end": 6147.3,
+    "cardId": "0788f7a4-793a-42f4-a7c9-05e4b4587897",
+    "cardName": "Worm",
+    "confidence": 0.85,
+    "needsReview": true,
+    "card": {
+      "name": "Worm",
+      "manaCost": "",
+      "typeLine": "Token Creature — Worm",
+      "oracleText": "",
+      "image": "https://cards.scryfall.io/normal/front/0/7/0788f7a4-793a-42f4-a7c9-05e4b4587897.jpg?1783942652"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 6122.78,
+    "end": 6152.78,
+    "cardId": "daeab88f-2bfc-4f40-8eed-ee44a9e90bd7",
+    "cardName": "Piracy",
+    "confidence": 0.85,
+    "needsReview": true,
+    "card": {
+      "name": "Piracy",
+      "manaCost": "{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Until end of turn, you may tap lands you don't control for mana. Spend this mana only to cast spells.",
+      "image": "https://cards.scryfall.io/normal/front/d/a/daeab88f-2bfc-4f40-8eed-ee44a9e90bd7.jpg?1783946485"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 6139.92,
+    "end": 6169.92,
+    "cardId": "80c9f81c-a6d7-4ffd-b2c8-01ef025b272f",
+    "cardName": "The Destined",
+    "confidence": 0.87,
+    "needsReview": true,
+    "card": {
+      "name": "The Destined",
+      "manaCost": "",
+      "typeLine": "Hero",
+      "oracleText": "Spells you control that target a creature you control cost {2} less to cast.",
+      "image": "https://cards.scryfall.io/normal/front/8/0/80c9f81c-a6d7-4ffd-b2c8-01ef025b272f.jpg?1783939394"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 6151.66,
+    "end": 6181.66,
+    "cardId": "7c024bae-5631-4e20-ac69-df392ac9e109",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 6161.22,
+    "end": 6191.22,
+    "cardId": "80c9f81c-a6d7-4ffd-b2c8-01ef025b272f",
+    "cardName": "The Destined",
+    "confidence": 0.87,
+    "needsReview": true,
+    "card": {
+      "name": "The Destined",
+      "manaCost": "",
+      "typeLine": "Hero",
+      "oracleText": "Spells you control that target a creature you control cost {2} less to cast.",
+      "image": "https://cards.scryfall.io/normal/front/8/0/80c9f81c-a6d7-4ffd-b2c8-01ef025b272f.jpg?1783939394"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 6168.26,
+    "end": 6198.26,
+    "cardId": "80c9f81c-a6d7-4ffd-b2c8-01ef025b272f",
+    "cardName": "The Destined",
+    "confidence": 0.87,
+    "needsReview": true,
+    "card": {
+      "name": "The Destined",
+      "manaCost": "",
+      "typeLine": "Hero",
+      "oracleText": "Spells you control that target a creature you control cost {2} less to cast.",
+      "image": "https://cards.scryfall.io/normal/front/8/0/80c9f81c-a6d7-4ffd-b2c8-01ef025b272f.jpg?1783939394"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 6170.3,
+    "end": 6200.3,
+    "cardId": "80c9f81c-a6d7-4ffd-b2c8-01ef025b272f",
+    "cardName": "The Destined",
+    "confidence": 0.87,
+    "needsReview": true,
+    "card": {
+      "name": "The Destined",
+      "manaCost": "",
+      "typeLine": "Hero",
+      "oracleText": "Spells you control that target a creature you control cost {2} less to cast.",
+      "image": "https://cards.scryfall.io/normal/front/8/0/80c9f81c-a6d7-4ffd-b2c8-01ef025b272f.jpg?1783939394"
+    }
+  }
+]

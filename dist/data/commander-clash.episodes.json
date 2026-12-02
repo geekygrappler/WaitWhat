@@ -1,5 +1,17 @@
 [
   {
+    "id": "every-universes-beyond-set",
+    "title": "Every Universes Beyond Set",
+    "published": "2026-12-01T02:10:00.000Z",
+    "duration": 6216,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/f39aeca6-ca74-46ba-9182-c4fd6846c743/Commander_Clash_Podcast_280_Every Universes Beyond Set.mp3",
+    "episodeUrl": "https://www.mtggoldfish.com",
+    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "processed": true,
+    "source": "MTGGoldfish Commander Clash Podcast RSS",
+    "cueSheet": "./data/every-universes-beyond-set.cues.json"
+  },
+  {
     "id": "best-card-in-each-3-color-combination",
     "title": "Best Card in Each 3-Color Combination",
     "published": "2026-11-24T16:00:12.000Z",
@@ -7,9 +19,9 @@
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/0ec33500-52b4-4bb3-8efd-4703ab436ed2/Commander_Clash_Podcast_279_Bestincolor2.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "cueSheet": "./data/best-card-in-each-3-color-combination.cues.json",
     "processed": true,
-    "source": "MTGGoldfish Commander Clash Podcast RSS",
-    "cueSheet": "./data/best-card-in-each-3-color-combination.cues.json"
+    "source": "MTGGoldfish Commander Clash Podcast RSS"
   },
   {
     "id": "sh-t-magic-players-say",
@@ -217,17 +229,6 @@
     "published": "2026-07-21T15:00:13.000Z",
     "duration": 3816,
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/fc4bdf31-eb72-4dae-8a1d-2436dd75cf6e/commander_clash_podcast_261_new_jace_is_a_blue_staple.mp3",
-    "episodeUrl": "https://www.mtggoldfish.com",
-    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
-    "processed": false,
-    "source": "MTGGoldfish Commander Clash Podcast RSS"
-  },
-  {
-    "id": "the-legend-situation-is-crazy",
-    "title": "The Legend Situation is Crazy",
-    "published": "2026-07-14T15:00:13.000Z",
-    "duration": 3863,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/e7a8163f-7b44-427d-914e-1fd8089de743/commander_clash_podcast_260_legendary_situation.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
     "processed": false,

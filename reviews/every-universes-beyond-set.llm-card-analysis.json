@@ -1,0 +1,1867 @@
+{
+  "model": "gpt-6-astra",
+  "title": "Every Universes Beyond Set",
+  "chunks": 4,
+  "mentions": [
+    {
+      "canonicalName": "Rith, the Awakener",
+      "spokenText": "Rick",
+      "role": "incidental",
+      "startSeconds": 297.4,
+      "evidence": "Rick's a good card",
+      "confidence": 0.99,
+      "modelName": "Rick, Steadfast Leader",
+      "catalogueConfidence": 0.795
+    },
+    {
+      "canonicalName": "Iron Man, Titan of Innovation",
+      "spokenText": "Iron Man",
+      "role": "incidental",
+      "startSeconds": 416.82,
+      "evidence": "my Iron Man attacks you",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jaws, Relentless Predator",
+      "spokenText": "jaws",
+      "role": "incidental",
+      "startSeconds": 447.62,
+      "evidence": "that stupid jaws card",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jaws, Relentless Predator",
+      "spokenText": "Jaws",
+      "role": "incidental",
+      "startSeconds": 477.12,
+      "evidence": "creating $200 Jaws cards",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genju of the Realm",
+      "spokenText": "Glenn",
+      "role": "incidental",
+      "startSeconds": 515.82,
+      "evidence": "if Glenn is a legacy playable",
+      "confidence": 0.99,
+      "modelName": "Glenn, the Voice of Calm",
+      "catalogueConfidence": 0.786
+    },
+    {
+      "canonicalName": "Marneus Calgar",
+      "spokenText": "Manus Kaga",
+      "role": "incidental",
+      "startSeconds": 599.74,
+      "evidence": "I built Manus Kaga",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Marneus Calgar",
+      "spokenText": "manius kalga",
+      "role": "incidental",
+      "startSeconds": 668.28,
+      "evidence": "play the in universe manius kalga",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ghyrson Starn, Kelermorph",
+      "spokenText": "Grayson Starn",
+      "role": "incidental",
+      "startSeconds": 728.74,
+      "evidence": "Grayson Starn and Kalgar are both, like, top 100-ish commanders",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Marneus Calgar",
+      "spokenText": "Kalgar",
+      "role": "incidental",
+      "startSeconds": 728.74,
+      "evidence": "Grayson Starn and Kalgar are both, like, top 100-ish commanders",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeweled Lotus",
+      "spokenText": "jeweled lotus",
+      "role": "incidental",
+      "startSeconds": 811.3,
+      "evidence": "there's, like, a jeweled lotus",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sheoldred, the Apocalypse",
+      "spokenText": "shieldred",
+      "role": "incidental",
+      "startSeconds": 1129.44,
+      "evidence": "benedict cumberbatch can be shieldred",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lórien Revealed",
+      "spokenText": "Lorian revealed",
+      "role": "incidental",
+      "startSeconds": 1179.72,
+      "evidence": "like Lorian revealed",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sliver Hivelord",
+      "spokenText": "Slicer",
+      "role": "incidental",
+      "startSeconds": 1274.66,
+      "evidence": "it was Slicer and other stuff",
+      "confidence": 1,
+      "modelName": "Slicer, Hired Muscle",
+      "catalogueConfidence": 0.828
+    },
+    {
+      "canonicalName": "Sliver Hivelord",
+      "spokenText": "Slicer",
+      "role": "incidental",
+      "startSeconds": 1277.94,
+      "evidence": "Slicer and other stuff",
+      "confidence": 1,
+      "modelName": "Slicer, Hired Muscle",
+      "catalogueConfidence": 0.828
+    },
+    {
+      "canonicalName": "Blaster Mage",
+      "spokenText": "blasters",
+      "role": "incidental",
+      "startSeconds": 1294.16,
+      "evidence": "opening your pack and flipping through, and they're freaking blasters",
+      "confidence": 0.94,
+      "modelName": "Blaster, Combat DJ",
+      "catalogueConfidence": 0.884
+    },
+    {
+      "canonicalName": "Sliver Hivelord",
+      "spokenText": "Slicer",
+      "role": "incidental",
+      "startSeconds": 1313.26,
+      "evidence": "Slicer is kind of cool",
+      "confidence": 1,
+      "modelName": "Slicer, Hired Muscle",
+      "catalogueConfidence": 0.828
+    },
+    {
+      "canonicalName": "Sliver Hivelord",
+      "spokenText": "Slicer",
+      "role": "incidental",
+      "startSeconds": 1345.94,
+      "evidence": "we got Slicer out of this",
+      "confidence": 1,
+      "modelName": "Slicer, Hired Muscle",
+      "catalogueConfidence": 0.828
+    },
+    {
+      "canonicalName": "Sliver Hivelord",
+      "spokenText": "Slicer",
+      "role": "incidental",
+      "startSeconds": 1347.82,
+      "evidence": "where Slicer came through",
+      "confidence": 1,
+      "modelName": "Slicer, Hired Muscle",
+      "catalogueConfidence": 0.828
+    },
+    {
+      "canonicalName": "Sliver Hivelord",
+      "spokenText": "Slicer",
+      "role": "incidental",
+      "startSeconds": 1349.6,
+      "evidence": "It is a Slicer one",
+      "confidence": 1,
+      "modelName": "Slicer, Hired Muscle",
+      "catalogueConfidence": 0.828
+    },
+    {
+      "canonicalName": "Star-Crowned Stag",
+      "spokenText": "Starscream",
+      "role": "incidental",
+      "startSeconds": 1407.18,
+      "evidence": "you open up Starscream",
+      "confidence": 0.99,
+      "modelName": "Starscream, Power Hungry",
+      "catalogueConfidence": 0.854
+    },
+    {
+      "canonicalName": "Mishra, Claimed by Gix",
+      "spokenText": "mistrick",
+      "role": "incidental",
+      "startSeconds": 1410.98,
+      "evidence": "here's my mistrick",
+      "confidence": 0.7,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza, Lord Protector",
+      "spokenText": "Urza",
+      "role": "incidental",
+      "startSeconds": 1412.18,
+      "evidence": "Here's my Urza",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sliver Hivelord",
+      "spokenText": "Slicer",
+      "role": "incidental",
+      "startSeconds": 1429.88,
+      "evidence": "Slicer is probably the closest to being like a popular commander",
+      "confidence": 1,
+      "modelName": "Slicer, Hired Muscle",
+      "catalogueConfidence": 0.828
+    },
+    {
+      "canonicalName": "Sliver Hivelord",
+      "spokenText": "Slicer",
+      "role": "incidental",
+      "startSeconds": 1437.36,
+      "evidence": "Slicer was very strong",
+      "confidence": 1,
+      "modelName": "Slicer, Hired Muscle",
+      "catalogueConfidence": 0.828
+    },
+    {
+      "canonicalName": "Sauron, the Dark Lord",
+      "spokenText": "sauron dark lords",
+      "role": "incidental",
+      "startSeconds": 1452.5,
+      "evidence": "popular commanders sauron dark lords in the top 10",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Aragorn, the Uniter",
+      "spokenText": "aragon",
+      "role": "incidental",
+      "startSeconds": 1457.86,
+      "evidence": "aragon is in the top 50",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Frodo, Adventurous Hobbit",
+      "spokenText": "fertile",
+      "role": "incidental",
+      "startSeconds": 1457.86,
+      "evidence": "salmon fertile partner pair",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sam, Loyal Attendant",
+      "spokenText": "sam",
+      "role": "incidental",
+      "startSeconds": 1457.86,
+      "evidence": "salmon fertile partner pair",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tom Bombadil",
+      "spokenText": "tom bombadil",
+      "role": "incidental",
+      "startSeconds": 1457.86,
+      "evidence": "partner pair tom bombadil",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Delighted Halfling",
+      "spokenText": "delighted halflings",
+      "role": "incidental",
+      "startSeconds": 1463.86,
+      "evidence": "delighted halflings murkwood bats",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mirkwood Bats",
+      "spokenText": "murkwood bats",
+      "role": "incidental",
+      "startSeconds": 1463.86,
+      "evidence": "murkwood bats and a ton of other stuff people play",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "norkish boomaxers",
+      "role": "incidental",
+      "startSeconds": 1463.86,
+      "evidence": "one rings norkish boomaxers delighted halflings",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "one rings",
+      "role": "incidental",
+      "startSeconds": 1463.86,
+      "evidence": "got one rings norkish boomaxers delighted halflings murkwood bats",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gandalf the Grey",
+      "spokenText": "Gandalf",
+      "role": "incidental",
+      "startSeconds": 1551.38,
+      "evidence": "imagine being able to just throw Gandalf in front of some in-universe creature",
+      "confidence": 0.6,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Deadpool, Trading Card",
+      "spokenText": "Deadpool",
+      "role": "incidental",
+      "startSeconds": 1572.42,
+      "evidence": "Deadpool and standard",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Orcish Bowmaster",
+      "role": "incidental",
+      "startSeconds": 1626.86,
+      "evidence": "we got Orcish Bowmaster",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Orcish Bowmaster",
+      "role": "incidental",
+      "startSeconds": 1639.56,
+      "evidence": "Orcish Bowmaster",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "one-of-one ring",
+      "role": "incidental",
+      "startSeconds": 1669.66,
+      "evidence": "the one-of-one ring was just, it was on the nose",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the ring",
+      "role": "incidental",
+      "startSeconds": 1683.36,
+      "evidence": "I kind of don't like that the ring and",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Bowmasters",
+      "role": "incidental",
+      "startSeconds": 1685.28,
+      "evidence": "if the ring and Bowmasters weren't as overpowered",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the ring",
+      "role": "incidental",
+      "startSeconds": 1685.28,
+      "evidence": "if the ring and Bowmasters weren't as overpowered",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Bowmasters",
+      "role": "incidental",
+      "startSeconds": 1708.44,
+      "evidence": "Bowmasters",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Bowmasters",
+      "role": "incidental",
+      "startSeconds": 1711.66,
+      "evidence": "If Bowmasters and",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "Ring",
+      "role": "incidental",
+      "startSeconds": 1712.94,
+      "evidence": "Ring wouldn't have",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "bow masters",
+      "role": "incidental",
+      "startSeconds": 1736.92,
+      "evidence": "bow masters at his power level",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "the bow master",
+      "role": "incidental",
+      "startSeconds": 1781.64,
+      "evidence": "we broke modern with the one ring the bow master",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the one ring",
+      "role": "incidental",
+      "startSeconds": 1781.64,
+      "evidence": "we broke modern with the one ring the bow master",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Frodo Baggins",
+      "spokenText": "Frodo Baggins",
+      "role": "incidental",
+      "startSeconds": 1828.08,
+      "evidence": "very happy to see like Frodo Baggins",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the One Ring",
+      "role": "incidental",
+      "startSeconds": 1877.48,
+      "evidence": "the One Ring, I don't like",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Bowmasters",
+      "role": "incidental",
+      "startSeconds": 1879.7,
+      "evidence": "Bowmasters, and I know they said",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Quantum Misalignment",
+      "spokenText": "quantum misalignment",
+      "role": "incidental",
+      "startSeconds": 2023.22,
+      "evidence": "some mana rocks, quantum misalignment clone stuff",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impending Flux",
+      "spokenText": "the flux",
+      "role": "incidental",
+      "startSeconds": 2031.22,
+      "evidence": "I played the flux a lot",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impending Flux",
+      "spokenText": "The flux",
+      "role": "incidental",
+      "startSeconds": 2033.32,
+      "evidence": "The flux is sick",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impending Flux",
+      "spokenText": "Impending flux",
+      "role": "incidental",
+      "startSeconds": 2036.12,
+      "evidence": "Impending flux is sick",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impending Flux",
+      "spokenText": "the Flux",
+      "role": "incidental",
+      "startSeconds": 2075.7,
+      "evidence": "And also I love the Flux",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Flood of Mars",
+      "spokenText": "flood",
+      "role": "incidental",
+      "startSeconds": 2107.86,
+      "evidence": "flood or whatever that that thing is the the blue card",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Flood of Mars",
+      "spokenText": "flood",
+      "role": "incidental",
+      "startSeconds": 2113.96,
+      "evidence": "flood right there was really cool designs",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sergeant John Benton",
+      "spokenText": "jared jared benson",
+      "role": "incidental",
+      "startSeconds": 2125.78,
+      "evidence": "jared jared benson the the green white",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sergeant John Benton",
+      "spokenText": "Sergeant",
+      "role": "incidental",
+      "startSeconds": 2136.88,
+      "evidence": "Sergeant, yeah",
+      "confidence": 0.81,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sergeant John Benton",
+      "spokenText": "Sergeant Johnson",
+      "role": "incidental",
+      "startSeconds": 2138,
+      "evidence": "Sergeant Johnson",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lonis, Cryptozoologist",
+      "spokenText": "lanuses",
+      "role": "incidental",
+      "startSeconds": 2529.18,
+      "evidence": "Lots of lanuses",
+      "confidence": 0.86,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Commander Mustard",
+      "spokenText": "Professor Mustard",
+      "role": "incidental",
+      "startSeconds": 2607.46,
+      "evidence": "Professor Mustard, but it was like a soldier guy in Ravnica",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caesar, Legion's Emperor",
+      "spokenText": "caesar",
+      "role": "incidental",
+      "startSeconds": 2630.94,
+      "evidence": "mr house caesar not a ton for the 99",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mr. House, President and CEO",
+      "spokenText": "mr house",
+      "role": "incidental",
+      "startSeconds": 2630.94,
+      "evidence": "wise wothman mr house caesar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Wise Mothman",
+      "spokenText": "wise wothman",
+      "role": "incidental",
+      "startSeconds": 2630.94,
+      "evidence": "wise wothman mr house caesar",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gravecrawler",
+      "spokenText": "Grave Caller",
+      "role": "incidental",
+      "startSeconds": 2836.52,
+      "evidence": "in your Grave Caller deck or whatever",
+      "confidence": 0.72,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sokrates, Athenian Teacher",
+      "spokenText": "Socrates",
+      "role": "incidental",
+      "startSeconds": 2888.82,
+      "evidence": "Like Socrates",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sokrates, Athenian Teacher",
+      "spokenText": "Socrates",
+      "role": "incidental",
+      "startSeconds": 2901.9,
+      "evidence": "Socrates and all that",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sokrates, Athenian Teacher",
+      "spokenText": "Socrates",
+      "role": "incidental",
+      "startSeconds": 2932.44,
+      "evidence": "when you start seeing like Socrates",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cleopatra, Exiled Pharaoh",
+      "spokenText": "Cleopatra",
+      "role": "incidental",
+      "startSeconds": 2950.96,
+      "evidence": "And then it's like Cleopatra",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cleopatra, Exiled Pharaoh",
+      "spokenText": "Cleopatra",
+      "role": "incidental",
+      "startSeconds": 2952.46,
+      "evidence": "Wait, why is Cleopatra here?",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Leonardo da Vinci",
+      "spokenText": "Da Vinci",
+      "role": "incidental",
+      "startSeconds": 2967.68,
+      "evidence": "we have Da Vinci in the game",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ezio Auditore da Firenze",
+      "spokenText": "Ezio",
+      "role": "incidental",
+      "startSeconds": 2994.18,
+      "evidence": "Ezio, I'm not going to try to say the rest of his name",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smoke Bomb",
+      "spokenText": "Smoke Bomb",
+      "role": "incidental",
+      "startSeconds": 2999.74,
+      "evidence": "Smoke Bomb was in it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smoke Bomb",
+      "spokenText": "Smoke Bomb",
+      "role": "incidental",
+      "startSeconds": 3001.1,
+      "evidence": "Smoke Bomb",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Leonardo da Vinci",
+      "spokenText": "leonardo da vinci",
+      "role": "incidental",
+      "startSeconds": 3191.96,
+      "evidence": "leonardo da vinci i keep saying thinking dicaprio",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cleopatra, Exiled Pharaoh",
+      "spokenText": "Cleopatra",
+      "role": "incidental",
+      "startSeconds": 3201.76,
+      "evidence": "Cleopatra also",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fatal Push",
+      "spokenText": "Fatal Push",
+      "role": "incidental",
+      "startSeconds": 3214.12,
+      "evidence": "Fatal Push is good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "incidental",
+      "startSeconds": 3292.38,
+      "evidence": "you got Vivi",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yastoli",
+      "role": "incidental",
+      "startSeconds": 3292.38,
+      "evidence": "You got Yastoli, you got Vivi",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cloud, Ex-SOLDIER",
+      "spokenText": "Cloud",
+      "role": "incidental",
+      "startSeconds": 3294.22,
+      "evidence": "you got Cloud, you got Kefra",
+      "confidence": 0.83,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefra",
+      "role": "incidental",
+      "startSeconds": 3294.22,
+      "evidence": "you got Kefra",
+      "confidence": 0.98,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Kujar Seedsculptor",
+      "spokenText": "Kuja",
+      "role": "incidental",
+      "startSeconds": 3295.8,
+      "evidence": "you got Kuja",
+      "confidence": 0.99,
+      "modelName": "Kuja, Genome Sorcerer",
+      "catalogueConfidence": 0.787
+    },
+    {
+      "canonicalName": "Sephiroth, Fallen Hero",
+      "spokenText": "Sephiroth",
+      "role": "incidental",
+      "startSeconds": 3295.8,
+      "evidence": "Sephiroth, you got Kuja",
+      "confidence": 0.96,
+      "modelName": "Sephiroth, Fabled SOLDIER",
+      "catalogueConfidence": 0.908
+    },
+    {
+      "canonicalName": "Tidus, Yuna's Guardian",
+      "spokenText": "Titus",
+      "role": "incidental",
+      "startSeconds": 3295.8,
+      "evidence": "you got Titus",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "two different Terras",
+      "role": "incidental",
+      "startSeconds": 3297.88,
+      "evidence": "you got two different Terras",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra Ravager",
+      "spokenText": "two different Terras",
+      "role": "incidental",
+      "startSeconds": 3297.88,
+      "evidence": "you got two different Terras",
+      "confidence": 0.97,
+      "modelName": "Terra, Magical Adept",
+      "catalogueConfidence": 0.839
+    },
+    {
+      "canonicalName": "The Wandering Minstrel",
+      "spokenText": "Wandering Minstrel",
+      "role": "incidental",
+      "startSeconds": 3297.88,
+      "evidence": "Wandering Minstrel, you got two different Terras",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Choco, Seeker of Paradise",
+      "spokenText": "Choco",
+      "role": "incidental",
+      "startSeconds": 3299.92,
+      "evidence": "a Choco",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hope Estheim",
+      "spokenText": "Hope Estium",
+      "role": "incidental",
+      "startSeconds": 3299.92,
+      "evidence": "Hope Estium, a Choco",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "incidental",
+      "startSeconds": 3357.44,
+      "evidence": "trying to make Vivi insanely pushed",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sephiroth, Fallen Hero",
+      "spokenText": "Sephiroth",
+      "role": "incidental",
+      "startSeconds": 3360.84,
+      "evidence": "trying to make Sephiroth insanely pushed",
+      "confidence": 0.99,
+      "modelName": "Sephiroth, Fabled SOLDIER",
+      "catalogueConfidence": 0.908
+    },
+    {
+      "canonicalName": "Clive's Hideaway",
+      "spokenText": "Clive",
+      "role": "incidental",
+      "startSeconds": 3375.88,
+      "evidence": "whatever Final Fantasy Clive comes from",
+      "confidence": 0.9,
+      "modelName": "Clive, Ifrit's Dominant",
+      "catalogueConfidence": 0.819
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "vv",
+      "role": "incidental",
+      "startSeconds": 3405.46,
+      "evidence": "it made vv kind of unplayable",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Clive's Hideaway",
+      "spokenText": "Clive",
+      "role": "incidental",
+      "startSeconds": 3481.44,
+      "evidence": "Also, Clive, truly good",
+      "confidence": 1,
+      "modelName": "Clive, Ifrit's Dominant",
+      "catalogueConfidence": 0.819
+    },
+    {
+      "canonicalName": "Clive's Hideaway",
+      "spokenText": "Clive",
+      "role": "incidental",
+      "startSeconds": 3482.66,
+      "evidence": "If I ever play Mono Red on my own terms, I would play Clive",
+      "confidence": 1,
+      "modelName": "Clive, Ifrit's Dominant",
+      "catalogueConfidence": 0.819
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefka",
+      "role": "incidental",
+      "startSeconds": 3575.96,
+      "evidence": "because Kefka's really good",
+      "confidence": 0.99,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Sephiroth, Fallen Hero",
+      "spokenText": "Sephiroth",
+      "role": "incidental",
+      "startSeconds": 3578.6,
+      "evidence": "Sephiroth",
+      "confidence": 0.98,
+      "modelName": "Sephiroth, Fabled SOLDIER",
+      "catalogueConfidence": 0.908
+    },
+    {
+      "canonicalName": "Sephiroth, Fallen Hero",
+      "spokenText": "Sephiroth",
+      "role": "incidental",
+      "startSeconds": 3581.06,
+      "evidence": "Sephiroth.",
+      "confidence": 0.97,
+      "modelName": "Sephiroth, Fabled SOLDIER",
+      "catalogueConfidence": 0.908
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "incidental",
+      "startSeconds": 3596.52,
+      "evidence": "They banned VV.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "incidental",
+      "startSeconds": 3598.76,
+      "evidence": "VV.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tifa Lockhart",
+      "spokenText": "Tifa",
+      "role": "incidental",
+      "startSeconds": 3612.3,
+      "evidence": "Tifa for a while in Landfall",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sazh's Chocobo",
+      "spokenText": "Zaz Chocobos",
+      "role": "incidental",
+      "startSeconds": 3620.38,
+      "evidence": "Landfall, Zaz Chocobos",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cloud, Ex-SOLDIER",
+      "spokenText": "Cloud",
+      "role": "incidental",
+      "startSeconds": 3735.66,
+      "evidence": "Sephiroth and Cloud and Kefka",
+      "confidence": 0.76,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefka",
+      "role": "incidental",
+      "startSeconds": 3735.66,
+      "evidence": "Cloud and Kefka",
+      "confidence": 0.97,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Sephiroth, Fallen Hero",
+      "spokenText": "Sephiroth",
+      "role": "incidental",
+      "startSeconds": 3735.66,
+      "evidence": "Vivi and Sephiroth and Cloud and Kefka",
+      "confidence": 0.97,
+      "modelName": "Sephiroth, Fabled SOLDIER",
+      "catalogueConfidence": 0.908
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "incidental",
+      "startSeconds": 3735.66,
+      "evidence": "like Vivi and Sephiroth and Cloud and Kefka",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kujar Seedsculptor",
+      "spokenText": "Kuja",
+      "role": "incidental",
+      "startSeconds": 3739.74,
+      "evidence": "even Kuja",
+      "confidence": 0.97,
+      "modelName": "Kuja, Genome Sorcerer",
+      "catalogueConfidence": 0.787
+    },
+    {
+      "canonicalName": "Sephiroth, Fallen Hero",
+      "spokenText": "Sephiroth",
+      "role": "incidental",
+      "startSeconds": 3746.48,
+      "evidence": "a tiny bit of Sephiroth maybe",
+      "confidence": 0.98,
+      "modelName": "Sephiroth, Fabled SOLDIER",
+      "catalogueConfidence": 0.908
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "incidental",
+      "startSeconds": 3746.48,
+      "evidence": "outside of Vivi and a tiny bit of Sephiroth",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "incidental",
+      "startSeconds": 3751.88,
+      "evidence": "we saw an example with Vivi",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "vv",
+      "role": "incidental",
+      "startSeconds": 3753.54,
+      "evidence": "not as many people can play vv",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Norn's Dominion",
+      "spokenText": "Norman Osborn",
+      "role": "incidental",
+      "startSeconds": 3784.74,
+      "evidence": "Norman Osborn is in the top 100",
+      "confidence": 0.98,
+      "modelName": "Norman Osborn",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Anti-Venom, Horrifying Healer",
+      "spokenText": "Anti-Venom",
+      "role": "incidental",
+      "startSeconds": 3872.6,
+      "evidence": "Anti-Venom is cool",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mister Negative",
+      "spokenText": "Mr. Negative",
+      "role": "incidental",
+      "startSeconds": 3874.46,
+      "evidence": "Mr. Negative is cool",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "Superior Spider-Man",
+      "role": "incidental",
+      "startSeconds": 3878.26,
+      "evidence": "Superior Spider-Man is good in standard",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ancient Dingus",
+      "spokenText": "Jackal",
+      "role": "incidental",
+      "startSeconds": 3881.08,
+      "evidence": "We saw Jackal.",
+      "confidence": 0.96,
+      "modelName": "The Jackal, Genetic Genius",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "Electro, Assaulting Battery",
+      "spokenText": "Electro",
+      "role": "incidental",
+      "startSeconds": 3898.12,
+      "evidence": "the Soul Stone, Electro",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Soul Stone",
+      "spokenText": "the Soul Stone",
+      "role": "incidental",
+      "startSeconds": 3898.12,
+      "evidence": "You have the Soul Stone, Electro.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fire Lord Azula",
+      "spokenText": "Fireler Azula",
+      "role": "incidental",
+      "startSeconds": 3984.7,
+      "evidence": "we got like Fireler Azula",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Toph, the First Metalbender",
+      "spokenText": "Top First Metal Bander",
+      "role": "incidental",
+      "startSeconds": 3986.06,
+      "evidence": "Top First Metal Bander",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Avatar Destiny",
+      "spokenText": "Avatar Aang",
+      "role": "incidental",
+      "startSeconds": 3987.2,
+      "evidence": "Avatar Aang",
+      "confidence": 0.99,
+      "modelName": "Avatar Aang",
+      "catalogueConfidence": 0.86
+    },
+    {
+      "canonicalName": "Redirect Lightning",
+      "spokenText": "Redirect Lightning",
+      "role": "incidental",
+      "startSeconds": 3990.32,
+      "evidence": "Redirect Lightning",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shared Roots",
+      "spokenText": "Shared Roots",
+      "role": "incidental",
+      "startSeconds": 3991.22,
+      "evidence": "Shared Roots",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Mocha",
+      "role": "incidental",
+      "startSeconds": 3991.82,
+      "evidence": "Badger Mocha",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wan Shi Tong, Librarian",
+      "spokenText": "Washi Tang",
+      "role": "incidental",
+      "startSeconds": 3992.62,
+      "evidence": "Washi Tang",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Avatar's Wrath",
+      "spokenText": "Avatar's Wrath",
+      "role": "incidental",
+      "startSeconds": 3994.06,
+      "evidence": "Avatar's Wrath",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wan Shi Tong, Librarian",
+      "spokenText": "Wan-Chi Tong",
+      "role": "incidental",
+      "startSeconds": 4024.5,
+      "evidence": "you got Wan-Chi Tong out of this",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Raph & Mikey, Troublemakers",
+      "spokenText": "raff and mikey troublemakers",
+      "role": "incidental",
+      "startSeconds": 4250.08,
+      "evidence": "most popular commander is raff and mikey troublemakers",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lessons from Life",
+      "spokenText": "lessons from life",
+      "role": "incidental",
+      "startSeconds": 4255.86,
+      "evidence": "lessons from life i guess sees a little bit of play",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lessons from Life",
+      "spokenText": "Lesnar",
+      "role": "incidental",
+      "startSeconds": 4273.72,
+      "evidence": "Lesnar's a fine card",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krang, Master Mind",
+      "spokenText": "Krang",
+      "role": "incidental",
+      "startSeconds": 4503.44,
+      "evidence": "throw Krang in a deck or super shredder",
+      "confidence": 0.78,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Super Shredder",
+      "spokenText": "super shredder",
+      "role": "incidental",
+      "startSeconds": 4503.44,
+      "evidence": "Krang in a deck or super shredder",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Commander's Plate",
+      "spokenText": "commander's plate",
+      "role": "incidental",
+      "startSeconds": 4535.1,
+      "evidence": "i had that with commander's plate",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Commander's Plate",
+      "spokenText": "commander's plate",
+      "role": "incidental",
+      "startSeconds": 4539.8,
+      "evidence": "waiting for a commander's plate reprint",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Commander's Plate",
+      "spokenText": "Commander's Plate",
+      "role": "incidental",
+      "startSeconds": 4546.96,
+      "evidence": "brings Commander's Plate as a reprint",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Commander's Plate",
+      "spokenText": "Commander's Plate",
+      "role": "incidental",
+      "startSeconds": 4551.12,
+      "evidence": "I have to buy Commander's Plate now",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Waste Not",
+      "spokenText": "waist knot",
+      "role": "incidental",
+      "startSeconds": 4582.12,
+      "evidence": "pick up a waist knot for $2",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sword of Hearth and Home",
+      "spokenText": "Sword of Hearth at Home",
+      "role": "incidental",
+      "startSeconds": 4586.24,
+      "evidence": "Sword of Hearth at Home for like $10",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sword of Hearth and Home",
+      "spokenText": "Pizza Cutter Hearth at Home",
+      "role": "incidental",
+      "startSeconds": 4591.84,
+      "evidence": "The Pizza Cutter Hearth at Home.",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Commander's Plate",
+      "spokenText": "Commander's plate",
+      "role": "incidental",
+      "startSeconds": 4598.06,
+      "evidence": "price chart from Commander Legends or whatever random Commander's plate",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Political Triumph",
+      "spokenText": "political triumph",
+      "role": "incidental",
+      "startSeconds": 4753.3,
+      "evidence": "the political triumph card",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Y'shtola",
+      "role": "incidental",
+      "startSeconds": 4803.18,
+      "evidence": "Y'shtola.",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Orcish Bowmaster",
+      "role": "incidental",
+      "startSeconds": 5173.56,
+      "evidence": "I sure hope I opened Orcish Bowmaster",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "One ring",
+      "role": "incidental",
+      "startSeconds": 5175.6,
+      "evidence": "One ring.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gleaming Splendor",
+      "spokenText": "Gleaming Splendor",
+      "role": "incidental",
+      "startSeconds": 5181.08,
+      "evidence": "Queen of Dale and Gleaming Splendor",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Queen's Agent",
+      "spokenText": "Queen of Dale",
+      "role": "incidental",
+      "startSeconds": 5181.08,
+      "evidence": "Queen of Dale and Gleaming Splendor",
+      "confidence": 0.88,
+      "modelName": "Queen of Dale",
+      "catalogueConfidence": 0.877
+    },
+    {
+      "canonicalName": "Gleaming Splendor",
+      "spokenText": "Gleaming Splendor",
+      "role": "incidental",
+      "startSeconds": 5183.16,
+      "evidence": "I mean, Gleaming Splendor.",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gleaming Splendor",
+      "spokenText": "Gleaming Splendor",
+      "role": "incidental",
+      "startSeconds": 5185.8,
+      "evidence": "Gleaming Splendor, yes.",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ancient Tomb",
+      "spokenText": "ancient tomb",
+      "role": "incidental",
+      "startSeconds": 5197.04,
+      "evidence": "There's always an ancient tomb or something.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thran Vigil",
+      "spokenText": "Thrandals",
+      "role": "incidental",
+      "startSeconds": 5365.96,
+      "evidence": "I guess Thrandals",
+      "confidence": 0.7,
+      "modelName": "Thranduil",
+      "catalogueConfidence": 0.883
+    },
+    {
+      "canonicalName": "Queen's Agent",
+      "spokenText": "Queen of Dale",
+      "role": "incidental",
+      "startSeconds": 5372.74,
+      "evidence": "Queen of Dale",
+      "confidence": 0.75,
+      "modelName": "Queen of Dale",
+      "catalogueConfidence": 0.877
+    },
+    {
+      "canonicalName": "Gleaming Splendor",
+      "spokenText": "Gleaming Splendor",
+      "role": "incidental",
+      "startSeconds": 5373.28,
+      "evidence": "and Gleaming Splendor",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wizard's Staff",
+      "spokenText": "the wizard staff",
+      "role": "incidental",
+      "startSeconds": 5374.44,
+      "evidence": "and the wizard staff",
+      "confidence": 0.6,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gleaming Splendor",
+      "spokenText": "Gleaming Splendor",
+      "role": "incidental",
+      "startSeconds": 5379.14,
+      "evidence": "especially Gleaming Splendor",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Master of Death",
+      "spokenText": "Master of Lake Town",
+      "role": "incidental",
+      "startSeconds": 5380.92,
+      "evidence": "Master of Lake Town",
+      "confidence": 0.85,
+      "modelName": "Master of Lake-town",
+      "catalogueConfidence": 0.895
+    },
+    {
+      "canonicalName": "Master of Death",
+      "spokenText": "Master of Lake Town",
+      "role": "incidental",
+      "startSeconds": 5383.2,
+      "evidence": "Master of Lake Town",
+      "confidence": 0.85,
+      "modelName": "Master of Lake-town",
+      "catalogueConfidence": 0.895
+    },
+    {
+      "canonicalName": "Belladonna Took",
+      "spokenText": "Baladonna took",
+      "role": "incidental",
+      "startSeconds": 5390.04,
+      "evidence": "Baladonna took us awful to resolve",
+      "confidence": 0.82,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear",
+      "spokenText": "Bjorn",
+      "role": "incidental",
+      "startSeconds": 5394.06,
+      "evidence": "Bjorn is a crazy commander",
+      "confidence": 0.86,
+      "modelName": "Beorn",
+      "catalogueConfidence": 0.827
+    },
+    {
+      "canonicalName": "The Sackville-Bagginses",
+      "spokenText": "the Sackwell bang and says",
+      "role": "incidental",
+      "startSeconds": 5394.06,
+      "evidence": "the Sackwell bang and says",
+      "confidence": 0.7,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elves of Deep Shadow",
+      "spokenText": "Elven of Helbu passage",
+      "role": "incidental",
+      "startSeconds": 5406.06,
+      "evidence": "I also like the Elven of Helbu passage",
+      "confidence": 0.25,
+      "modelName": "Elven of Helbu Passage",
+      "catalogueConfidence": 0.846
+    },
+    {
+      "canonicalName": "Lonis, Cryptozoologist",
+      "spokenText": "Lowness",
+      "role": "incidental",
+      "startSeconds": 5410.6,
+      "evidence": "It's in Lowness, baby",
+      "confidence": 0.8,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shock",
+      "spokenText": "Spock",
+      "role": "incidental",
+      "startSeconds": 5588.48,
+      "evidence": "If you look at Spock",
+      "confidence": 0.85,
+      "modelName": "Spock",
+      "catalogueConfidence": 0.88
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "your shola",
+      "role": "incidental",
+      "startSeconds": 5598.14,
+      "evidence": "it makes your shola look kind of chill in comparison",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Humble",
+      "spokenText": "the Hulk",
+      "role": "incidental",
+      "startSeconds": 5811.32,
+      "evidence": "the Hulk that flips over",
+      "confidence": 0.72,
+      "modelName": "Hulk",
+      "catalogueConfidence": 0.8
+    },
+    {
+      "canonicalName": "Captain James T. Kirk",
+      "spokenText": "Captain James T. Kirk",
+      "role": "incidental",
+      "startSeconds": 5996.18,
+      "evidence": "made them all more like the Captain James T. Kirk",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Worm",
+      "spokenText": "Worf",
+      "role": "incidental",
+      "startSeconds": 6117.3,
+      "evidence": "Worf is fine",
+      "confidence": 0.85,
+      "modelName": "Worf",
+      "catalogueConfidence": 0.883
+    },
+    {
+      "canonicalName": "Piracy",
+      "spokenText": "Picard",
+      "role": "incidental",
+      "startSeconds": 6122.78,
+      "evidence": "and Picard probably up there, too",
+      "confidence": 0.85,
+      "modelName": "Picard",
+      "catalogueConfidence": 0.858
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "the naked time",
+      "role": "incidental",
+      "startSeconds": 6139.92,
+      "evidence": "fun cards to play with in standard ... the naked time",
+      "confidence": 0.9,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "orcish bow masters",
+      "role": "incidental",
+      "startSeconds": 6151.66,
+      "evidence": "orcish bow masters was like a menace",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "naked times",
+      "role": "incidental",
+      "startSeconds": 6161.22,
+      "evidence": "make a bunch of naked times to get the flavor across",
+      "confidence": 0.9,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "naked times",
+      "role": "incidental",
+      "startSeconds": 6168.26,
+      "evidence": "More naked times",
+      "confidence": 0.9,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "naked time",
+      "role": "incidental",
+      "startSeconds": 6170.3,
+      "evidence": "you pick up naked time",
+      "confidence": 0.92,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Ancient Tomb",
+    "Anti-Venom, Horrifying Healer",
+    "Aragorn, the Uniter",
+    "Avatar Destiny",
+    "Avatar's Wrath",
+    "Badgermole Cub",
+    "Bear",
+    "Belladonna Took",
+    "Blaster Mage",
+    "Caesar, Legion's Emperor",
+    "Captain James T. Kirk",
+    "Choco, Seeker of Paradise",
+    "Cleopatra, Exiled Pharaoh",
+    "Clive's Hideaway",
+    "Cloud, Ex-SOLDIER",
+    "Commander Mustard",
+    "Commander's Plate",
+    "Deadpool, Trading Card",
+    "Delighted Halfling",
+    "Electro, Assaulting Battery",
+    "Elves of Deep Shadow",
+    "Ezio Auditore da Firenze",
+    "Fatal Push",
+    "Fire Lord Azula",
+    "Frodo Baggins",
+    "Frodo, Adventurous Hobbit",
+    "Gandalf the Grey",
+    "Genju of the Realm",
+    "Ghyrson Starn, Kelermorph",
+    "Gleaming Splendor",
+    "Gravecrawler",
+    "Hope Estheim",
+    "Humble",
+    "Impending Flux",
+    "Iron Man, Titan of Innovation",
+    "Jaws, Relentless Predator",
+    "Jeweled Lotus",
+    "Kefka, Dancing Mad",
+    "Krang, Master Mind",
+    "Kujar Seedsculptor",
+    "Leonardo da Vinci",
+    "Lessons from Life",
+    "Lonis, Cryptozoologist",
+    "Lórien Revealed",
+    "Marneus Calgar",
+    "Master of Death",
+    "Mirkwood Bats",
+    "Mishra, Claimed by Gix",
+    "Mister Negative",
+    "Mr. House, President and CEO",
+    "Norn's Dominion",
+    "Orcish Bowmasters",
+    "Piracy",
+    "Political Triumph",
+    "Quantum Misalignment",
+    "Queen's Agent",
+    "Raph & Mikey, Troublemakers",
+    "Redirect Lightning",
+    "Rith, the Awakener",
+    "Sam, Loyal Attendant",
+    "Sauron, the Dark Lord",
+    "Sazh's Chocobo",
+    "Sephiroth, Fallen Hero",
+    "Sergeant John Benton",
+    "Shared Roots",
+    "Sheoldred, the Apocalypse",
+    "Shock",
+    "Sliver Hivelord",
+    "Smoke Bomb",
+    "Sokrates, Athenian Teacher",
+    "Star-Crowned Stag",
+    "Super Shredder",
+    "Superior Spider-Man",
+    "Sword of Hearth and Home",
+    "Terra Ravager",
+    "Terra, Herald of Hope",
+    "The Ancient Dingus",
+    "The Destined",
+    "The Flood of Mars",
+    "The One Ring",
+    "The Sackville-Bagginses",
+    "The Soul Stone",
+    "The Wandering Minstrel",
+    "The Wise Mothman",
+    "Thran Vigil",
+    "Tidus, Yuna's Guardian",
+    "Tifa Lockhart",
+    "Tom Bombadil",
+    "Toph, the First Metalbender",
+    "Urza, Lord Protector",
+    "Vivi Ornitier",
+    "Wan Shi Tong, Librarian",
+    "Waste Not",
+    "Wizard's Staff",
+    "Worm",
+    "Y'shtola, Night's Blessed"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 38297,
+    "correctedMentions": 45,
+    "unresolvedMentions": [
+      {
+        "canonicalName": "Mjölnir",
+        "spokenText": "Mjolnir",
+        "role": "incidental",
+        "startSeconds": 3007.68,
+        "evidence": "the Mjolnir from here was good",
+        "confidence": 1
+      },
+      {
+        "canonicalName": "Mjölnir",
+        "spokenText": "Mjolnir",
+        "role": "incidental",
+        "startSeconds": 3018.3,
+        "evidence": "The reskin of that Mjolnir",
+        "confidence": 1
+      },
+      {
+        "canonicalName": "Mjölnir",
+        "spokenText": "Mjolnir",
+        "role": "incidental",
+        "startSeconds": 3022.36,
+        "evidence": "I thought Mjolnir was good, just like for Voltron decks",
+        "confidence": 1
+      },
+      {
+        "canonicalName": "Tokka & Rahzar",
+        "spokenText": "Taka and Rizar",
+        "role": "incidental",
+        "startSeconds": 4305.92,
+        "evidence": "play with Taka and Rizar",
+        "confidence": 0.82
+      },
+      {
+        "canonicalName": "Q",
+        "spokenText": "Q",
+        "role": "incidental",
+        "startSeconds": 5536.7,
+        "evidence": "Q is a super interesting effect",
+        "confidence": 0.9
+      },
+      {
+        "canonicalName": "Q",
+        "spokenText": "Q",
+        "role": "incidental",
+        "startSeconds": 5538.62,
+        "evidence": "Q is sick",
+        "confidence": 0.88
+      }
+    ]
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Ancient Tomb",
+      "Anti-Venom, Horrifying Healer",
+      "Aragorn, the Uniter",
+      "Avatar Destiny",
+      "Avatar's Wrath",
+      "Badgermole Cub",
+      "Bear",
+      "Belladonna Took",
+      "Blaster Mage",
+      "Caesar, Legion's Emperor",
+      "Captain James T. Kirk",
+      "Choco, Seeker of Paradise",
+      "Cleopatra, Exiled Pharaoh",
+      "Clive's Hideaway",
+      "Cloud, Ex-SOLDIER",
+      "Commander Mustard",
+      "Commander's Plate",
+      "Deadpool, Trading Card",
+      "Delighted Halfling",
+      "Electro, Assaulting Battery",
+      "Elves of Deep Shadow",
+      "Ezio Auditore da Firenze",
+      "Fatal Push",
+      "Fire Lord Azula",
+      "Frodo Baggins",
+      "Frodo, Adventurous Hobbit",
+      "Gandalf the Grey",
+      "Genju of the Realm",
+      "Ghyrson Starn, Kelermorph",
+      "Gleaming Splendor",
+      "Gravecrawler",
+      "Hope Estheim",
+      "Humble",
+      "Impending Flux",
+      "Iron Man, Titan of Innovation",
+      "Jaws, Relentless Predator",
+      "Jeweled Lotus",
+      "Kefka, Dancing Mad",
+      "Krang, Master Mind",
+      "Kujar Seedsculptor",
+      "Leonardo da Vinci",
+      "Lessons from Life",
+      "Lonis, Cryptozoologist",
+      "Lórien Revealed",
+      "Marneus Calgar",
+      "Master of Death",
+      "Mirkwood Bats",
+      "Mishra, Claimed by Gix",
+      "Mister Negative",
+      "Mr. House, President and CEO",
+      "Norn's Dominion",
+      "Orcish Bowmasters",
+      "Piracy",
+      "Political Triumph",
+      "Quantum Misalignment",
+      "Queen's Agent",
+      "Raph & Mikey, Troublemakers",
+      "Redirect Lightning",
+      "Rith, the Awakener",
+      "Sam, Loyal Attendant",
+      "Sauron, the Dark Lord",
+      "Sazh's Chocobo",
+      "Sephiroth, Fallen Hero",
+      "Sergeant John Benton",
+      "Shared Roots",
+      "Sheoldred, the Apocalypse",
+      "Shock",
+      "Sliver Hivelord",
+      "Smoke Bomb",
+      "Sokrates, Athenian Teacher",
+      "Star-Crowned Stag",
+      "Super Shredder",
+      "Superior Spider-Man",
+      "Sword of Hearth and Home",
+      "Terra Ravager",
+      "Terra, Herald of Hope",
+      "The Ancient Dingus",
+      "The Destined",
+      "The Flood of Mars",
+      "The One Ring",
+      "The Sackville-Bagginses",
+      "The Soul Stone",
+      "The Wandering Minstrel",
+      "The Wise Mothman",
+      "Thran Vigil",
+      "Tidus, Yuna's Guardian",
+      "Tifa Lockhart",
+      "Tom Bombadil",
+      "Toph, the First Metalbender",
+      "Urza, Lord Protector",
+      "Vivi Ornitier",
+      "Wan Shi Tong, Librarian",
+      "Waste Not",
+      "Wizard's Staff",
+      "Worm",
+      "Y'shtola, Night's Blessed"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

@@ -1,0 +1,1010 @@
+{
+  "model": "gpt-6-astra",
+  "title": "We Draft Magic's Biggest Problems",
+  "chunks": 3,
+  "mentions": [
+    {
+      "canonicalName": "Sisay",
+      "spokenText": "Sisko",
+      "role": "incidental",
+      "startSeconds": 152.92,
+      "evidence": "Sisko yet? The dilemma guy",
+      "confidence": 0.55,
+      "modelName": "Sisko",
+      "catalogueConfidence": 0.813
+    },
+    {
+      "canonicalName": "Deep Spawn",
+      "spokenText": "Deep Space Nine",
+      "role": "incidental",
+      "startSeconds": 177.12,
+      "evidence": "Deep Space Nine. I mean, they do have the best spacecraft as far as magic cards go.",
+      "confidence": 0.75,
+      "modelName": "Deep Space Nine",
+      "catalogueConfidence": 0.9
+    },
+    {
+      "canonicalName": "Slickshot Show-Off",
+      "spokenText": "Slickshot Showoff",
+      "role": "incidental",
+      "startSeconds": 321.94,
+      "evidence": "Slickshot Showoff style",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mightform Harmonizer",
+      "spokenText": "Mindform Harmonizer",
+      "role": "incidental",
+      "startSeconds": 323.48,
+      "evidence": "or Mindform Harmonizer style",
+      "confidence": 0.95,
+      "modelName": "Mindform Harmonizer",
+      "catalogueConfidence": 0.885
+    },
+    {
+      "canonicalName": "Fatal Push",
+      "spokenText": "fatal pushes",
+      "role": "incidental",
+      "startSeconds": 400.66,
+      "evidence": "There were no fatal pushes",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Bolt",
+      "spokenText": "lightning bolt",
+      "role": "incidental",
+      "startSeconds": 400.66,
+      "evidence": "especially like lightning bolt or shock",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shock",
+      "spokenText": "shock",
+      "role": "incidental",
+      "startSeconds": 400.66,
+      "evidence": "lightning bolt or shock was not crucial",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Evolving Wilds",
+      "spokenText": "Evolving Wilds",
+      "role": "incidental",
+      "startSeconds": 455.02,
+      "evidence": "Evolving Wilds is back",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger McCubbin",
+      "role": "incidental",
+      "startSeconds": 457.42,
+      "evidence": "waited too long to ban Badger McCubbin Storm Chaser's talent",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Stormchaser's Talent",
+      "spokenText": "Storm Chaser's talent",
+      "role": "incidental",
+      "startSeconds": 457.42,
+      "evidence": "ban Badger McCubbin Storm Chaser's talent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Amalia Benavides Aguirre",
+      "spokenText": "Amalia Benavidez Aguari",
+      "role": "incidental",
+      "startSeconds": 481.54,
+      "evidence": "Amalia Benavidez Aguari",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wildgrowth Walker",
+      "spokenText": "Wild Growth Walker",
+      "role": "incidental",
+      "startSeconds": 488.66,
+      "evidence": "Wild Growth Walker is banned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Vagimal Cub",
+      "role": "incidental",
+      "startSeconds": 492.72,
+      "evidence": "Vagimal Cub, banned",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Academic Dispute",
+      "spokenText": "Academic Dispute",
+      "role": "incidental",
+      "startSeconds": 494.84,
+      "evidence": "Academic Dispute, banned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Monstrous Rage",
+      "spokenText": "Monstrous Rage",
+      "role": "incidental",
+      "startSeconds": 496.54,
+      "evidence": "Monstrous Rage is banned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wildgrowth Walker",
+      "spokenText": "Wild Growth Walker",
+      "role": "incidental",
+      "startSeconds": 504.06,
+      "evidence": "Wild Growth Walker was a crazy card back in the day",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Basking Broodscale",
+      "spokenText": "Basking Brood Scale",
+      "role": "incidental",
+      "startSeconds": 509.54,
+      "evidence": "in Modern, Basking Brood Scale is banned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malevolent Rumble",
+      "spokenText": "Malevolent Rumble",
+      "role": "incidental",
+      "startSeconds": 514.1,
+      "evidence": "Malevolent Rumble is banned?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Basking Broodscale",
+      "spokenText": "basking brood scale",
+      "role": "incidental",
+      "startSeconds": 528.22,
+      "evidence": "basking brood scale combo with like blade of the blood chief",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Blade of the Bloodchief",
+      "spokenText": "blade of the blood chief",
+      "role": "incidental",
+      "startSeconds": 528.22,
+      "evidence": "combo with like blade of the blood chief",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malevolent Rumble",
+      "spokenText": "malevolent rumble",
+      "role": "incidental",
+      "startSeconds": 537.66,
+      "evidence": "both of those cards malevolent rumble",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Basking Broodscale",
+      "spokenText": "Baskin Brood Scale",
+      "role": "incidental",
+      "startSeconds": 550.4,
+      "evidence": "Baskin Brood Scale is the straight-up combo piece",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malevolent Rumble",
+      "spokenText": "Malevolent Rumble",
+      "role": "incidental",
+      "startSeconds": 566.44,
+      "evidence": "a card like Malevolent Rumble get banned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Basking Broodscale",
+      "spokenText": "Brood Scale",
+      "role": "incidental",
+      "startSeconds": 581.2,
+      "evidence": "Eldorazi Brood Scale hybrid combo deck",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impulse",
+      "spokenText": "impulse",
+      "role": "incidental",
+      "startSeconds": 591.2,
+      "evidence": "it's like a two mana impulse",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malevolent Rumble",
+      "spokenText": "Malevit Rumble",
+      "role": "incidental",
+      "startSeconds": 591.2,
+      "evidence": "Malevit Rumble is, it's like a two mana impulse",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ponder",
+      "spokenText": "Ponder",
+      "role": "incidental",
+      "startSeconds": 619.2,
+      "evidence": "Ponder to power down Storm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malevolent Rumble",
+      "spokenText": "malevolent rumble",
+      "role": "incidental",
+      "startSeconds": 624.56,
+      "evidence": "the 2026 version malevolent rumble",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hardened Scales",
+      "spokenText": "harden scales",
+      "role": "incidental",
+      "startSeconds": 634.04,
+      "evidence": "plays it harden scales yagmoth",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Yawgmoth, Thran Physician",
+      "spokenText": "yagmoth",
+      "role": "incidental",
+      "startSeconds": 634.04,
+      "evidence": "harden scales yagmoth there's a few few different decks",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Monstrous Rage",
+      "spokenText": "Monstrous Rage",
+      "role": "incidental",
+      "startSeconds": 653.8,
+      "evidence": "Monstrous Rage banned in Standard",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Molecub",
+      "role": "incidental",
+      "startSeconds": 656.92,
+      "evidence": "Badger Molecub even more recently banned out of Standard",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Molecub",
+      "role": "incidental",
+      "startSeconds": 670.54,
+      "evidence": "it's powered by Badger Molecub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Molecub",
+      "role": "incidental",
+      "startSeconds": 676.74,
+      "evidence": "because of Badger Molecub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Amalia Benavides Aguirre",
+      "spokenText": "Amalia",
+      "role": "incidental",
+      "startSeconds": 680.56,
+      "evidence": "The Amalia in Wild Growth Walker thing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wildgrowth Walker",
+      "spokenText": "Wild Growth Walker",
+      "role": "incidental",
+      "startSeconds": 680.56,
+      "evidence": "The Amalia in Wild Growth Walker thing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wildgrowth Walker",
+      "spokenText": "Wild Growth Walker",
+      "role": "incidental",
+      "startSeconds": 683.02,
+      "evidence": "Wild Growth Walker, whenever you explore, it gets a counter",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Amalia Benavides Aguirre",
+      "spokenText": "Amalia",
+      "role": "incidental",
+      "startSeconds": 693.1,
+      "evidence": "Amalia, when you gain life, you get to explore",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Amalia Benavides Aguirre",
+      "spokenText": "Amalia",
+      "role": "incidental",
+      "startSeconds": 695.02,
+      "evidence": "blows up the board and Amalia is huge",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wildgrowth Walker",
+      "spokenText": "Wild Growth Walker",
+      "role": "incidental",
+      "startSeconds": 697.9,
+      "evidence": "initially they banned Wild Growth Walker to stop the combo",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Amalia Benavides Aguirre",
+      "spokenText": "Amalia",
+      "role": "incidental",
+      "startSeconds": 701.78,
+      "evidence": "essentially in unbanning Amalia",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wildgrowth Walker",
+      "spokenText": "Wild Growth Walker",
+      "role": "incidental",
+      "startSeconds": 701.78,
+      "evidence": "unbanning Amalia and banning Wild Growth Walker",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Amalia Benavides Aguirre",
+      "spokenText": "Amalia",
+      "role": "incidental",
+      "startSeconds": 711.02,
+      "evidence": "have Amalia unbanned over Wild Growth Walker",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wildgrowth Walker",
+      "spokenText": "Wild Growth Walker",
+      "role": "incidental",
+      "startSeconds": 711.02,
+      "evidence": "Amalia unbanned over Wild Growth Walker",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Amalia Benavides Aguirre",
+      "spokenText": "Amalia",
+      "role": "incidental",
+      "startSeconds": 714.62,
+      "evidence": "Amalia is more relevant in other decks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Amalia Benavides Aguirre",
+      "spokenText": "Amalia",
+      "role": "incidental",
+      "startSeconds": 720.82,
+      "evidence": "Amalia is part of that in Pioneer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wildgrowth Walker",
+      "spokenText": "Wild Growth Walker",
+      "role": "incidental",
+      "startSeconds": 723.16,
+      "evidence": "Wild Growth Walker doesn't see play in other archetypes",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wildgrowth Walker",
+      "spokenText": "Wild Growth Walker",
+      "role": "incidental",
+      "startSeconds": 727.82,
+      "evidence": "Wild Growth Walker doesn't matter",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badrum will come",
+      "role": "incidental",
+      "startSeconds": 741.6,
+      "evidence": "gets banned out of standard, i.e. Badrum will come",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger bull cub",
+      "role": "incidental",
+      "startSeconds": 798.12,
+      "evidence": "some of them are expensive badger bull cub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger bull cubs",
+      "role": "incidental",
+      "startSeconds": 806.56,
+      "evidence": "your 50 60 dollar badger bull cubs",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Academic Dispute",
+      "spokenText": "academic dispute",
+      "role": "incidental",
+      "startSeconds": 819.98,
+      "evidence": "i also think it's hilarious the academic dispute",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Academic Dispute",
+      "spokenText": "academic dispute",
+      "role": "incidental",
+      "startSeconds": 862.42,
+      "evidence": "play horrible cards like academic dispute",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Burning Wish",
+      "spokenText": "burning wish",
+      "role": "incidental",
+      "startSeconds": 882.28,
+      "evidence": "burning wish out of my sideboard for a lesson effect",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Violent Outburst",
+      "spokenText": "Violent outburst",
+      "role": "incidental",
+      "startSeconds": 885.84,
+      "evidence": "Violent outburst, essentially",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger mull cub",
+      "role": "incidental",
+      "startSeconds": 927.28,
+      "evidence": "everyone plays badger mull cub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Summitfest Closing Ceremony",
+      "spokenText": "Summer Summit Fest closing ceremony",
+      "role": "incidental",
+      "startSeconds": 948.14,
+      "evidence": "It's Summer Summit Fest closing ceremony",
+      "confidence": 0.5,
+      "modelName": "Summer Summit Fest Closing Ceremony",
+      "catalogueConfidence": 0.884
+    },
+    {
+      "canonicalName": "Vampiric Tutor",
+      "spokenText": "Vamp Tutor",
+      "role": "incidental",
+      "startSeconds": 953.82,
+      "evidence": "in Timeless, they restricted Vamp Tutor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Demonic Tutor",
+      "spokenText": "Demonic Tutor",
+      "role": "incidental",
+      "startSeconds": 957.86,
+      "evidence": "especially with Demonic Tutor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vampiric Tutor",
+      "spokenText": "Vamp Tutors",
+      "role": "incidental",
+      "startSeconds": 957.86,
+      "evidence": "For Vamp Tutors, especially with Demonic Tutor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vampiric Tutor",
+      "spokenText": "Vamp Tutors",
+      "role": "incidental",
+      "startSeconds": 961.86,
+      "evidence": "for Vamp Tutors was a bit much",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Minsc & Boo, Timeless Heroes",
+      "spokenText": "Minskin Boo Timeless Heroes",
+      "role": "incidental",
+      "startSeconds": 965.56,
+      "evidence": "Minskin Boo Timeless Heroes",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tarmogoyf",
+      "spokenText": "Tarmogoyf",
+      "role": "incidental",
+      "startSeconds": 1202.02,
+      "evidence": "paying a lot of money for Tarmogoyf",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tarmogoyf",
+      "spokenText": "Tarmogoyf",
+      "role": "incidental",
+      "startSeconds": 1205.78,
+      "evidence": "back in the day to buy my Tarmogoyf",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Destined",
+      "spokenText": "naked time",
+      "role": "incidental",
+      "startSeconds": 1283.78,
+      "evidence": "You just got to play naked time",
+      "confidence": 0.7,
+      "modelName": "The Naked Time",
+      "catalogueConfidence": 0.87
+    },
+    {
+      "canonicalName": "Evolving Wilds",
+      "spokenText": "evolving wilds",
+      "role": "incidental",
+      "startSeconds": 1387.04,
+      "evidence": "play our tap lands evolving wilds",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Bolt",
+      "spokenText": "lightning bolt",
+      "role": "incidental",
+      "startSeconds": 1391,
+      "evidence": "the tap land's gonna come with a lightning bolt",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger bull cub",
+      "role": "incidental",
+      "startSeconds": 1488.56,
+      "evidence": "a rag of on a badger bull cub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ragavan, Nimble Pilferer",
+      "spokenText": "rag of on",
+      "role": "incidental",
+      "startSeconds": 1488.56,
+      "evidence": "like a a rag of on a badger bull cub",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger bull cub",
+      "role": "incidental",
+      "startSeconds": 1494.44,
+      "evidence": "the badger bull cub comes down",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tarmogoyf",
+      "spokenText": "tarmogoyf",
+      "role": "incidental",
+      "startSeconds": 1511.74,
+      "evidence": "you would have played a tarmogoyf",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Serra Angel",
+      "spokenText": "Sarah Angel",
+      "role": "incidental",
+      "startSeconds": 1532.62,
+      "evidence": "decks a Sarah Angel",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Serra Angel",
+      "spokenText": "Sarah Angel",
+      "role": "incidental",
+      "startSeconds": 1540.5,
+      "evidence": "Nowadays, they top deck a Sarah Angel that",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Aang",
+      "spokenText": "a Johnny",
+      "role": "incidental",
+      "startSeconds": 1600.72,
+      "evidence": "people praising Reality Fracture for a Johnny",
+      "confidence": 0.5,
+      "modelName": "Ajani",
+      "catalogueConfidence": 0.805
+    },
+    {
+      "canonicalName": "Aang",
+      "spokenText": "the Johnny",
+      "role": "incidental",
+      "startSeconds": 1613.76,
+      "evidence": "People actually like the Johnny",
+      "confidence": 0.5,
+      "modelName": "Ajani",
+      "catalogueConfidence": 0.805
+    },
+    {
+      "canonicalName": "Mind Twist",
+      "spokenText": "Mind Twist",
+      "role": "incidental",
+      "startSeconds": 1636.54,
+      "evidence": "Splinter Twin, Mind Twist",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Splinter Twin",
+      "spokenText": "Splinter Twin",
+      "role": "incidental",
+      "startSeconds": 1636.54,
+      "evidence": "Splinter Twin, Mind Twist",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger mole cub",
+      "role": "incidental",
+      "startSeconds": 1648.3,
+      "evidence": "overcome a badger mole cub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tarmogoyf",
+      "spokenText": "Tarmogoyf",
+      "role": "incidental",
+      "startSeconds": 1652.8,
+      "evidence": "with the Tarmogoyf, I can attempt to triple block it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Bolt",
+      "spokenText": "bolt",
+      "role": "incidental",
+      "startSeconds": 1656.24,
+      "evidence": "bolt block",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Molecub",
+      "role": "incidental",
+      "startSeconds": 1699.94,
+      "evidence": "you don't need to print a Badger Molecub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeskai Revelation",
+      "spokenText": "just guy revelation",
+      "role": "incidental",
+      "startSeconds": 1763.24,
+      "evidence": "just guy revelation is coming for",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger mole cub",
+      "role": "incidental",
+      "startSeconds": 1779.04,
+      "evidence": "must answer badger mole cub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grizzly Bears",
+      "spokenText": "grizzly bear",
+      "role": "incidental",
+      "startSeconds": 1963.24,
+      "evidence": "You're like grizzly bear.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hill Giant",
+      "spokenText": "Hill giant",
+      "role": "incidental",
+      "startSeconds": 1965.26,
+      "evidence": "Hill giant.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Man-o'-War",
+      "spokenText": "mana war",
+      "role": "incidental",
+      "startSeconds": 2057.3,
+      "evidence": "some like mana war type, like a three mana two, two bounce something",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sephiroth's Intervention",
+      "spokenText": "Sephiroth intervention",
+      "role": "incidental",
+      "startSeconds": 2062.62,
+      "evidence": "a Sephiroth intervention, a four mana destroy creature",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Murder",
+      "spokenText": "murder",
+      "role": "incidental",
+      "startSeconds": 2084.3,
+      "evidence": "it's just literally a murder",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Murder",
+      "spokenText": "murder",
+      "role": "incidental",
+      "startSeconds": 2087.28,
+      "evidence": "It's a murder, but there's still a lot of thought in how you play it.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grizzly Bears",
+      "spokenText": "grizzly bears",
+      "role": "incidental",
+      "startSeconds": 2113.46,
+      "evidence": "play with a bunch of hill giants and grizzly bears",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hill Giant",
+      "spokenText": "hill giants",
+      "role": "incidental",
+      "startSeconds": 2113.46,
+      "evidence": "play with a bunch of hill giants and grizzly bears",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grizzly Bears",
+      "spokenText": "grizzly bear",
+      "role": "incidental",
+      "startSeconds": 2135.82,
+      "evidence": "times can you print a grizzly bear and hill giant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hill Giant",
+      "spokenText": "hill giant",
+      "role": "incidental",
+      "startSeconds": 2135.82,
+      "evidence": "times can you print a grizzly bear and hill giant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rise of the Dark Realms",
+      "spokenText": "Rise of the Dark Realms",
+      "role": "incidental",
+      "startSeconds": 2164.6,
+      "evidence": "someone resolved a Rise of the Dark Realms",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doom Blade",
+      "spokenText": "Doom Blade",
+      "role": "incidental",
+      "startSeconds": 2206.94,
+      "evidence": "essentially it all dies to Doom Blade",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Creation",
+      "spokenText": "Omnath",
+      "role": "incidental",
+      "startSeconds": 2210.82,
+      "evidence": "the most egregious is like the Omnath kind of thing",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grizzly Bears",
+      "spokenText": "grizzly bears",
+      "role": "incidental",
+      "startSeconds": 2273.12,
+      "evidence": "how many grizzly bears",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thoughtseize",
+      "spokenText": "thought C's do",
+      "role": "incidental",
+      "startSeconds": 4047.34,
+      "evidence": "I wrote it down when I thought C's do.",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Aang",
+    "Academic Dispute",
+    "Amalia Benavides Aguirre",
+    "Badgermole Cub",
+    "Basking Broodscale",
+    "Blade of the Bloodchief",
+    "Burning Wish",
+    "Deep Spawn",
+    "Demonic Tutor",
+    "Doom Blade",
+    "Evolving Wilds",
+    "Fatal Push",
+    "Grizzly Bears",
+    "Hardened Scales",
+    "Hill Giant",
+    "Impulse",
+    "Jeskai Revelation",
+    "Lightning Bolt",
+    "Malevolent Rumble",
+    "Man-o'-War",
+    "Mightform Harmonizer",
+    "Mind Twist",
+    "Minsc & Boo, Timeless Heroes",
+    "Monstrous Rage",
+    "Murder",
+    "Omnath, Locus of Creation",
+    "Ponder",
+    "Ragavan, Nimble Pilferer",
+    "Rise of the Dark Realms",
+    "Sephiroth's Intervention",
+    "Serra Angel",
+    "Shock",
+    "Sisay",
+    "Slickshot Show-Off",
+    "Splinter Twin",
+    "Stormchaser's Talent",
+    "Summitfest Closing Ceremony",
+    "Tarmogoyf",
+    "The Destined",
+    "Thoughtseize",
+    "Vampiric Tutor",
+    "Violent Outburst",
+    "Wildgrowth Walker",
+    "Yawgmoth, Thran Physician"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 38297,
+    "correctedMentions": 7,
+    "unresolvedMentions": [
+      {
+        "canonicalName": "Kirk",
+        "spokenText": "Kirk",
+        "role": "incidental",
+        "startSeconds": 787.58,
+        "evidence": "spending, you know, $50 on a Kirk",
+        "confidence": 0.55
+      }
+    ]
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Aang",
+      "Academic Dispute",
+      "Amalia Benavides Aguirre",
+      "Badgermole Cub",
+      "Basking Broodscale",
+      "Blade of the Bloodchief",
+      "Burning Wish",
+      "Deep Spawn",
+      "Demonic Tutor",
+      "Doom Blade",
+      "Evolving Wilds",
+      "Fatal Push",
+      "Grizzly Bears",
+      "Hardened Scales",
+      "Hill Giant",
+      "Impulse",
+      "Jeskai Revelation",
+      "Lightning Bolt",
+      "Malevolent Rumble",
+      "Man-o'-War",
+      "Mightform Harmonizer",
+      "Mind Twist",
+      "Minsc & Boo, Timeless Heroes",
+      "Monstrous Rage",
+      "Murder",
+      "Omnath, Locus of Creation",
+      "Ponder",
+      "Ragavan, Nimble Pilferer",
+      "Rise of the Dark Realms",
+      "Sephiroth's Intervention",
+      "Serra Angel",
+      "Shock",
+      "Sisay",
+      "Slickshot Show-Off",
+      "Splinter Twin",
+      "Stormchaser's Talent",
+      "Summitfest Closing Ceremony",
+      "Tarmogoyf",
+      "The Destined",
+      "Thoughtseize",
+      "Vampiric Tutor",
+      "Violent Outburst",
+      "Wildgrowth Walker",
+      "Yawgmoth, Thran Physician"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

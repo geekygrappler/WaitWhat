@@ -1,5 +1,17 @@
 [
   {
+    "id": "we-draft-magic-s-biggest-problems",
+    "title": "We Draft Magic's Biggest Problems",
+    "published": "2026-11-30T22:13:29.000Z",
+    "duration": 4106,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/de74bfeb-9ed5-497d-89fa-f1e4be3d13da/mtggoldfish_podcast_616_WeDraftMagicsBiggestProblems.mp3",
+    "episodeUrl": "https://www.mtggoldfish.com",
+    "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
+    "processed": true,
+    "source": "MTGGoldfish Podcast RSS",
+    "cueSheet": "./data/we-draft-magic-s-biggest-problems.cues.json"
+  },
+  {
     "id": "wizards-brings-back-pioneer",
     "title": "Wizards Brings Back Pioneer",
     "published": "2026-11-23T22:16:30.000Z",
@@ -7,9 +19,9 @@
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/de9cd39b-6b59-430e-8b5f-436b756ea725/mtggoldfish_podcast_615_WizardsBringBackPioneer.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
+    "cueSheet": "./data/wizards-brings-back-pioneer.cues.json",
     "processed": true,
-    "source": "MTGGoldfish Podcast RSS",
-    "cueSheet": "./data/wizards-brings-back-pioneer.cues.json"
+    "source": "MTGGoldfish Podcast RSS"
   },
   {
     "id": "nauctis-underwater-bloomburrow",
@@ -217,17 +229,6 @@
     "published": "2026-07-20T22:34:42.000Z",
     "duration": 4031,
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/28708d04-fed4-49af-a23b-983ff281b66e/mtggoldfish_podcast_597_IsTheHobbitSecretlyAModernSet_.mp3",
-    "episodeUrl": "https://www.mtggoldfish.com",
-    "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
-    "processed": false,
-    "source": "MTGGoldfish Podcast RSS"
-  },
-  {
-    "id": "reality-fracture-vs-the-hobbit-vs-star-trek",
-    "title": "Reality Fracture vs The Hobbit vs Star Trek",
-    "published": "2026-07-13T20:51:48.000Z",
-    "duration": 3645,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/2c8da3c1-5b38-409f-9f31-6eca29c616d8/mtggoldfish_podcast_596_RealityFractureVsTheHobbitVsStarTrek.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
     "processed": false,
