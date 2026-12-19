@@ -18,6 +18,7 @@ const llmModel = String(args["llm-model"] || process.env.WAITWHAT_LLM_MODEL || "
 const dataDirectory = path.join(root, "dist", "data");
 const processingDirectory = path.join(root, "processing");
 const reviewsDirectory = path.join(root, "reviews");
+const cataloguePath = path.join(root, "catalog", "AtomicCards.json");
 const temporaryDirectory = await mkdtemp(path.join(tmpdir(), "waitwhat-feeds-"));
 const shows = JSON.parse(await readFile(path.join(dataDirectory, "shows.json"), "utf8"));
 
@@ -51,6 +52,7 @@ try {
     console.log("No newly published episodes were found.");
     process.exitCode = 0;
   } else {
+    await run(process.execPath, [path.join(root, "scripts", "refresh-card-catalogue.mjs")]);
     await mkdir(processingDirectory, { recursive: true });
     await mkdir(reviewsDirectory, { recursive: true });
     await validateTranscriber(python);
@@ -93,6 +95,7 @@ try {
         "--analysis", temporaryLlmAnalysis,
         "--main-cards", temporaryMainCards,
         "--incidental-cards", temporaryIncidentalCards,
+        "--catalogue", cataloguePath,
       ]);
 
       const cueFilename = `${episode.id}.cues.json`;
@@ -105,6 +108,7 @@ try {
         "--analysis", temporaryLlmAnalysis,
         "--approved-cards", temporaryMainCards,
         "--incidental-cards", temporaryIncidentalCards,
+        "--catalogue", cataloguePath,
         "--one-word-allowlist", path.join(root, "reviews", "automation-one-word-cards.json"),
         "--blocked-cards", path.join(root, "reviews", "automation-card-blocklist.json"),
         "--output", temporaryCue,

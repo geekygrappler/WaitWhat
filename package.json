@@ -7,6 +7,7 @@
     "dev": "node scripts/review-server.mjs",
     "test": "node --test",
     "refresh-feed": "node scripts/fetch-rss.mjs",
+    "refresh-card-catalogue": "node scripts/refresh-card-catalogue.mjs",
     "apply-reviews": "node scripts/apply-review-resolutions.mjs",
     "analyze-transcript-cards": "node scripts/analyze-transcript-cards.mjs",
     "reprocess-recent-episodes": "node scripts/reprocess-recent-episodes.mjs",

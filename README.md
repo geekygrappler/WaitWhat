@@ -38,7 +38,7 @@ No application server, database, account, or API key is required during playback
 
 ## Automatic episode publishing
 
-`npm run update-new-episodes` compares the live feeds with the checked-in snapshots and processes only episodes published after each snapshot's current head. It downloads each new enclosure, creates a word-timestamped transcript with MLX Whisper, sends timestamped transcript chunks through an LLM card-analysis pass, validates the returned names against the card catalogue while generating the cue sheet, validates the batch, and updates the feed files transactionally. Completed downloads and transcripts in `processing/` are reused after an interrupted run.
+`npm run update-new-episodes` compares the live feeds with the checked-in snapshots and processes only episodes published after each snapshot's current head. When it finds new work, it first verifies the local MTGJSON `AtomicCards.json` against MTGJSON's current published SHA-256 and atomically refreshes the file when needed. It then downloads each new enclosure, creates a word-timestamped transcript with MLX Whisper, sends timestamped transcript chunks through an LLM card-analysis pass, validates the returned names against the refreshed MTGJSON catalogue while generating the cue sheet, validates the batch, and updates the feed files transactionally. Completed downloads and transcripts in `processing/` are reused after an interrupted run.
 
 The LLM pass uses schema-constrained output to classify every explicit occurrence as either a main card or an incidental mention. Its prompt requires multiple back-to-back cards to be returned independently and warns against ordinary-speech collisions such as `brainstem`/`Brainstorm`. Each episode keeps an auditable `reviews/<episode>.llm-card-analysis.json` file plus the derived `approved-cards` and `incidental-cards` lists. The deterministic processor remains responsible for canonical catalogue records, card metadata, timestamps, confidence thresholds, and the final cue format.
 
@@ -54,6 +54,8 @@ npm run update-new-episodes
 ```
 
 Add `-- --publish` to require a clean `main` worktree, fast-forward from `origin/main`, run the tests, commit the generated episode files, and push them. The existing GitHub Actions workflow deploys `dist/` to GitHub Pages after that push.
+
+To refresh the card data independently, run `npm run refresh-card-catalogue`. The refresh compares the local file with MTGJSON's published checksum, downloads and verifies a replacement only when it changed, and leaves the existing catalogue intact if a download or checksum validation fails.
 
 To re-run a recent cross-show sample through the same pipeline, use `npm run reprocess-recent-episodes -- --count=3`. Each completed episode is checkpointed; rerunning reuses its transcript and Codex analysis. Add `--force-analysis` when the prompt or model changed and existing analysis must be replaced.
 

@@ -16,10 +16,12 @@ const forceAnalysis = Boolean(args["force-analysis"]);
 const processingDirectory = path.join(root, "processing");
 const reviewsDirectory = path.join(root, "reviews");
 const dataDirectory = path.join(root, "dist", "data");
+const cataloguePath = path.join(root, "catalog", "AtomicCards.json");
 
 if (!Number.isInteger(count) || count < 1) throw new Error("--count must be a positive integer.");
 await mkdir(processingDirectory, { recursive: true });
 await mkdir(reviewsDirectory, { recursive: true });
+await run(process.execPath, [path.join(root, "scripts", "refresh-card-catalogue.mjs")]);
 await assertCodexSubscriptionLogin({ cwd: root });
 await run(python, ["-c", "import mlx, mlx_whisper"]);
 
@@ -74,6 +76,7 @@ for (const [index, item] of work.entries()) {
       "--analysis", analysisPath,
       "--main-cards", mainCardsPath,
       "--incidental-cards", incidentalCardsPath,
+      "--catalogue", cataloguePath,
     ]);
 
     const cuePath = path.join(dataDirectory, `${episode.id}.cues.json`);
@@ -86,6 +89,7 @@ for (const [index, item] of work.entries()) {
       "--analysis", analysisPath,
       "--approved-cards", mainCardsPath,
       "--incidental-cards", incidentalCardsPath,
+      "--catalogue", cataloguePath,
       "--one-word-allowlist", path.join(reviewsDirectory, "automation-one-word-cards.json"),
       "--blocked-cards", path.join(reviewsDirectory, "automation-card-blocklist.json"),
       "--output", temporaryCuePath,
