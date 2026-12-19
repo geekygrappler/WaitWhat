@@ -1,0 +1,2223 @@
+{
+  "model": "gpt-6-astra",
+  "title": "We Rank Popular Commanders (By How Much It Sucks To Play Against Them)",
+  "chunks": 3,
+  "mentions": [
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Y'shtola Knights Blessed",
+      "role": "main",
+      "startSeconds": 273.58,
+      "evidence": "cat girl named Y'shtola Knights Blessed",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "your shoulder",
+      "role": "main",
+      "startSeconds": 303.7,
+      "evidence": "your shoulder deals two damage to each opponent",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yostola",
+      "role": "main",
+      "startSeconds": 376.18,
+      "evidence": "My big issue with Yostola",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Y'shtola",
+      "role": "main",
+      "startSeconds": 407.62,
+      "evidence": "if you're playing Y'shtola",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Y'shtola",
+      "role": "main",
+      "startSeconds": 414.62,
+      "evidence": "pull out your Y'shtola deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Y'shtola",
+      "role": "main",
+      "startSeconds": 423.96,
+      "evidence": "don't usually see that out of Y'shtola",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Y'shtola",
+      "role": "main",
+      "startSeconds": 433.18,
+      "evidence": "one lukewarm defense of Y'shtola",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "a Traxa",
+      "role": "incidental",
+      "startSeconds": 450.22,
+      "evidence": "a Traxa, I actually kind of like the broad design",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Golos, Tireless Pilgrim",
+      "spokenText": "golos",
+      "role": "incidental",
+      "startSeconds": 463.2,
+      "evidence": "it's like the golos issue",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yashola",
+      "role": "main",
+      "startSeconds": 523.26,
+      "evidence": "Borderless surge foil, Yashola",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "main",
+      "startSeconds": 585.58,
+      "evidence": "It is Edgar Markov",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "main",
+      "startSeconds": 596.9,
+      "evidence": "if Edgar Markov is in the command zone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "main",
+      "startSeconds": 706.64,
+      "evidence": "shouldn't have made Eminence or Edgar Markov",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markar",
+      "role": "main",
+      "startSeconds": 721.04,
+      "evidence": "Edgar Markar itself has twice as many decks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar",
+      "role": "main",
+      "startSeconds": 731.38,
+      "evidence": "everyone always plays Edgar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "edgar",
+      "role": "main",
+      "startSeconds": 742.94,
+      "evidence": "if you build vampires it has to be edgar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Carmen, Cruel Skymarcher",
+      "spokenText": "carmen",
+      "role": "incidental",
+      "startSeconds": 747.4,
+      "evidence": "olivia or a carmen or an evelyn",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Evelyn, the Covetous",
+      "spokenText": "evelyn",
+      "role": "incidental",
+      "startSeconds": 747.4,
+      "evidence": "olivia or a carmen or an evelyn",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Olivia Voldaren",
+      "spokenText": "olivia",
+      "role": "incidental",
+      "startSeconds": 747.4,
+      "evidence": "olivia or a carmen or an evelyn",
+      "confidence": 0.55,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "edgar",
+      "role": "main",
+      "startSeconds": 756.9,
+      "evidence": "other vampire commanders that are like not edgar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "main",
+      "startSeconds": 771.14,
+      "evidence": "you put Edgar Markov in front",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strefan, Maurer Progenitor",
+      "spokenText": "Stefan",
+      "role": "incidental",
+      "startSeconds": 776.66,
+      "evidence": "Stefan or whatever, the Raktus one",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "his trolley",
+      "role": "incidental",
+      "startSeconds": 783.18,
+      "evidence": "of course his trolley is as popular",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "main",
+      "startSeconds": 784.42,
+      "evidence": "or Edgar Markov is as popular",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "edgar markov",
+      "role": "main",
+      "startSeconds": 862.36,
+      "evidence": "you make edgar markov model black",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "main",
+      "startSeconds": 887.76,
+      "evidence": "Edgar Markov suck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar",
+      "role": "main",
+      "startSeconds": 927.02,
+      "evidence": "if they're playing Edgar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "edgar",
+      "role": "main",
+      "startSeconds": 959.74,
+      "evidence": "you can't stop edgar for making vampires",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yastrola",
+      "role": "incidental",
+      "startSeconds": 984.32,
+      "evidence": "Yastrola, I feel like",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fierce Guardianship",
+      "spokenText": "fierce guardianship",
+      "role": "incidental",
+      "startSeconds": 1002.36,
+      "evidence": "you cast fierce guardianship for zero mana",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "istola",
+      "role": "incidental",
+      "startSeconds": 1012.5,
+      "evidence": "istola's answer is basically",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "edgar markov",
+      "role": "main",
+      "startSeconds": 1017.54,
+      "evidence": "edgar markov is like the same thing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar",
+      "role": "main",
+      "startSeconds": 1054.36,
+      "evidence": "with Edgar. You have to wipe the board",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lathril, Blade of the Elves",
+      "spokenText": "Lathril",
+      "role": "incidental",
+      "startSeconds": 1066.3,
+      "evidence": "down our list, Lathril",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "edgar markov",
+      "role": "main",
+      "startSeconds": 1088.26,
+      "evidence": "fight against something like edgar markov",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "edgar",
+      "role": "main",
+      "startSeconds": 1092.64,
+      "evidence": "not that bad to play against edgar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Torens, Fist of the Angels",
+      "spokenText": "torrents",
+      "role": "incidental",
+      "startSeconds": 1105.04,
+      "evidence": "what if i'm playing like torrents",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "main",
+      "startSeconds": 1111.58,
+      "evidence": "my thought process is like Edgar Markov",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "main",
+      "startSeconds": 1117.34,
+      "evidence": "Like Edgar Markov, usually you're not actually running",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar",
+      "role": "main",
+      "startSeconds": 1127.74,
+      "evidence": "what I see with Edgar decks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Toski, Bearer of Secrets",
+      "spokenText": "Toski",
+      "role": "incidental",
+      "startSeconds": 1136.38,
+      "evidence": "with like Toski effects",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "main",
+      "startSeconds": 1161.52,
+      "evidence": "whereas Edgar Markov lost like five",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "incidental",
+      "startSeconds": 1180.56,
+      "evidence": "basically Dragon Edgar Markov",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "the Erdragan",
+      "role": "main",
+      "startSeconds": 1184.84,
+      "evidence": "We got the Erdragan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar",
+      "role": "incidental",
+      "startSeconds": 1210.62,
+      "evidence": "my feelings about Edgar apply to the Erdragan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "the Erdragan",
+      "role": "main",
+      "startSeconds": 1210.62,
+      "evidence": "apply to the Erdragan as well",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "the Erdragan",
+      "role": "main",
+      "startSeconds": 1219.48,
+      "evidence": "the Erdragan, if it was not five colors",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Morophon, the Boundless",
+      "spokenText": "Moriphon",
+      "role": "incidental",
+      "startSeconds": 1235.52,
+      "evidence": "a commander that's not Moriphon",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Scion of the Ur-Dragon",
+      "spokenText": "Sion of the Erdragan",
+      "role": "incidental",
+      "startSeconds": 1241.22,
+      "evidence": "something on the level of Sion of the Erdragan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Scion of the Ur-Dragon",
+      "spokenText": "Sina the Erd Dragon",
+      "role": "incidental",
+      "startSeconds": 1246.64,
+      "evidence": "I can play Sina the Erd Dragon",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar",
+      "role": "incidental",
+      "startSeconds": 1251.98,
+      "evidence": "the same mistake that Edgar made",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "the Erd Dragon",
+      "role": "main",
+      "startSeconds": 1251.98,
+      "evidence": "that bothers me about the Erd Dragon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar",
+      "role": "incidental",
+      "startSeconds": 1266.36,
+      "evidence": "that is what Edgar the Erd Dragon is about",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "the Erd Dragon",
+      "role": "main",
+      "startSeconds": 1266.36,
+      "evidence": "the Erd Dragon is about",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "Aeoner Dragon",
+      "role": "main",
+      "startSeconds": 1287.72,
+      "evidence": "Phil, you came in as an Aeoner Dragon",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "the old dragon",
+      "role": "main",
+      "startSeconds": 1334.08,
+      "evidence": "that's the old dragon because every card",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Morophon, the Boundless",
+      "spokenText": "Morphon",
+      "role": "incidental",
+      "startSeconds": 1394.66,
+      "evidence": "Whenever Morphon came out",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Morophon, the Boundless",
+      "spokenText": "Morphon",
+      "role": "incidental",
+      "startSeconds": 1396.52,
+      "evidence": "I made Morphon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "Urdragon",
+      "role": "main",
+      "startSeconds": 1400.64,
+      "evidence": "actually, Urdragon's way better",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "Urdragon",
+      "role": "main",
+      "startSeconds": 1402.16,
+      "evidence": "Urdragon's even cooler",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Morophon, the Boundless",
+      "spokenText": "Morphon",
+      "role": "incidental",
+      "startSeconds": 1403.6,
+      "evidence": "whenever Morphon came out",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "Urdragon",
+      "role": "main",
+      "startSeconds": 1409.46,
+      "evidence": "not that long after Urdragon was printed",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Miirym, Sentinel Wyrm",
+      "spokenText": "Mirim",
+      "role": "incidental",
+      "startSeconds": 1445.48,
+      "evidence": "Mirim is also kind of disgusting",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "Ur-Dragon",
+      "role": "main",
+      "startSeconds": 1445.48,
+      "evidence": "Whenever I see the dragons, like an Ur-Dragon deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Miirym, Sentinel Wyrm",
+      "spokenText": "Mirim",
+      "role": "incidental",
+      "startSeconds": 1462.2,
+      "evidence": "Mirim is good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Miirym, Sentinel Wyrm",
+      "spokenText": "Mirim",
+      "role": "incidental",
+      "startSeconds": 1464.92,
+      "evidence": "Mirim's good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Miirym, Sentinel Wyrm",
+      "spokenText": "Miram",
+      "role": "incidental",
+      "startSeconds": 1469.84,
+      "evidence": "Miram didn't even pass it in popularity",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "the Erd Dragon",
+      "role": "main",
+      "startSeconds": 1474.14,
+      "evidence": "it still ranks behind the Erd Dragon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "Erd Dragon",
+      "role": "main",
+      "startSeconds": 1476.82,
+      "evidence": "Erd Dragon is just like",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "incidental",
+      "startSeconds": 1488.18,
+      "evidence": "whereas Edgar Markov is like",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "incidental",
+      "startSeconds": 1501.98,
+      "evidence": "healthier than Edgar Markov's",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "the Ur-Dragon",
+      "role": "main",
+      "startSeconds": 1501.98,
+      "evidence": "the Ur-Dragon's Eminence ability is healthier",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa, Praetor's Voice",
+      "role": "main",
+      "startSeconds": 1524.22,
+      "evidence": "Atraxa, Praetor's Voice",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "I chucked a freighter's voice",
+      "role": "main",
+      "startSeconds": 1534.12,
+      "evidence": "I chucked a freighter's voice",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa",
+      "role": "main",
+      "startSeconds": 1609.88,
+      "evidence": "I actually like Atraxa",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atroxa",
+      "role": "main",
+      "startSeconds": 1614.06,
+      "evidence": "things I don't like with Atroxa",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atroxa",
+      "role": "main",
+      "startSeconds": 1619.62,
+      "evidence": "I'm playing Atroxa",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atroxa",
+      "role": "main",
+      "startSeconds": 1639.84,
+      "evidence": "it feels different to me with Atroxa",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "your Stola",
+      "role": "incidental",
+      "startSeconds": 1639.84,
+      "evidence": "than something like your Stola",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Your Stola",
+      "role": "incidental",
+      "startSeconds": 1644.3,
+      "evidence": "Your Stola, I feel like you just play good cards",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atroxa",
+      "role": "main",
+      "startSeconds": 1647.32,
+      "evidence": "Atroxa, yes, you can build it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atroxa",
+      "role": "main",
+      "startSeconds": 1660.58,
+      "evidence": "I like what Atroxa does",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa",
+      "role": "main",
+      "startSeconds": 1670.24,
+      "evidence": "Atraxa's been around for quite a while",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa",
+      "role": "main",
+      "startSeconds": 1674.18,
+      "evidence": "what do you think about Atraxa",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa",
+      "role": "main",
+      "startSeconds": 1694.12,
+      "evidence": "Atraxa's one of the few commanders over here",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa",
+      "role": "main",
+      "startSeconds": 1784.16,
+      "evidence": "Y'shola and Atraxa, they're both like four mana commanders",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Y'shola",
+      "role": "incidental",
+      "startSeconds": 1784.16,
+      "evidence": "Y'shola and Atraxa, they're both like four mana commanders",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa",
+      "role": "main",
+      "startSeconds": 1788.46,
+      "evidence": "Atraxa can draw you the cards",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa",
+      "role": "main",
+      "startSeconds": 1797.32,
+      "evidence": "ways you can make Atraxa do everything",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa",
+      "role": "main",
+      "startSeconds": 1809.04,
+      "evidence": "I like that Atraxa does actually make you",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Krenko Mob Boss",
+      "role": "main",
+      "startSeconds": 1863.64,
+      "evidence": "This is Krenko Mob Boss",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "attracts",
+      "role": "incidental",
+      "startSeconds": 1884.92,
+      "evidence": "even longer than attracts or whatever",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "krenko",
+      "role": "main",
+      "startSeconds": 1896.24,
+      "evidence": "you tap krenko you make a lot more goblins",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "incidental",
+      "startSeconds": 1943.44,
+      "evidence": "Unlike Edgar Markov",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kranko",
+      "role": "main",
+      "startSeconds": 1971.02,
+      "evidence": "if you play Kranko",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kranko",
+      "role": "main",
+      "startSeconds": 1984.42,
+      "evidence": "I can't let you just like untap with Kranko",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Feather, the Redeemed",
+      "spokenText": "feather",
+      "role": "incidental",
+      "startSeconds": 2003.28,
+      "evidence": "kind of like feather or something",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "you stola",
+      "role": "incidental",
+      "startSeconds": 2011.3,
+      "evidence": "person i was playing against you stola",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "the show",
+      "role": "incidental",
+      "startSeconds": 2017.44,
+      "evidence": "i killed the show again",
+      "confidence": 0.8,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yostola",
+      "role": "incidental",
+      "startSeconds": 2024.08,
+      "evidence": "keep killing my Yostola",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yostola",
+      "role": "incidental",
+      "startSeconds": 2028.12,
+      "evidence": "You played Yostola",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yostola",
+      "role": "incidental",
+      "startSeconds": 2030.74,
+      "evidence": "Yostola decks always",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yostola",
+      "role": "incidental",
+      "startSeconds": 2034.46,
+      "evidence": "if they don't have Yostola",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kregos",
+      "role": "main",
+      "startSeconds": 2040.06,
+      "evidence": "Kregos very similar to that",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atraxa",
+      "role": "incidental",
+      "startSeconds": 2042.9,
+      "evidence": "Atraxa, you could kill Atraxa",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "incidental",
+      "startSeconds": 2051.76,
+      "evidence": "Edgar Markov and Nurtrack, you can't even kill them",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "Nurtrack",
+      "role": "incidental",
+      "startSeconds": 2051.76,
+      "evidence": "Edgar Markov and Nurtrack, you can't even kill them",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kranko",
+      "role": "main",
+      "startSeconds": 2059.44,
+      "evidence": "I gotta admit, with Kranko",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impact Tremors",
+      "spokenText": "Impact Tremors",
+      "role": "incidental",
+      "startSeconds": 2066.34,
+      "evidence": "Perforosis and Impact Tremors",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Purphoros, God of the Forge",
+      "spokenText": "Perforosis",
+      "role": "incidental",
+      "startSeconds": 2066.34,
+      "evidence": "like Perforosis and Impact Tremors",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kranko",
+      "role": "main",
+      "startSeconds": 2069.1,
+      "evidence": "a bunch of goblins and a Kranko",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kranko",
+      "role": "main",
+      "startSeconds": 2073.16,
+      "evidence": "They can cast Kranko, tap it, win the game",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "World Dragon",
+      "role": "incidental",
+      "startSeconds": 2086.4,
+      "evidence": "It's the same with the World Dragon",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swords to Plowshares",
+      "spokenText": "Swords to Plowshares",
+      "role": "incidental",
+      "startSeconds": 2096.42,
+      "evidence": "Swords to Plowshares is a very playable card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "can't go",
+      "role": "main",
+      "startSeconds": 2108.62,
+      "evidence": "If you can't go on taps, it's crazy",
+      "confidence": 0.72,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Krinkle",
+      "role": "main",
+      "startSeconds": 2137.34,
+      "evidence": "Krinkle limits itself",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kranko",
+      "role": "main",
+      "startSeconds": 2141.76,
+      "evidence": "if I run into a Kranko player",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swords to Plowshares",
+      "spokenText": "swords",
+      "role": "incidental",
+      "startSeconds": 2148.78,
+      "evidence": "I run swords",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kranko",
+      "role": "main",
+      "startSeconds": 2154.32,
+      "evidence": "I've been stomped by Kranko the most",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kranko",
+      "role": "main",
+      "startSeconds": 2159.72,
+      "evidence": "I'm going to get some Kranko decks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Purphoros, God of the Forge",
+      "spokenText": "purpharos",
+      "role": "incidental",
+      "startSeconds": 2169.18,
+      "evidence": "if you have like haste and a purpharos",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Krenko",
+      "role": "main",
+      "startSeconds": 2183.94,
+      "evidence": "the Erdragan version of Krenko",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "Erdragan",
+      "role": "incidental",
+      "startSeconds": 2183.94,
+      "evidence": "the Erdragan version of Krenko",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Krenko",
+      "role": "main",
+      "startSeconds": 2195,
+      "evidence": "people just like Krenko",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "Kranker's",
+      "role": "main",
+      "startSeconds": 2209.74,
+      "evidence": "Kranker's just the best at it",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "baby ornitere",
+      "role": "main",
+      "startSeconds": 2249.88,
+      "evidence": "baby ornitere",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi's",
+      "role": "main",
+      "startSeconds": 2259.18,
+      "evidence": "where X's Vivi's power",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi ornateer",
+      "role": "main",
+      "startSeconds": 2264.1,
+      "evidence": "put a plus one, plus one counter on Vivi ornateer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "main",
+      "startSeconds": 2272.14,
+      "evidence": "my thought on Vivi is this",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "main",
+      "startSeconds": 2282.7,
+      "evidence": "you should just not play Vivi",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "main",
+      "startSeconds": 2292.94,
+      "evidence": "I have to kill Vivi every single time",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "main",
+      "startSeconds": 2307.76,
+      "evidence": "do this same exact thing Vivi does",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "main",
+      "startSeconds": 2314.7,
+      "evidence": "Not as busted as Vivi",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "main",
+      "startSeconds": 2316.26,
+      "evidence": "Wizards pull out all the stops with Vivi",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VB",
+      "role": "main",
+      "startSeconds": 2337.78,
+      "evidence": "what do you guys think on VB",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Golos, Tireless Pilgrim",
+      "spokenText": "golos",
+      "role": "incidental",
+      "startSeconds": 2354.66,
+      "evidence": "it's just like golos",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "main",
+      "startSeconds": 2376.94,
+      "evidence": "this VV deck is already busted",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Fae-Cursed King",
+      "spokenText": "Korvold",
+      "role": "incidental",
+      "startSeconds": 2379.08,
+      "evidence": "They'll do the Korvold thing",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Gleeful Glutton",
+      "spokenText": "Korvold",
+      "role": "incidental",
+      "startSeconds": 2380.94,
+      "evidence": "where they print a new Korvold",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Korvold, Gleeful Glutton",
+      "spokenText": "Korvold",
+      "role": "incidental",
+      "startSeconds": 2382.96,
+      "evidence": "fair Korvold, that's so cool",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "main",
+      "startSeconds": 2388.12,
+      "evidence": "I have VV",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "main",
+      "startSeconds": 2396.38,
+      "evidence": "I played VV",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ral, Storm Conduit",
+      "spokenText": "Ral",
+      "role": "incidental",
+      "startSeconds": 2398.2,
+      "evidence": "I switched to Ral",
+      "confidence": 0.94,
+      "modelName": "Ral, Monsoon Mage",
+      "catalogueConfidence": 0.803
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "main",
+      "startSeconds": 2400.12,
+      "evidence": "no, I just like VV",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "main",
+      "startSeconds": 2401.56,
+      "evidence": "some home where I could play VV",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "main",
+      "startSeconds": 2423.78,
+      "evidence": "VV, just every time I've played against it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "vb",
+      "role": "main",
+      "startSeconds": 2441.6,
+      "evidence": "i'm gonna kill vb every single time",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krenko, Mob Boss",
+      "spokenText": "krenko",
+      "role": "incidental",
+      "startSeconds": 2455.94,
+      "evidence": "like if krenko didn't need other goblins to pop off",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "main",
+      "startSeconds": 2491.68,
+      "evidence": "let's move out of the realm of VV",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teval, the Balanced Scale",
+      "spokenText": "Tevil, the balanced scale",
+      "role": "main",
+      "startSeconds": 2508.76,
+      "evidence": "It is Tevil, the balanced scale",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teval, the Balanced Scale",
+      "spokenText": "Tevil",
+      "role": "main",
+      "startSeconds": 2520.14,
+      "evidence": "Tevil attacks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teval, the Balanced Scale",
+      "spokenText": "Temple",
+      "role": "main",
+      "startSeconds": 2599.02,
+      "evidence": "I kind of like Temple",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Icetill Explorer",
+      "spokenText": "ice till explorer",
+      "role": "incidental",
+      "startSeconds": 2676.24,
+      "evidence": "maybe an ice till explorer",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teval, the Balanced Scale",
+      "spokenText": "double",
+      "role": "main",
+      "startSeconds": 2717.52,
+      "evidence": "Tomer might have convinced me to not look double now",
+      "confidence": 0.76,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sidisi, Brood Tyrant",
+      "spokenText": "Sidisi Brood Tyrant",
+      "role": "incidental",
+      "startSeconds": 2730.34,
+      "evidence": "compared to Sidisi Brood Tyrant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sidisi, Brood Tyrant",
+      "spokenText": "Sidisi",
+      "role": "incidental",
+      "startSeconds": 2732.62,
+      "evidence": "think of is Sidisi",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sidisi, Brood Tyrant",
+      "spokenText": "Sidisi",
+      "role": "incidental",
+      "startSeconds": 2734.78,
+      "evidence": "Sidisi that ramps",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hearthhull, the Worldseed",
+      "spokenText": "Hearth Hall",
+      "role": "incidental",
+      "startSeconds": 2758.3,
+      "evidence": "They did Hearth Hall",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Opposition Agent",
+      "spokenText": "opposition",
+      "role": "incidental",
+      "startSeconds": 2802.42,
+      "evidence": "And maybe opposition them",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Opposition Agent",
+      "spokenText": "opposition",
+      "role": "incidental",
+      "startSeconds": 2804.5,
+      "evidence": "You got to opposition them too",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Opposition Agent",
+      "spokenText": "opposition",
+      "role": "incidental",
+      "startSeconds": 2806.54,
+      "evidence": "throw in an opposition",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rest in Peace",
+      "spokenText": "Rest in peace",
+      "role": "incidental",
+      "startSeconds": 2809.98,
+      "evidence": "Rest in peace",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Opposition Agent",
+      "spokenText": "Opal agent",
+      "role": "incidental",
+      "startSeconds": 2811.16,
+      "evidence": "Opal agent, yeah",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strefan, Maurer Progenitor",
+      "spokenText": "Stefan",
+      "role": "incidental",
+      "startSeconds": 2840.82,
+      "evidence": "Stefan is really cool and very powerful",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sauron, the Dark Lord",
+      "spokenText": "Sauron the Dark Lord",
+      "role": "main",
+      "startSeconds": 2887.32,
+      "evidence": "It is Sauron the Dark Lord",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sauron, the Dark Lord",
+      "spokenText": "Sauron",
+      "role": "main",
+      "startSeconds": 2958.44,
+      "evidence": "I don't mind Sauron",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the ring",
+      "role": "incidental",
+      "startSeconds": 2966.04,
+      "evidence": "You can play the ring for flavor",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atraxa, Praetors' Voice",
+      "spokenText": "Atroxa",
+      "role": "incidental",
+      "startSeconds": 3028.08,
+      "evidence": "you were, Tomer, with Atroxa",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sauron, the Dark Lord",
+      "spokenText": "Sauron",
+      "role": "main",
+      "startSeconds": 3034.2,
+      "evidence": "I kind of feel like that with Sauron, too",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sauron, the Dark Lord",
+      "spokenText": "Sauron",
+      "role": "main",
+      "startSeconds": 3039.44,
+      "evidence": "if I let someone untap with a Sauron",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "Calia of the Vast",
+      "role": "main",
+      "startSeconds": 3080.14,
+      "evidence": "Calia of the Vast was one of the face commanders",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "ur dragon",
+      "role": "incidental",
+      "startSeconds": 3108.44,
+      "evidence": "addressing the same thing as ur dragon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "kalia",
+      "role": "main",
+      "startSeconds": 3143.04,
+      "evidence": "the kalia person did basically the most straightforward optimization",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "kalia",
+      "role": "main",
+      "startSeconds": 3154.14,
+      "evidence": "attack with kalia",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Armageddon",
+      "spokenText": "Armageddon",
+      "role": "incidental",
+      "startSeconds": 3160.9,
+      "evidence": "turn 4 Armageddon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Armageddon",
+      "spokenText": "Armageddon",
+      "role": "incidental",
+      "startSeconds": 3176.16,
+      "evidence": "That might have been the Armageddon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Armageddon",
+      "spokenText": "Armageddon",
+      "role": "incidental",
+      "startSeconds": 3177.84,
+      "evidence": "That might have been the Armageddon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "Kalia",
+      "role": "main",
+      "startSeconds": 3178.84,
+      "evidence": "as much as the Kalia",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "Kalia",
+      "role": "main",
+      "startSeconds": 3194.22,
+      "evidence": "I like Kalia",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "Kalia",
+      "role": "main",
+      "startSeconds": 3200.96,
+      "evidence": "Kalia sucks to play against",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Avacyn, Angel of Hope",
+      "spokenText": "Avacyn",
+      "role": "incidental",
+      "startSeconds": 3246.1,
+      "evidence": "8-drop Avacyn",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "Kalia",
+      "role": "main",
+      "startSeconds": 3250.26,
+      "evidence": "You did the Kalia thing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swiftfoot Boots",
+      "spokenText": "swift of boots",
+      "role": "incidental",
+      "startSeconds": 3268,
+      "evidence": "a swift of boots",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emrakul, the Promised End",
+      "spokenText": "Ambro cool",
+      "role": "incidental",
+      "startSeconds": 3285.62,
+      "evidence": "It's not going to be in Ambro cool",
+      "confidence": 0.61,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "Cali",
+      "role": "main",
+      "startSeconds": 3301.48,
+      "evidence": "I feel like Cali players have gone soft",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cataclysm",
+      "spokenText": "Cataclysm",
+      "role": "incidental",
+      "startSeconds": 3310.38,
+      "evidence": "Where's Cataclysm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cataclysm",
+      "spokenText": "Cataclysm",
+      "role": "incidental",
+      "startSeconds": 3312.2,
+      "evidence": "I got Cataclysm so many times",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cataclysm",
+      "spokenText": "Cataclysm",
+      "role": "incidental",
+      "startSeconds": 3315.5,
+      "evidence": "Where's my Cataclysm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Razia's Purification",
+      "spokenText": "Razia's Purification",
+      "role": "incidental",
+      "startSeconds": 3317.26,
+      "evidence": "Where's Razia's Purification",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Razia's Purification",
+      "spokenText": "Razia's Purification",
+      "role": "incidental",
+      "startSeconds": 3319.08,
+      "evidence": "Does anybody remember Razia's Purification",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "calia",
+      "role": "main",
+      "startSeconds": 3343.24,
+      "evidence": "so they choose calia",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fire Lord Azula",
+      "spokenText": "Fire Lord Azula",
+      "role": "main",
+      "startSeconds": 3364.44,
+      "evidence": "Now we're going to Avatar for Fire Lord Azula",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fire Lord Azula",
+      "spokenText": "Fire Lord Azula",
+      "role": "main",
+      "startSeconds": 3377.74,
+      "evidence": "Fire Lord Azula is attacking",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fire Lord Azula",
+      "spokenText": "Azula",
+      "role": "main",
+      "startSeconds": 3384.64,
+      "evidence": "When I first read Azula",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "panoramonicon",
+      "role": "incidental",
+      "startSeconds": 3386.96,
+      "evidence": "It's like a panoramonicon for attacking",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fire Lord Azula",
+      "spokenText": "Azula",
+      "role": "main",
+      "startSeconds": 3429.04,
+      "evidence": "that's how most Azula decks, I think, play out",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fire Lord Azula",
+      "spokenText": "Fire Lord Azula",
+      "role": "main",
+      "startSeconds": 3456.42,
+      "evidence": "Fire Lord Azula am I wrong on this one",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "Kalia",
+      "role": "incidental",
+      "startSeconds": 3468.74,
+      "evidence": "it plays like Kalia",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fire Lord Azula",
+      "spokenText": "Azula",
+      "role": "main",
+      "startSeconds": 3481.5,
+      "evidence": "But with Azula",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi's",
+      "role": "incidental",
+      "startSeconds": 3488.94,
+      "evidence": "Vivi's probably super fun to play if it lives",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "incidental",
+      "startSeconds": 3492.1,
+      "evidence": "that's why I play Vivi in CDH",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fire Lord Azula",
+      "spokenText": "Fireler Azula",
+      "role": "main",
+      "startSeconds": 3498.52,
+      "evidence": "Fireler Azula kind of has more or less the same issue",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "Joda the Unifier",
+      "role": "main",
+      "startSeconds": 3535.56,
+      "evidence": "the other card out of the top 20 I gave an S to you is Joda the Unifier",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "Joda the Unifier",
+      "role": "main",
+      "startSeconds": 3540.68,
+      "evidence": "Joda the Unifier, if you don't know Joda",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "Jota",
+      "role": "main",
+      "startSeconds": 3569.72,
+      "evidence": "So, Jota, it's kind of just a wrath check",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "Jota",
+      "role": "main",
+      "startSeconds": 3572.32,
+      "evidence": "I do not enjoy playing against Jota",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "Jota",
+      "role": "main",
+      "startSeconds": 3579.16,
+      "evidence": "not let you play or untap with Jota",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "Jota",
+      "role": "main",
+      "startSeconds": 3608.94,
+      "evidence": "they happen to work in Jota",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "Jota",
+      "role": "main",
+      "startSeconds": 3617.06,
+      "evidence": "what do you guys think of Jota",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "Jota",
+      "role": "main",
+      "startSeconds": 3619.06,
+      "evidence": "am I being too harsh on Jota",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jodah, the Unifier",
+      "spokenText": "Jota",
+      "role": "main",
+      "startSeconds": 3652.7,
+      "evidence": "kill Jota. You can't let them untap",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "miss bumbleflower",
+      "role": "main",
+      "startSeconds": 3679.64,
+      "evidence": "miss bumbleflower four mana",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bubble flower",
+      "role": "main",
+      "startSeconds": 3717.06,
+      "evidence": "bubble flower my friends",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumble flower",
+      "role": "main",
+      "startSeconds": 3726.96,
+      "evidence": "bumble flower away",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumble flower",
+      "role": "main",
+      "startSeconds": 3733.06,
+      "evidence": "bumble flower so much",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumble flower",
+      "role": "main",
+      "startSeconds": 3737.2,
+      "evidence": "bumble flower is kind of designed",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumble flower",
+      "role": "main",
+      "startSeconds": 3742.76,
+      "evidence": "the bumble flower player a free win",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumble flower",
+      "role": "main",
+      "startSeconds": 3747.46,
+      "evidence": "just rolling up a bumble flower",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Bumble Flower",
+      "role": "main",
+      "startSeconds": 3755.64,
+      "evidence": "don't remove my Bumble Flower",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Bumble Flower",
+      "role": "main",
+      "startSeconds": 3761.04,
+      "evidence": "So basically, Bumble Flower reads",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Bumble Flower",
+      "role": "main",
+      "startSeconds": 3762.94,
+      "evidence": "You play Bumble Flower",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumble flower",
+      "role": "main",
+      "startSeconds": 3808.14,
+      "evidence": "the most insidious part about bumble flower",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumble flower",
+      "role": "main",
+      "startSeconds": 3818.9,
+      "evidence": "bumble flower is the same thing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "gestola",
+      "role": "incidental",
+      "startSeconds": 3818.9,
+      "evidence": "just like gestola where you're just encouraged to run good cards",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fierce Guardianship",
+      "spokenText": "fierce guardianship",
+      "role": "incidental",
+      "startSeconds": 3828.5,
+      "evidence": "run fierce guardianship all the free spells",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumble flower",
+      "role": "main",
+      "startSeconds": 3828.5,
+      "evidence": "to protect your bumble flower",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swords to Plowshares",
+      "spokenText": "Swords to Plowshares",
+      "role": "incidental",
+      "startSeconds": 3832.88,
+      "evidence": "or whatever, Swords to Plowshares",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swan Song",
+      "spokenText": "Swan Songs",
+      "role": "incidental",
+      "startSeconds": 3835.12,
+      "evidence": "Swan Songs, all that crap",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Bumble Flower",
+      "role": "main",
+      "startSeconds": 3862.88,
+      "evidence": "you have a Bumble Flower deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Bumble Flower",
+      "role": "main",
+      "startSeconds": 3872.38,
+      "evidence": "if there's a Bumble Flower player",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Bumble Flower",
+      "role": "main",
+      "startSeconds": 3877.58,
+      "evidence": "Because a Bumble Flower player",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Bumble Flower",
+      "role": "main",
+      "startSeconds": 3881.46,
+      "evidence": "Oh, Bumble Flower player, please pick me",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Ms. Bumbleflower",
+      "role": "main",
+      "startSeconds": 3969.38,
+      "evidence": "Ms. Bumbleflower. Oh wait, I missed it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Bumbleflower",
+      "role": "main",
+      "startSeconds": 3974.14,
+      "evidence": "That was it, that was Bumbleflower",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [
+    "Atraxa, Praetors' Voice",
+    "Edgar Markov",
+    "Fire Lord Azula",
+    "Jodah, the Unifier",
+    "Kaalia of the Vast",
+    "Krenko, Mob Boss",
+    "Ms. Bumbleflower",
+    "Sauron, the Dark Lord",
+    "Teval, the Balanced Scale",
+    "The Ur-Dragon",
+    "Vivi Ornitier",
+    "Y'shtola, Night's Blessed"
+  ],
+  "incidentalCards": [
+    "Armageddon",
+    "Avacyn, Angel of Hope",
+    "Carmen, Cruel Skymarcher",
+    "Cataclysm",
+    "Emrakul, the Promised End",
+    "Evelyn, the Covetous",
+    "Feather, the Redeemed",
+    "Fierce Guardianship",
+    "Golos, Tireless Pilgrim",
+    "Hearthhull, the Worldseed",
+    "Icetill Explorer",
+    "Impact Tremors",
+    "Korvold, Fae-Cursed King",
+    "Korvold, Gleeful Glutton",
+    "Lathril, Blade of the Elves",
+    "Miirym, Sentinel Wyrm",
+    "Morophon, the Boundless",
+    "Olivia Voldaren",
+    "Opposition Agent",
+    "Panharmonicon",
+    "Purphoros, God of the Forge",
+    "Ral, Storm Conduit",
+    "Razia's Purification",
+    "Rest in Peace",
+    "Scion of the Ur-Dragon",
+    "Sidisi, Brood Tyrant",
+    "Strefan, Maurer Progenitor",
+    "Swan Song",
+    "Swiftfoot Boots",
+    "Swords to Plowshares",
+    "The One Ring",
+    "Torens, Fist of the Angels",
+    "Toski, Bearer of Secrets"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 35616,
+    "correctedMentions": 1,
+    "unresolvedMentions": []
+  },
+  "validation": {
+    "matchedMainCards": [
+      "Atraxa, Praetors' Voice",
+      "Edgar Markov",
+      "Fire Lord Azula",
+      "Jodah, the Unifier",
+      "Kaalia of the Vast",
+      "Krenko, Mob Boss",
+      "Ms. Bumbleflower",
+      "Sauron, the Dark Lord",
+      "Teval, the Balanced Scale",
+      "The Ur-Dragon",
+      "Vivi Ornitier",
+      "Y'shtola, Night's Blessed"
+    ],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Armageddon",
+      "Avacyn, Angel of Hope",
+      "Carmen, Cruel Skymarcher",
+      "Cataclysm",
+      "Emrakul, the Promised End",
+      "Evelyn, the Covetous",
+      "Feather, the Redeemed",
+      "Fierce Guardianship",
+      "Golos, Tireless Pilgrim",
+      "Hearthhull, the Worldseed",
+      "Icetill Explorer",
+      "Impact Tremors",
+      "Korvold, Fae-Cursed King",
+      "Korvold, Gleeful Glutton",
+      "Lathril, Blade of the Elves",
+      "Miirym, Sentinel Wyrm",
+      "Morophon, the Boundless",
+      "Olivia Voldaren",
+      "Opposition Agent",
+      "Panharmonicon",
+      "Purphoros, God of the Forge",
+      "Ral, Storm Conduit",
+      "Razia's Purification",
+      "Rest in Peace",
+      "Scion of the Ur-Dragon",
+      "Sidisi, Brood Tyrant",
+      "Strefan, Maurer Progenitor",
+      "Swan Song",
+      "Swiftfoot Boots",
+      "Swords to Plowshares",
+      "The One Ring",
+      "Torens, Fist of the Angels",
+      "Toski, Bearer of Secrets"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

@@ -1,0 +1,742 @@
+[
+  {
+    "track": "mentioned",
+    "start": 243.74,
+    "end": 273.74,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+        "cardName": "Griselbrand",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Griselbrand",
+          "manaCost": "{4}{B}{B}{B}{B}",
+          "typeLine": "Legendary Creature — Demon",
+          "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+          "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+        "cardName": "Sylvan Primordial",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Sylvan Primordial",
+          "manaCost": "{5}{G}{G}",
+          "typeLine": "Creature — Avatar",
+          "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+          "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 470.78,
+    "end": 500.78,
+    "cardId": "19edde54-153f-46b8-8a8d-a20fdef0667f",
+    "cardName": "Captain James T. Kirk",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Captain James T. Kirk",
+      "manaCost": "{2}{R}",
+      "typeLine": "Legendary Creature — Human Officer",
+      "oracleText": "Whenever Captain Kirk enters or attacks, choose one. If you have no cards in hand, choose one or more instead.\n• Discard a card, then draw a card.\n• Create a 1/1 red Officer creature token.\n• Creatures you control get +1/+0 until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Captain%20James%20T.%20Kirk&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 710.56,
+    "end": 740.56,
+    "cardId": "0eb11b2d-a397-48da-a0f3-9f0f83f42282",
+    "cardName": "Tezzeret, Cruel Captain",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Tezzeret, Cruel Captain",
+      "manaCost": "{3}",
+      "typeLine": "Legendary Planeswalker — Tezzeret",
+      "oracleText": "Whenever an artifact you control enters, put a loyalty counter on Tezzeret.\n[0]: Untap target artifact or creature. If it's an artifact creature, put a +1/+1 counter on it.\n[−3]: Search your library for an artifact card with mana value 1 or less, reveal it, put it into your hand, then shuffle.\n[−7]: You get an emblem with \"At the beginning of combat on your turn, put three +1/+1 counters on target artifact you control. If it's not a creature, it becomes a 0/0 Robot artifact creature.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Tezzeret%2C%20Cruel%20Captain&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 717.36,
+    "end": 747.36,
+    "cardId": "0eb11b2d-a397-48da-a0f3-9f0f83f42282",
+    "cardName": "Tezzeret, Cruel Captain",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Tezzeret, Cruel Captain",
+      "manaCost": "{3}",
+      "typeLine": "Legendary Planeswalker — Tezzeret",
+      "oracleText": "Whenever an artifact you control enters, put a loyalty counter on Tezzeret.\n[0]: Untap target artifact or creature. If it's an artifact creature, put a +1/+1 counter on it.\n[−3]: Search your library for an artifact card with mana value 1 or less, reveal it, put it into your hand, then shuffle.\n[−7]: You get an emblem with \"At the beginning of combat on your turn, put three +1/+1 counters on target artifact you control. If it's not a creature, it becomes a 0/0 Robot artifact creature.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Tezzeret%2C%20Cruel%20Captain&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 733.44,
+    "end": 763.44,
+    "cardId": "0eb11b2d-a397-48da-a0f3-9f0f83f42282",
+    "cardName": "Tezzeret, Cruel Captain",
+    "confidence": 0.89,
+    "needsReview": true,
+    "card": {
+      "name": "Tezzeret, Cruel Captain",
+      "manaCost": "{3}",
+      "typeLine": "Legendary Planeswalker — Tezzeret",
+      "oracleText": "Whenever an artifact you control enters, put a loyalty counter on Tezzeret.\n[0]: Untap target artifact or creature. If it's an artifact creature, put a +1/+1 counter on it.\n[−3]: Search your library for an artifact card with mana value 1 or less, reveal it, put it into your hand, then shuffle.\n[−7]: You get an emblem with \"At the beginning of combat on your turn, put three +1/+1 counters on target artifact you control. If it's not a creature, it becomes a 0/0 Robot artifact creature.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Tezzeret%2C%20Cruel%20Captain&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 938.96,
+    "end": 968.96,
+    "cardId": "0eb11b2d-a397-48da-a0f3-9f0f83f42282",
+    "cardName": "Tezzeret, Cruel Captain",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Tezzeret, Cruel Captain",
+      "manaCost": "{3}",
+      "typeLine": "Legendary Planeswalker — Tezzeret",
+      "oracleText": "Whenever an artifact you control enters, put a loyalty counter on Tezzeret.\n[0]: Untap target artifact or creature. If it's an artifact creature, put a +1/+1 counter on it.\n[−3]: Search your library for an artifact card with mana value 1 or less, reveal it, put it into your hand, then shuffle.\n[−7]: You get an emblem with \"At the beginning of combat on your turn, put three +1/+1 counters on target artifact you control. If it's not a creature, it becomes a 0/0 Robot artifact creature.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Tezzeret%2C%20Cruel%20Captain&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1156.88,
+    "end": 1186.88,
+    "cardId": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "cardName": "The One Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "The One Ring",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact",
+      "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "image": "https://api.scryfall.com/cards/named?exact=The%20One%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1158.08,
+    "end": 1188.08,
+    "cardId": "c97361b5-af16-4a7b-af85-a429dbaf4ad2",
+    "cardName": "Mind Stone",
+    "confidence": 0.78,
+    "needsReview": true,
+    "card": {
+      "name": "Mind Stone",
+      "manaCost": "{2}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Mind%20Stone&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1232.98,
+    "end": 1262.98,
+    "cardId": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+    "cardName": "Traveling Chocobo",
+    "confidence": 0.8,
+    "needsReview": true,
+    "card": {
+      "name": "Traveling Chocobo",
+      "manaCost": "{2}{G}",
+      "typeLine": "Creature — Bird",
+      "oracleText": "You may look at the top card of your library any time.\nYou may play lands and cast Bird spells from the top of your library.\nIf a land or Bird you control entering the battlefield causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+      "image": "https://api.scryfall.com/cards/named?exact=Traveling%20Chocobo&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1239.6,
+    "end": 1269.6,
+    "cardId": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+    "cardName": "Traveling Chocobo",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Traveling Chocobo",
+      "manaCost": "{2}{G}",
+      "typeLine": "Creature — Bird",
+      "oracleText": "You may look at the top card of your library any time.\nYou may play lands and cast Bird spells from the top of your library.\nIf a land or Bird you control entering the battlefield causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+      "image": "https://api.scryfall.com/cards/named?exact=Traveling%20Chocobo&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1285.72,
+    "end": 1315.72,
+    "cardId": "efd31076-2bbe-4c65-9166-19ec0e832b57",
+    "cardName": "Harness Infinity",
+    "confidence": 0.73,
+    "needsReview": true,
+    "card": {
+      "name": "Harness Infinity",
+      "manaCost": "{1}{B}{B}{B}{G}{G}{G}",
+      "typeLine": "Instant",
+      "oracleText": "Exchange your hand and graveyard.\nExile Harness Infinity.",
+      "image": "https://api.scryfall.com/cards/named?exact=Harness%20Infinity&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1306.32,
+    "end": 1336.32,
+    "cardId": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+    "cardName": "Traveling Chocobo",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Traveling Chocobo",
+      "manaCost": "{2}{G}",
+      "typeLine": "Creature — Bird",
+      "oracleText": "You may look at the top card of your library any time.\nYou may play lands and cast Bird spells from the top of your library.\nIf a land or Bird you control entering the battlefield causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+      "image": "https://api.scryfall.com/cards/named?exact=Traveling%20Chocobo&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1310.8,
+    "end": 1340.8,
+    "cardId": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+    "cardName": "Traveling Chocobo",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Traveling Chocobo",
+      "manaCost": "{2}{G}",
+      "typeLine": "Creature — Bird",
+      "oracleText": "You may look at the top card of your library any time.\nYou may play lands and cast Bird spells from the top of your library.\nIf a land or Bird you control entering the battlefield causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+      "image": "https://api.scryfall.com/cards/named?exact=Traveling%20Chocobo&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1642.8,
+    "end": 1672.8,
+    "cardId": "6f83da19-fd89-44ec-88f3-0c3fddfbd1b2",
+    "cardName": "Long-Bodied Grey Dog",
+    "confidence": 0.919,
+    "needsReview": true,
+    "card": {
+      "name": "Long-Bodied Grey Dog",
+      "manaCost": "{3}",
+      "typeLine": "Creature — Dog",
+      "oracleText": "Flash\nReach\nWhen this creature enters, create a tapped Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+      "image": "https://api.scryfall.com/cards/named?exact=Long-Bodied%20Grey%20Dog&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1671.34,
+    "end": 1701.34,
+    "cardId": "2084a7f6-226b-4fb4-a30e-703f674d33b4",
+    "cardName": "Badgermole",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole",
+      "manaCost": "{4}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)\nCreatures you control with +1/+1 counters on them have trample.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "2084a7f6-226b-4fb4-a30e-703f674d33b4",
+        "cardName": "Badgermole",
+        "confidence": 0.97,
+        "needsReview": false,
+        "card": {
+          "name": "Badgermole",
+          "manaCost": "{4}{G}",
+          "typeLine": "Creature — Badger Mole",
+          "oracleText": "When this creature enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)\nCreatures you control with +1/+1 counters on them have trample.",
+          "image": "https://api.scryfall.com/cards/named?exact=Badgermole&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+        "cardName": "Badgermole Cub",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Badgermole Cub",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Badger Mole",
+          "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+          "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2612.88,
+    "end": 2642.88,
+    "cardId": "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+    "cardName": "Lin Sivvi, Defiant Hero",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Lin Sivvi, Defiant Hero",
+      "manaCost": "{1}{W}{W}",
+      "typeLine": "Legendary Creature — Human Rebel",
+      "oracleText": "{X}, {T}: Search your library for a Rebel permanent card with mana value X or less, put it onto the battlefield, then shuffle.\n{3}: Put target Rebel card from your graveyard on the bottom of your library.",
+      "image": "https://api.scryfall.com/cards/named?exact=Lin%20Sivvi%2C%20Defiant%20Hero&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2614.9,
+    "end": 2644.9,
+    "cardId": "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+    "cardName": "Lin Sivvi, Defiant Hero",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Lin Sivvi, Defiant Hero",
+      "manaCost": "{1}{W}{W}",
+      "typeLine": "Legendary Creature — Human Rebel",
+      "oracleText": "{X}, {T}: Search your library for a Rebel permanent card with mana value X or less, put it onto the battlefield, then shuffle.\n{3}: Put target Rebel card from your graveyard on the bottom of your library.",
+      "image": "https://api.scryfall.com/cards/named?exact=Lin%20Sivvi%2C%20Defiant%20Hero&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2627.4,
+    "end": 2657.4,
+    "cardId": "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+    "cardName": "Lin Sivvi, Defiant Hero",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Lin Sivvi, Defiant Hero",
+      "manaCost": "{1}{W}{W}",
+      "typeLine": "Legendary Creature — Human Rebel",
+      "oracleText": "{X}, {T}: Search your library for a Rebel permanent card with mana value X or less, put it onto the battlefield, then shuffle.\n{3}: Put target Rebel card from your graveyard on the bottom of your library.",
+      "image": "https://api.scryfall.com/cards/named?exact=Lin%20Sivvi%2C%20Defiant%20Hero&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2660.38,
+    "end": 2690.38,
+    "cardId": "6e53a43e-5a23-4057-9bb5-281508da57af",
+    "cardName": "Wolverine, Best There Is",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Wolverine, Best There Is",
+      "manaCost": "{1}{R}{G}",
+      "typeLine": "Legendary Creature — Mutant Berserker Hero",
+      "oracleText": "Unrivaled Lethality — Double all damage Wolverine would deal.\nAt the beginning of each end step, if Wolverine dealt damage to another creature this turn, put a +1/+1 counter on him.\n{1}{G}: Regenerate Wolverine. (The next time he would be destroyed this turn, instead tap him, remove him from combat, and heal all damage on him.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Wolverine%2C%20Best%20There%20Is&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2672.14,
+    "end": 2702.14,
+    "cardId": "6e53a43e-5a23-4057-9bb5-281508da57af",
+    "cardName": "Wolverine, Best There Is",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Wolverine, Best There Is",
+      "manaCost": "{1}{R}{G}",
+      "typeLine": "Legendary Creature — Mutant Berserker Hero",
+      "oracleText": "Unrivaled Lethality — Double all damage Wolverine would deal.\nAt the beginning of each end step, if Wolverine dealt damage to another creature this turn, put a +1/+1 counter on him.\n{1}{G}: Regenerate Wolverine. (The next time he would be destroyed this turn, instead tap him, remove him from combat, and heal all damage on him.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Wolverine%2C%20Best%20There%20Is&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3043.22,
+    "end": 3073.22,
+    "cardId": "646a2371-54c0-4492-ac2f-20f109d6108c",
+    "cardName": "Monstrous Rage",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Monstrous Rage",
+      "manaCost": "{R}",
+      "typeLine": "Instant",
+      "oracleText": "Target creature gets +2/+0 until end of turn. Create a Monster Role token attached to it. (If you control another Role on it, put that one into the graveyard. Enchanted creature gets +1/+1 and has trample.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Monstrous%20Rage&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3183.42,
+    "end": 3213.42,
+    "cardId": "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
+    "cardName": "Patriarch's Bidding",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Patriarch's Bidding",
+      "manaCost": "{3}{B}{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Each player chooses a creature type. Each player returns all creature cards of a type chosen this way from their graveyard to the battlefield.",
+      "image": "https://api.scryfall.com/cards/named?exact=Patriarch's%20Bidding&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3210.52,
+    "end": 3240.52,
+    "cardId": "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+    "cardName": "Goblin Piledriver",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Goblin Piledriver",
+      "manaCost": "{1}{R}",
+      "typeLine": "Creature — Goblin Warrior",
+      "oracleText": "Protection from blue (This creature can't be blocked, targeted, dealt damage, or enchanted by anything blue.)\nWhenever this creature attacks, it gets +2/+0 until end of turn for each other attacking Goblin.",
+      "image": "https://api.scryfall.com/cards/named?exact=Goblin%20Piledriver&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3282.34,
+    "end": 3312.34,
+    "cardId": "2cf79dd0-c9db-403e-969d-6c09e7aaa575",
+    "cardName": "The Naked Time",
+    "confidence": 0.7,
+    "needsReview": true,
+    "card": {
+      "name": "The Naked Time",
+      "manaCost": "{1}{R}",
+      "typeLine": "Enchantment — Saga",
+      "oracleText": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Search your library for a basic Mountain card, put it onto the battlefield tapped, then shuffle.\nII — Whenever a creature you control enters this turn, put a +1/+1 counter on it and it gains haste until end of turn.\nIII — Sacrifice a land.",
+      "image": "https://api.scryfall.com/cards/named?exact=The%20Naked%20Time&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3473.3,
+    "end": 3503.3,
+    "cardId": "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+    "cardName": "Ultimate Price",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ultimate Price",
+      "manaCost": "{1}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Destroy target monocolored creature.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ultimate%20Price&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3534.94,
+    "end": 3564.94,
+    "cardId": "2cf79dd0-c9db-403e-969d-6c09e7aaa575",
+    "cardName": "The Naked Time",
+    "confidence": 0.85,
+    "needsReview": true,
+    "card": {
+      "name": "The Naked Time",
+      "manaCost": "{1}{R}",
+      "typeLine": "Enchantment — Saga",
+      "oracleText": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Search your library for a basic Mountain card, put it onto the battlefield tapped, then shuffle.\nII — Whenever a creature you control enters this turn, put a +1/+1 counter on it and it gains haste until end of turn.\nIII — Sacrifice a land.",
+      "image": "https://api.scryfall.com/cards/named?exact=The%20Naked%20Time&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3572.08,
+    "end": 3602.08,
+    "cardId": "1202725c-170b-42d7-9f82-a431a987f30e",
+    "cardName": "Jaws, Relentless Predator",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Jaws, Relentless Predator",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Shark",
+      "oracleText": "Trample, haste\nWhenever Jaws deals combat damage to a player, create that many Blood tokens. (They're artifacts with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\nWhenever a noncreature artifact is sacrificed or destroyed, Jaws deals 1 damage to each opponent.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jaws%2C%20Relentless%20Predator&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3578.54,
+    "end": 3608.54,
+    "cardId": "1202725c-170b-42d7-9f82-a431a987f30e",
+    "cardName": "Jaws, Relentless Predator",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Jaws, Relentless Predator",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Shark",
+      "oracleText": "Trample, haste\nWhenever Jaws deals combat damage to a player, create that many Blood tokens. (They're artifacts with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\nWhenever a noncreature artifact is sacrificed or destroyed, Jaws deals 1 damage to each opponent.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jaws%2C%20Relentless%20Predator&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3583.2,
+    "end": 3613.2,
+    "cardId": "b90d2f4d-b4ea-40af-aea0-1ab4234ab80f",
+    "cardName": "Spawnsire of Ulamog",
+    "confidence": 0.78,
+    "needsReview": true,
+    "card": {
+      "name": "Spawnsire of Ulamog",
+      "manaCost": "{10}",
+      "typeLine": "Creature — Eldrazi",
+      "oracleText": "Annihilator 1 (Whenever this creature attacks, defending player sacrifices a permanent of their choice.)\n{4}: Create two 0/1 colorless Eldrazi Spawn creature tokens. They have \"Sacrifice this token: Add {C}.\"\n{20}: Cast any number of Eldrazi spells from among cards you own outside the game without paying their mana costs.",
+      "image": "https://api.scryfall.com/cards/named?exact=Spawnsire%20of%20Ulamog&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "b90d2f4d-b4ea-40af-aea0-1ab4234ab80f",
+        "cardName": "Spawnsire of Ulamog",
+        "confidence": 0.78,
+        "needsReview": true,
+        "card": {
+          "name": "Spawnsire of Ulamog",
+          "manaCost": "{10}",
+          "typeLine": "Creature — Eldrazi",
+          "oracleText": "Annihilator 1 (Whenever this creature attacks, defending player sacrifices a permanent of their choice.)\n{4}: Create two 0/1 colorless Eldrazi Spawn creature tokens. They have \"Sacrifice this token: Add {C}.\"\n{20}: Cast any number of Eldrazi spells from among cards you own outside the game without paying their mana costs.",
+          "image": "https://api.scryfall.com/cards/named?exact=Spawnsire%20of%20Ulamog&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "6a290adf-7b75-451e-bb79-9c13e10b38aa",
+        "cardName": "Spawn of Mayhem",
+        "confidence": 0.5,
+        "needsReview": true,
+        "card": {
+          "name": "Spawn of Mayhem",
+          "manaCost": "{2}{B}{B}",
+          "typeLine": "Creature — Demon",
+          "oracleText": "Spectacle {1}{B}{B} (You may cast this spell for its spectacle cost rather than its mana cost if an opponent lost life this turn.)\nFlying, trample\nAt the beginning of your upkeep, this creature deals 1 damage to each player. Then if you have 10 or less life, put a +1/+1 counter on this creature.",
+          "image": "https://api.scryfall.com/cards/named?exact=Spawn%20of%20Mayhem&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3590.34,
+    "end": 3620.34,
+    "cardId": "112322ad-8f66-4cd4-98a1-f425d61a69ce",
+    "cardName": "True-Name Nemesis",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "True-Name Nemesis",
+      "manaCost": "{1}{U}{U}",
+      "typeLine": "Creature — Merfolk Rogue",
+      "oracleText": "As this creature enters, choose a player.\nThis creature has protection from the chosen player.",
+      "image": "https://api.scryfall.com/cards/named?exact=True-Name%20Nemesis&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3605.5,
+    "end": 3635.5,
+    "cardId": "1202725c-170b-42d7-9f82-a431a987f30e",
+    "cardName": "Jaws, Relentless Predator",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Jaws, Relentless Predator",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Shark",
+      "oracleText": "Trample, haste\nWhenever Jaws deals combat damage to a player, create that many Blood tokens. (They're artifacts with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\nWhenever a noncreature artifact is sacrificed or destroyed, Jaws deals 1 damage to each opponent.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jaws%2C%20Relentless%20Predator&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3620.3,
+    "end": 3650.3,
+    "cardId": "a0b97e33-2d0c-4800-a9f5-9cd9be651ea8",
+    "cardName": "Ice Storm",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ice Storm",
+      "manaCost": "{2}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Destroy target land.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ice%20Storm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3628.34,
+    "end": 3658.34,
+    "cardId": "a0b97e33-2d0c-4800-a9f5-9cd9be651ea8",
+    "cardName": "Ice Storm",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ice Storm",
+      "manaCost": "{2}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Destroy target land.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ice%20Storm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3630.86,
+    "end": 3660.86,
+    "cardId": "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+    "cardName": "Stone Rain",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Stone Rain",
+      "manaCost": "{2}{R}",
+      "typeLine": "Sorcery",
+      "oracleText": "Destroy target land.",
+      "image": "https://api.scryfall.com/cards/named?exact=Stone%20Rain&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3634.56,
+    "end": 3664.56,
+    "cardId": "1202725c-170b-42d7-9f82-a431a987f30e",
+    "cardName": "Jaws, Relentless Predator",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Jaws, Relentless Predator",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Shark",
+      "oracleText": "Trample, haste\nWhenever Jaws deals combat damage to a player, create that many Blood tokens. (They're artifacts with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\nWhenever a noncreature artifact is sacrificed or destroyed, Jaws deals 1 damage to each opponent.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jaws%2C%20Relentless%20Predator&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3664.18,
+    "end": 3694.18,
+    "cardId": "1202725c-170b-42d7-9f82-a431a987f30e",
+    "cardName": "Jaws, Relentless Predator",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Jaws, Relentless Predator",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Shark",
+      "oracleText": "Trample, haste\nWhenever Jaws deals combat damage to a player, create that many Blood tokens. (They're artifacts with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\nWhenever a noncreature artifact is sacrificed or destroyed, Jaws deals 1 damage to each opponent.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jaws%2C%20Relentless%20Predator&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3669.2,
+    "end": 3699.2,
+    "cardId": "1202725c-170b-42d7-9f82-a431a987f30e",
+    "cardName": "Jaws, Relentless Predator",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Jaws, Relentless Predator",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Shark",
+      "oracleText": "Trample, haste\nWhenever Jaws deals combat damage to a player, create that many Blood tokens. (They're artifacts with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\nWhenever a noncreature artifact is sacrificed or destroyed, Jaws deals 1 damage to each opponent.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jaws%2C%20Relentless%20Predator&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3698.72,
+    "end": 3728.72,
+    "cardId": "112322ad-8f66-4cd4-98a1-f425d61a69ce",
+    "cardName": "True-Name Nemesis",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "True-Name Nemesis",
+      "manaCost": "{1}{U}{U}",
+      "typeLine": "Creature — Merfolk Rogue",
+      "oracleText": "As this creature enters, choose a player.\nThis creature has protection from the chosen player.",
+      "image": "https://api.scryfall.com/cards/named?exact=True-Name%20Nemesis&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3702.24,
+    "end": 3732.24,
+    "cardId": "112322ad-8f66-4cd4-98a1-f425d61a69ce",
+    "cardName": "True-Name Nemesis",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "True-Name Nemesis",
+      "manaCost": "{1}{U}{U}",
+      "typeLine": "Creature — Merfolk Rogue",
+      "oracleText": "As this creature enters, choose a player.\nThis creature has protection from the chosen player.",
+      "image": "https://api.scryfall.com/cards/named?exact=True-Name%20Nemesis&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3712.56,
+    "end": 3742.56,
+    "cardId": "112322ad-8f66-4cd4-98a1-f425d61a69ce",
+    "cardName": "True-Name Nemesis",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "True-Name Nemesis",
+      "manaCost": "{1}{U}{U}",
+      "typeLine": "Creature — Merfolk Rogue",
+      "oracleText": "As this creature enters, choose a player.\nThis creature has protection from the chosen player.",
+      "image": "https://api.scryfall.com/cards/named?exact=True-Name%20Nemesis&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3726.86,
+    "end": 3756.86,
+    "cardId": "112322ad-8f66-4cd4-98a1-f425d61a69ce",
+    "cardName": "True-Name Nemesis",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "True-Name Nemesis",
+      "manaCost": "{1}{U}{U}",
+      "typeLine": "Creature — Merfolk Rogue",
+      "oracleText": "As this creature enters, choose a player.\nThis creature has protection from the chosen player.",
+      "image": "https://api.scryfall.com/cards/named?exact=True-Name%20Nemesis&format=image&version=normal"
+    }
+  }
+]

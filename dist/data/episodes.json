@@ -1,5 +1,29 @@
 [
   {
+    "id": "reanimation-graveyard-series",
+    "title": "Reanimation | Graveyard Series",
+    "published": "2026-12-17T06:12:00.000Z",
+    "duration": 7891,
+    "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/364-Reanimator_mixdown.mp3?dest-id=534396",
+    "episodeUrl": "https://legendarycreaturepocast.libsyn.com/reanimation-graveyard-series",
+    "artwork": "https://static.libsyn.com/p/assets/4/6/7/2/467246a1a94e3990e55e3c100dce7605/364-Thumbnail_2000x2000.png",
+    "processed": true,
+    "source": "Legendary Creature Podcast RSS",
+    "cueSheet": "./data/reanimation-graveyard-series.cues.json"
+  },
+  {
+    "id": "what-did-we-do-with-edh-in-2026",
+    "title": "What Did We Do with EDH in 2026?",
+    "published": "2026-12-08T07:00:00.000Z",
+    "duration": 9601,
+    "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/363-Magic_Reflections_of_2026_mixdown.mp3?dest-id=534396",
+    "episodeUrl": "https://legendarycreaturepocast.libsyn.com/what-did-we-do-with-edh-in-2026",
+    "artwork": "https://static.libsyn.com/p/assets/a/e/b/b/aebbe239e29faf8fe55e3c100dce7605/363-Thumbnail_2000x2000.png",
+    "processed": true,
+    "source": "Legendary Creature Podcast RSS",
+    "cueSheet": "./data/what-did-we-do-with-edh-in-2026.cues.json"
+  },
+  {
     "id": "card-adoption-retrospective",
     "title": "Card Adoption Retrospective",
     "published": "2026-11-24T07:29:00.000Z",
@@ -206,28 +230,6 @@
     "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/345-Bumbleflower_to_Pasture_mixdown.mp3?dest-id=534396",
     "episodeUrl": "https://legendarycreaturepocast.libsyn.com/ms-bumbleflower-put-to-pasture",
     "artwork": "https://static.libsyn.com/p/assets/b/b/c/6/bbc635d15ab7f36ad959afa2a1bf1c87/345-Thumbnail_2000x2000-20260614-z3yz43cxxp.jpg",
-    "processed": false,
-    "source": "Legendary Creature Podcast RSS"
-  },
-  {
-    "id": "directives-an-exploration-in-deck-complexity",
-    "title": "Directives | An Exploration in Deck Complexity",
-    "published": "2026-05-26T04:40:00.000Z",
-    "duration": 7111,
-    "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/344-Dual_Themes_mixdown.mp3?dest-id=534396",
-    "episodeUrl": "https://legendarycreaturepocast.libsyn.com/directives-an-exploration-in-deck-complexity",
-    "artwork": "https://static.libsyn.com/p/assets/1/6/c/a/16cac400dae6d9eb16c3140a3186d450/344_Thumbnail_2000x2000.png",
-    "processed": false,
-    "source": "Legendary Creature Podcast RSS"
-  },
-  {
-    "id": "secrets-of-strixhaven-cards-for-the-99",
-    "title": "Secrets of Strixhaven | Cards for the 99",
-    "published": "2026-05-20T21:19:00.000Z",
-    "duration": 9098,
-    "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/sos99review_mixdown.mp3?dest-id=534396",
-    "episodeUrl": "https://legendarycreaturepocast.libsyn.com/secrets-of-strixhaven-cards-for-the-99",
-    "artwork": "https://static.libsyn.com/p/assets/6/f/b/6/6fb638cc13f79be9d959afa2a1bf1c87/343_Thumbnail_2000x2000-20260521-a3uw31bgvh.png",
     "processed": false,
     "source": "Legendary Creature Podcast RSS"
   }

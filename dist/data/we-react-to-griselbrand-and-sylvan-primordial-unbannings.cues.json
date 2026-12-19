@@ -1,0 +1,4377 @@
+[
+  {
+    "track": "mentioned",
+    "start": 56.82,
+    "end": 86.82,
+    "cardId": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+    "cardName": "Rhystic Study",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Rhystic Study",
+      "manaCost": "{2}{U}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Rhystic%20Study&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 108.92,
+    "end": 138.92000000000002,
+    "cardId": "d17d071d-dbee-4d65-8435-137f35cd89ca",
+    "cardName": "Sundering Titan",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sundering Titan",
+      "manaCost": "{8}",
+      "typeLine": "Artifact Creature — Golem",
+      "oracleText": "When this creature enters or leaves the battlefield, choose a land of each basic land type, then destroy those lands.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sundering%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 119.72,
+    "end": 149.72,
+    "cardId": "d17d071d-dbee-4d65-8435-137f35cd89ca",
+    "cardName": "Sundering Titan",
+    "confidence": 0.85,
+    "needsReview": true,
+    "card": {
+      "name": "Sundering Titan",
+      "manaCost": "{8}",
+      "typeLine": "Artifact Creature — Golem",
+      "oracleText": "When this creature enters or leaves the battlefield, choose a land of each basic land type, then destroy those lands.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sundering%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 131,
+    "end": 161,
+    "cardId": "23216e59-f147-4bb7-a698-12777c2f8584",
+    "cardName": "Jeweled Lotus",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Jeweled Lotus",
+      "manaCost": "{0}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}, Sacrifice this artifact: Add three mana of any one color. Spend this mana only to cast your commander.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jeweled%20Lotus&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 277.82,
+    "end": 307.82,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 279.78,
+    "end": 309.78,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 294.3,
+    "end": 324.3,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 316.94,
+    "end": 346.94,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 318.14,
+    "end": 348.14,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 322.92,
+    "end": 352.92,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 332.48,
+    "end": 362.48,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 348.16,
+    "end": 378.16,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 350.6,
+    "end": 380.6,
+    "cardId": "299fc083-0834-4064-8344-f895aff68867",
+    "cardName": "Entomb",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Entomb",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Search your library for a card, put that card into your graveyard, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Entomb&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 353.1,
+    "end": 383.1,
+    "cardId": "299fc083-0834-4064-8344-f895aff68867",
+    "cardName": "Entomb",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Entomb",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Search your library for a card, put that card into your graveyard, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Entomb&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 362.48,
+    "end": 392.48,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 387.64,
+    "end": 417.64,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 462.18,
+    "end": 492.18,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 499.32,
+    "end": 529.3199999999999,
+    "cardId": "e7aee670-e6ac-4b3a-b3d1-7b7013db8f3d",
+    "cardName": "Sneak Attack",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sneak Attack",
+      "manaCost": "{3}{R}",
+      "typeLine": "Enchantment",
+      "oracleText": "{R}: You may put a creature card from your hand onto the battlefield. That creature gains haste. Sacrifice the creature at the beginning of the next end step.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sneak%20Attack&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 550.26,
+    "end": 580.26,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 554.58,
+    "end": 584.58,
+    "cardId": "a69265b2-0e37-4d86-866e-e4a923233b4d",
+    "cardName": "Expropriate",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Expropriate",
+      "manaCost": "{7}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Council's dilemma — Starting with you, each player votes for time or money. For each time vote, take an extra turn after this one. For each money vote, choose a permanent owned by the voter and gain control of it. Exile Expropriate.",
+      "image": "https://api.scryfall.com/cards/named?exact=Expropriate&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 565.7,
+    "end": 595.7,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 638.9,
+    "end": 668.9,
+    "cardId": "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+    "cardName": "Dark Ritual",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Dark Ritual",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Add {B}{B}{B}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dark%20Ritual&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 646.04,
+    "end": 676.04,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 654.12,
+    "end": 684.12,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 671.4,
+    "end": 701.4,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 676.78,
+    "end": 706.78,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 696.66,
+    "end": 726.66,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 698.52,
+    "end": 728.52,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 699.78,
+    "end": 729.78,
+    "cardId": "c97957a2-8310-4cff-8aad-871b7901d124",
+    "cardName": "Caretaker's Talent",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Caretaker's Talent",
+      "manaCost": "{2}{W}",
+      "typeLine": "Enchantment — Class",
+      "oracleText": "(Gain the next level as a sorcery to add its ability.)\nWhenever one or more tokens you control enter, draw a card. This ability triggers only once each turn.\n{W}: Level 2\nWhen this Class becomes level 2, create a token that's a copy of target token you control.\n{3}{W}: Level 3\nCreature tokens you control get +2/+2.",
+      "image": "https://api.scryfall.com/cards/named?exact=Caretaker's%20Talent&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 708.88,
+    "end": 738.88,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 737.04,
+    "end": 767.04,
+    "cardId": "82004860-e589-4e38-8d61-8c0210e4ea39",
+    "cardName": "Demonic Tutor",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Demonic Tutor",
+      "manaCost": "{1}{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Search your library for a card, put that card into your hand, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Demonic%20Tutor&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 739.02,
+    "end": 769.02,
+    "cardId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://api.scryfall.com/cards/named?exact=Orcish%20Bowmasters&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3",
+        "cardName": "Orcish Bowmasters",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Orcish Bowmasters",
+          "manaCost": "{1}{B}",
+          "typeLine": "Creature — Orc Archer",
+          "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+          "image": "https://api.scryfall.com/cards/named?exact=Orcish%20Bowmasters&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "1a85ba2b-ae10-4917-954a-7709b75a9740",
+        "cardName": "Tainted Pact",
+        "confidence": 0.93,
+        "needsReview": true,
+        "card": {
+          "name": "Tainted Pact",
+          "manaCost": "{1}{B}",
+          "typeLine": "Instant",
+          "oracleText": "Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.",
+          "image": "https://api.scryfall.com/cards/named?exact=Tainted%20Pact&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 742.56,
+    "end": 772.56,
+    "cardId": "1f438b8f-fe23-4f3b-ab2e-f6c33676c462",
+    "cardName": "Opposition Agent",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Opposition Agent",
+      "manaCost": "{2}{B}",
+      "typeLine": "Creature — Human Rogue",
+      "oracleText": "Flash\nYou control your opponents while they're searching their libraries.\nWhile an opponent is searching their library, they exile each card they find. You may play those cards for as long as they remain exiled, and you may spend mana as though it were mana of any color to cast them.",
+      "image": "https://api.scryfall.com/cards/named?exact=Opposition%20Agent&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 749.96,
+    "end": 779.96,
+    "cardId": "7358e164-5704-4e78-9b21-6a9bf2a968ce",
+    "cardName": "Cabal Coffers",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Cabal Coffers",
+      "typeLine": "Land",
+      "oracleText": "{2}, {T}: Add {B} for each Swamp you control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Cabal%20Coffers&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 772.52,
+    "end": 802.52,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 777.4,
+    "end": 807.4,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 782.16,
+    "end": 812.16,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 800.74,
+    "end": 830.74,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 822.48,
+    "end": 852.48,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 847,
+    "end": 877,
+    "cardId": "e7aee670-e6ac-4b3a-b3d1-7b7013db8f3d",
+    "cardName": "Sneak Attack",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sneak Attack",
+      "manaCost": "{3}{R}",
+      "typeLine": "Enchantment",
+      "oracleText": "{R}: You may put a creature card from your hand onto the battlefield. That creature gains haste. Sacrifice the creature at the beginning of the next end step.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sneak%20Attack&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 886.64,
+    "end": 916.64,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+        "cardName": "Griselbrand",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Griselbrand",
+          "manaCost": "{4}{B}{B}{B}{B}",
+          "typeLine": "Legendary Creature — Demon",
+          "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+          "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+        "cardName": "Sylvan Primordial",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Sylvan Primordial",
+          "manaCost": "{5}{G}{G}",
+          "typeLine": "Creature — Avatar",
+          "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+          "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 925.78,
+    "end": 955.78,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 958.16,
+    "end": 988.16,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1029.36,
+    "end": 1059.36,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1040.1,
+    "end": 1070.1,
+    "cardId": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "cardName": "Black Lotus",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Black Lotus",
+      "manaCost": "{0}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Black%20Lotus&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1043.42,
+    "end": 1073.42,
+    "cardId": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "cardName": "Black Lotus",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Black Lotus",
+      "manaCost": "{0}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Black%20Lotus&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1048.74,
+    "end": 1078.74,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1060.4,
+    "end": 1090.4,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1112.66,
+    "end": 1142.66,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1148.4,
+    "end": 1178.4,
+    "cardId": "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
+    "cardName": "Baneslayer Angel",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Baneslayer Angel",
+      "manaCost": "{3}{W}{W}",
+      "typeLine": "Creature — Angel",
+      "oracleText": "Flying, first strike, lifelink, protection from Demons and from Dragons",
+      "image": "https://api.scryfall.com/cards/named?exact=Baneslayer%20Angel&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1222.5,
+    "end": 1252.5,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1226.76,
+    "end": 1256.76,
+    "cardId": "7358e164-5704-4e78-9b21-6a9bf2a968ce",
+    "cardName": "Cabal Coffers",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Cabal Coffers",
+      "typeLine": "Land",
+      "oracleText": "{2}, {T}: Add {B} for each Swamp you control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Cabal%20Coffers&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1247.78,
+    "end": 1277.78,
+    "cardId": "5e816472-561d-43d1-ad28-80a829e2a91a",
+    "cardName": "Iona, Shield of Emeria",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Iona, Shield of Emeria",
+      "manaCost": "{6}{W}{W}{W}",
+      "typeLine": "Legendary Creature — Angel",
+      "oracleText": "Flying\nAs Iona enters, choose a color.\nYour opponents can't cast spells of the chosen color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Iona%2C%20Shield%20of%20Emeria&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1253.48,
+    "end": 1283.48,
+    "cardId": "5e816472-561d-43d1-ad28-80a829e2a91a",
+    "cardName": "Iona, Shield of Emeria",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Iona, Shield of Emeria",
+      "manaCost": "{6}{W}{W}{W}",
+      "typeLine": "Legendary Creature — Angel",
+      "oracleText": "Flying\nAs Iona enters, choose a color.\nYour opponents can't cast spells of the chosen color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Iona%2C%20Shield%20of%20Emeria&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1260.76,
+    "end": 1290.76,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1291.34,
+    "end": 1321.34,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1296.82,
+    "end": 1326.82,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1308.94,
+    "end": 1338.94,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1342.86,
+    "end": 1372.86,
+    "cardId": "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+    "cardName": "Primeval Titan",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Primeval Titan",
+      "manaCost": "{4}{G}{G}",
+      "typeLine": "Creature — Giant",
+      "oracleText": "Trample\nWhenever this creature enters or attacks, you may search your library for up to two land cards, put them onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Primeval%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1346.72,
+    "end": 1376.72,
+    "cardId": "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+    "cardName": "Primeval Titan",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Primeval Titan",
+      "manaCost": "{4}{G}{G}",
+      "typeLine": "Creature — Giant",
+      "oracleText": "Trample\nWhenever this creature enters or attacks, you may search your library for up to two land cards, put them onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Primeval%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1351.22,
+    "end": 1381.22,
+    "cardId": "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+    "cardName": "Primeval Titan",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Primeval Titan",
+      "manaCost": "{4}{G}{G}",
+      "typeLine": "Creature — Giant",
+      "oracleText": "Trample\nWhenever this creature enters or attacks, you may search your library for up to two land cards, put them onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Primeval%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1356.04,
+    "end": 1386.04,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1361.38,
+    "end": 1391.38,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1442.78,
+    "end": 1472.78,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1524.66,
+    "end": 1554.66,
+    "cardId": "d07dbd41-b2c1-4ed0-a781-74dde481518b",
+    "cardName": "Rampant, Growth",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Rampant, Growth",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Spell commander (This card can be your commander. In Limited, it can partner like other monocolored legends.)\nSearch your library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Rampant%2C%20Growth&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1526.52,
+    "end": 1556.52,
+    "cardId": "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+    "cardName": "Explosive Vegetation",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Explosive Vegetation",
+      "manaCost": "{3}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Explosive%20Vegetation&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1529.56,
+    "end": 1559.56,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1553.76,
+    "end": 1583.76,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1557.62,
+    "end": 1587.62,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+        "cardName": "Sol Ring",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Sol Ring",
+          "manaCost": "{1}",
+          "typeLine": "Artifact",
+          "oracleText": "{T}: Add {C}{C}.",
+          "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+        "cardName": "Sylvan Primordial",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Sylvan Primordial",
+          "manaCost": "{5}{G}{G}",
+          "typeLine": "Creature — Avatar",
+          "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+          "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1561.86,
+    "end": 1591.86,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1566.4,
+    "end": 1596.4,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1583.28,
+    "end": 1613.28,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1608.22,
+    "end": 1638.22,
+    "cardId": "d17d071d-dbee-4d65-8435-137f35cd89ca",
+    "cardName": "Sundering Titan",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sundering Titan",
+      "manaCost": "{8}",
+      "typeLine": "Artifact Creature — Golem",
+      "oracleText": "When this creature enters or leaves the battlefield, choose a land of each basic land type, then destroy those lands.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sundering%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1613.04,
+    "end": 1643.04,
+    "cardId": "d17d071d-dbee-4d65-8435-137f35cd89ca",
+    "cardName": "Sundering Titan",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sundering Titan",
+      "manaCost": "{8}",
+      "typeLine": "Artifact Creature — Golem",
+      "oracleText": "When this creature enters or leaves the battlefield, choose a land of each basic land type, then destroy those lands.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sundering%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1663.6,
+    "end": 1693.6,
+    "cardId": "078def07-ae5d-4591-8db6-d156834aab97",
+    "cardName": "Etali, Primal Storm",
+    "confidence": 0.903,
+    "needsReview": true,
+    "card": {
+      "name": "Etali, Primal Storm",
+      "manaCost": "{4}{R}{R}",
+      "typeLine": "Legendary Creature — Elder Dinosaur",
+      "oracleText": "Whenever Etali attacks, exile the top card of each player's library, then you may cast any number of spells from among those cards without paying their mana costs.",
+      "image": "https://api.scryfall.com/cards/named?exact=Etali%2C%20Primal%20Storm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1674.02,
+    "end": 1704.02,
+    "cardId": "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
+    "cardName": "Hullbreaker Horror",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Hullbreaker Horror",
+      "manaCost": "{5}{U}{U}",
+      "typeLine": "Creature — Kraken Horror",
+      "oracleText": "Flash\nThis spell can't be countered.\nWhenever you cast a spell, choose up to one —\n• Return target spell you don't control to its owner's hand.\n• Return target nonland permanent to its owner's hand.",
+      "image": "https://api.scryfall.com/cards/named?exact=Hullbreaker%20Horror&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1676.26,
+    "end": 1706.26,
+    "cardId": "dff3f4c7-f792-4ca3-9b0a-0738e70664d9",
+    "cardName": "Old Gnawbone",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Old Gnawbone",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Legendary Creature — Dragon",
+      "oracleText": "Flying\nWhenever a creature you control deals combat damage to a player, create that many Treasure tokens.",
+      "image": "https://api.scryfall.com/cards/named?exact=Old%20Gnawbone&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1678.72,
+    "end": 1708.72,
+    "cardId": "8b610f8f-c8dd-4eeb-bc6e-3bc706d5f63e",
+    "cardName": "Nyxbloom Ancient",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Nyxbloom Ancient",
+      "manaCost": "{4}{G}{G}{G}",
+      "typeLine": "Enchantment Creature — Elemental",
+      "oracleText": "Trample\nIf you tap a permanent for mana, it produces three times as much of that mana instead.",
+      "image": "https://api.scryfall.com/cards/named?exact=Nyxbloom%20Ancient&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1684.42,
+    "end": 1714.42,
+    "cardId": "078def07-ae5d-4591-8db6-d156834aab97",
+    "cardName": "Etali, Primal Storm",
+    "confidence": 0.903,
+    "needsReview": true,
+    "card": {
+      "name": "Etali, Primal Storm",
+      "manaCost": "{4}{R}{R}",
+      "typeLine": "Legendary Creature — Elder Dinosaur",
+      "oracleText": "Whenever Etali attacks, exile the top card of each player's library, then you may cast any number of spells from among those cards without paying their mana costs.",
+      "image": "https://api.scryfall.com/cards/named?exact=Etali%2C%20Primal%20Storm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1686.1,
+    "end": 1716.1,
+    "cardId": "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
+    "cardName": "Hullbreaker Horror",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Hullbreaker Horror",
+      "manaCost": "{5}{U}{U}",
+      "typeLine": "Creature — Kraken Horror",
+      "oracleText": "Flash\nThis spell can't be countered.\nWhenever you cast a spell, choose up to one —\n• Return target spell you don't control to its owner's hand.\n• Return target nonland permanent to its owner's hand.",
+      "image": "https://api.scryfall.com/cards/named?exact=Hullbreaker%20Horror&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1689.52,
+    "end": 1719.52,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1705.74,
+    "end": 1735.74,
+    "cardId": "078def07-ae5d-4591-8db6-d156834aab97",
+    "cardName": "Etali, Primal Storm",
+    "confidence": 0.903,
+    "needsReview": true,
+    "card": {
+      "name": "Etali, Primal Storm",
+      "manaCost": "{4}{R}{R}",
+      "typeLine": "Legendary Creature — Elder Dinosaur",
+      "oracleText": "Whenever Etali attacks, exile the top card of each player's library, then you may cast any number of spells from among those cards without paying their mana costs.",
+      "image": "https://api.scryfall.com/cards/named?exact=Etali%2C%20Primal%20Storm&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "078def07-ae5d-4591-8db6-d156834aab97",
+        "cardName": "Etali, Primal Storm",
+        "confidence": 0.903,
+        "needsReview": true,
+        "card": {
+          "name": "Etali, Primal Storm",
+          "manaCost": "{4}{R}{R}",
+          "typeLine": "Legendary Creature — Elder Dinosaur",
+          "oracleText": "Whenever Etali attacks, exile the top card of each player's library, then you may cast any number of spells from among those cards without paying their mana costs.",
+          "image": "https://api.scryfall.com/cards/named?exact=Etali%2C%20Primal%20Storm&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+        "cardName": "Sylvan Primordial",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Sylvan Primordial",
+          "manaCost": "{5}{G}{G}",
+          "typeLine": "Creature — Avatar",
+          "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+          "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1712.04,
+    "end": 1742.04,
+    "cardId": "078def07-ae5d-4591-8db6-d156834aab97",
+    "cardName": "Etali, Primal Storm",
+    "confidence": 0.903,
+    "needsReview": true,
+    "card": {
+      "name": "Etali, Primal Storm",
+      "manaCost": "{4}{R}{R}",
+      "typeLine": "Legendary Creature — Elder Dinosaur",
+      "oracleText": "Whenever Etali attacks, exile the top card of each player's library, then you may cast any number of spells from among those cards without paying their mana costs.",
+      "image": "https://api.scryfall.com/cards/named?exact=Etali%2C%20Primal%20Storm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1726.94,
+    "end": 1756.94,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1737.18,
+    "end": 1767.18,
+    "cardId": "d07dbd41-b2c1-4ed0-a781-74dde481518b",
+    "cardName": "Rampant, Growth",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Rampant, Growth",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Spell commander (This card can be your commander. In Limited, it can partner like other monocolored legends.)\nSearch your library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Rampant%2C%20Growth&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1769.68,
+    "end": 1799.68,
+    "cardId": "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+    "cardName": "Lotus Cobra",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lotus Cobra",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Snake",
+      "oracleText": "Landfall — Whenever a land you control enters, add one mana of any color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Lotus%20Cobra&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+        "cardName": "Lotus Cobra",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Lotus Cobra",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Snake",
+          "oracleText": "Landfall — Whenever a land you control enters, add one mana of any color.",
+          "image": "https://api.scryfall.com/cards/named?exact=Lotus%20Cobra&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "8a3ad2ef-8bcb-40c0-85de-f03328c2b644",
+        "cardName": "Springheart Nantuko",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Springheart Nantuko",
+          "manaCost": "{1}{G}",
+          "typeLine": "Enchantment Creature — Insect Monk",
+          "oracleText": "Bestow {1}{G}\nEnchanted creature gets +1/+1.\nLandfall — Whenever a land you control enters, you may pay {1}{G} if this permanent is attached to a creature you control. If you do, create a token that's a copy of that creature. If you didn't create a token this way, create a 1/1 green Insect creature token.",
+          "image": "https://api.scryfall.com/cards/named?exact=Springheart%20Nantuko&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1806.22,
+    "end": 1836.22,
+    "cardId": "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+    "cardName": "Primeval Titan",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Primeval Titan",
+      "manaCost": "{4}{G}{G}",
+      "typeLine": "Creature — Giant",
+      "oracleText": "Trample\nWhenever this creature enters or attacks, you may search your library for up to two land cards, put them onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Primeval%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1813.38,
+    "end": 1843.38,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1822.8,
+    "end": 1852.8,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1831.18,
+    "end": 1861.18,
+    "cardId": "b981af39-4ee6-4fbc-9a89-618dcad9dfbf",
+    "cardName": "The Necrobloom",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "The Necrobloom",
+      "manaCost": "{1}{W}{B}{G}",
+      "typeLine": "Legendary Creature — Plant",
+      "oracleText": "Landfall — Whenever a land you control enters, create a 0/1 green Plant creature token. If you control seven or more lands with different names, create a 2/2 black Zombie creature token instead.\nLand cards in your graveyard have dredge 2. (You may return a land card from your graveyard to your hand and mill two cards instead of drawing a card.)",
+      "image": "https://api.scryfall.com/cards/named?exact=The%20Necrobloom&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1838.74,
+    "end": 1868.74,
+    "cardId": "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+    "cardName": "Omnath, Locus of Creation",
+    "confidence": 0.86,
+    "needsReview": true,
+    "card": {
+      "name": "Omnath, Locus of Creation",
+      "manaCost": "{R}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Elemental",
+      "oracleText": "When Omnath enters, draw a card.\nLandfall — Whenever a land you control enters, you gain 4 life if this is the first time this ability has resolved this turn. If it's the second time, add {R}{G}{W}{U}. If it's the third time, Omnath deals 4 damage to each opponent and each planeswalker you don't control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Omnath%2C%20Locus%20of%20Creation&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1840.4,
+    "end": 1870.4,
+    "cardId": "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+    "cardName": "Omnath, Locus of Creation",
+    "confidence": 0.86,
+    "needsReview": true,
+    "card": {
+      "name": "Omnath, Locus of Creation",
+      "manaCost": "{R}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Elemental",
+      "oracleText": "When Omnath enters, draw a card.\nLandfall — Whenever a land you control enters, you gain 4 life if this is the first time this ability has resolved this turn. If it's the second time, add {R}{G}{W}{U}. If it's the third time, Omnath deals 4 damage to each opponent and each planeswalker you don't control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Omnath%2C%20Locus%20of%20Creation&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1864.02,
+    "end": 1894.02,
+    "cardId": "a311daab-40dc-4433-9ed8-feab7c558bbf",
+    "cardName": "Gishath, Sun's Avatar",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Gishath, Sun's Avatar",
+      "manaCost": "{5}{R}{G}{W}",
+      "typeLine": "Legendary Creature — Dinosaur Avatar",
+      "oracleText": "Vigilance, trample, haste\nWhenever Gishath deals combat damage to a player, reveal that many cards from the top of your library. Put any number of Dinosaur creature cards from among them onto the battlefield and the rest on the bottom of your library in a random order.",
+      "image": "https://api.scryfall.com/cards/named?exact=Gishath%2C%20Sun's%20Avatar&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1899.14,
+    "end": 1929.14,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1905.22,
+    "end": 1935.22,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1909.28,
+    "end": 1939.28,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1913.38,
+    "end": 1943.38,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1922.16,
+    "end": 1952.16,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1985.06,
+    "end": 2015.06,
+    "cardId": "8a3ad2ef-8bcb-40c0-85de-f03328c2b644",
+    "cardName": "Springheart Nantuko",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Springheart Nantuko",
+      "manaCost": "{1}{G}",
+      "typeLine": "Enchantment Creature — Insect Monk",
+      "oracleText": "Bestow {1}{G}\nEnchanted creature gets +1/+1.\nLandfall — Whenever a land you control enters, you may pay {1}{G} if this permanent is attached to a creature you control. If you do, create a token that's a copy of that creature. If you didn't create a token this way, create a 1/1 green Insect creature token.",
+      "image": "https://api.scryfall.com/cards/named?exact=Springheart%20Nantuko&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1987.28,
+    "end": 2017.28,
+    "cardId": "24e48968-bfeb-4965-9e06-8b04397fcb53",
+    "cardName": "Glass Golem",
+    "confidence": 0.85,
+    "needsReview": true,
+    "card": {
+      "name": "Glass Golem",
+      "manaCost": "{5}",
+      "typeLine": "Artifact Creature — Golem",
+      "image": "https://api.scryfall.com/cards/named?exact=Glass%20Golem&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1998.66,
+    "end": 2028.66,
+    "cardId": "8a3ad2ef-8bcb-40c0-85de-f03328c2b644",
+    "cardName": "Springheart Nantuko",
+    "confidence": 0.94,
+    "needsReview": false,
+    "card": {
+      "name": "Springheart Nantuko",
+      "manaCost": "{1}{G}",
+      "typeLine": "Enchantment Creature — Insect Monk",
+      "oracleText": "Bestow {1}{G}\nEnchanted creature gets +1/+1.\nLandfall — Whenever a land you control enters, you may pay {1}{G} if this permanent is attached to a creature you control. If you do, create a token that's a copy of that creature. If you didn't create a token this way, create a 1/1 green Insect creature token.",
+      "image": "https://api.scryfall.com/cards/named?exact=Springheart%20Nantuko&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2033.46,
+    "end": 2063.46,
+    "cardId": "75ed6946-e7b1-4bf8-a05c-62a2ba5a6c79",
+    "cardName": "Ral Zarek",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Ral Zarek",
+      "manaCost": "{2}{U}{R}",
+      "typeLine": "Legendary Planeswalker — Ral",
+      "oracleText": "[+1]: Tap target permanent, then untap another target permanent.\n[−2]: Ral Zarek deals 3 damage to any target.\n[−7]: Flip five coins. Take an extra turn after this one for each coin that comes up heads.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ral%20Zarek&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2042.56,
+    "end": 2072.56,
+    "cardId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+    "cardName": "Time Warp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Time Warp",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player takes an extra turn after this one.",
+      "image": "https://api.scryfall.com/cards/named?exact=Time%20Warp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2044.5,
+    "end": 2074.5,
+    "cardId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+    "cardName": "Time Warp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Time Warp",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player takes an extra turn after this one.",
+      "image": "https://api.scryfall.com/cards/named?exact=Time%20Warp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2072.48,
+    "end": 2102.48,
+    "cardId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+    "cardName": "Time Warp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Time Warp",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player takes an extra turn after this one.",
+      "image": "https://api.scryfall.com/cards/named?exact=Time%20Warp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2088.66,
+    "end": 2118.66,
+    "cardId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+    "cardName": "Time Warp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Time Warp",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player takes an extra turn after this one.",
+      "image": "https://api.scryfall.com/cards/named?exact=Time%20Warp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2096.46,
+    "end": 2126.46,
+    "cardId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+    "cardName": "Time Warp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Time Warp",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player takes an extra turn after this one.",
+      "image": "https://api.scryfall.com/cards/named?exact=Time%20Warp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2108.54,
+    "end": 2138.54,
+    "cardId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+    "cardName": "Time Warp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Time Warp",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player takes an extra turn after this one.",
+      "image": "https://api.scryfall.com/cards/named?exact=Time%20Warp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2111.42,
+    "end": 2141.42,
+    "cardId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+    "cardName": "Time Warp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Time Warp",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player takes an extra turn after this one.",
+      "image": "https://api.scryfall.com/cards/named?exact=Time%20Warp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2113.86,
+    "end": 2143.86,
+    "cardId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+    "cardName": "Time Warp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Time Warp",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player takes an extra turn after this one.",
+      "image": "https://api.scryfall.com/cards/named?exact=Time%20Warp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2121.46,
+    "end": 2151.46,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2123.5,
+    "end": 2153.5,
+    "cardId": "95b53836-18aa-451a-992d-2a111deeeab2",
+    "cardName": "Yarok, the Desecrated",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Yarok, the Desecrated",
+      "manaCost": "{2}{B}{G}{U}",
+      "typeLine": "Legendary Creature — Elemental Horror",
+      "oracleText": "Deathtouch, lifelink\nIf a permanent entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+      "image": "https://api.scryfall.com/cards/named?exact=Yarok%2C%20the%20Desecrated&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2125.7,
+    "end": 2155.7,
+    "cardId": "95b53836-18aa-451a-992d-2a111deeeab2",
+    "cardName": "Yarok, the Desecrated",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Yarok, the Desecrated",
+      "manaCost": "{2}{B}{G}{U}",
+      "typeLine": "Legendary Creature — Elemental Horror",
+      "oracleText": "Deathtouch, lifelink\nIf a permanent entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+      "image": "https://api.scryfall.com/cards/named?exact=Yarok%2C%20the%20Desecrated&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2129.48,
+    "end": 2159.48,
+    "cardId": "76678885-3674-443d-b9a2-2a460cf6aac0",
+    "cardName": "Panharmonicon",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Panharmonicon",
+      "manaCost": "{4}",
+      "typeLine": "Artifact",
+      "oracleText": "If an artifact or creature entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+      "image": "https://api.scryfall.com/cards/named?exact=Panharmonicon&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "76678885-3674-443d-b9a2-2a460cf6aac0",
+        "cardName": "Panharmonicon",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Panharmonicon",
+          "manaCost": "{4}",
+          "typeLine": "Artifact",
+          "oracleText": "If an artifact or creature entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+          "image": "https://api.scryfall.com/cards/named?exact=Panharmonicon&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "95b53836-18aa-451a-992d-2a111deeeab2",
+        "cardName": "Yarok, the Desecrated",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Yarok, the Desecrated",
+          "manaCost": "{2}{B}{G}{U}",
+          "typeLine": "Legendary Creature — Elemental Horror",
+          "oracleText": "Deathtouch, lifelink\nIf a permanent entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+          "image": "https://api.scryfall.com/cards/named?exact=Yarok%2C%20the%20Desecrated&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2136.24,
+    "end": 2166.24,
+    "cardId": "95b53836-18aa-451a-992d-2a111deeeab2",
+    "cardName": "Yarok, the Desecrated",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Yarok, the Desecrated",
+      "manaCost": "{2}{B}{G}{U}",
+      "typeLine": "Legendary Creature — Elemental Horror",
+      "oracleText": "Deathtouch, lifelink\nIf a permanent entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+      "image": "https://api.scryfall.com/cards/named?exact=Yarok%2C%20the%20Desecrated&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2141.86,
+    "end": 2171.86,
+    "cardId": "95b53836-18aa-451a-992d-2a111deeeab2",
+    "cardName": "Yarok, the Desecrated",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Yarok, the Desecrated",
+      "manaCost": "{2}{B}{G}{U}",
+      "typeLine": "Legendary Creature — Elemental Horror",
+      "oracleText": "Deathtouch, lifelink\nIf a permanent entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+      "image": "https://api.scryfall.com/cards/named?exact=Yarok%2C%20the%20Desecrated&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2169.7,
+    "end": 2199.7,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2287.56,
+    "end": 2317.56,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2348.1,
+    "end": 2378.1,
+    "cardId": "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+    "cardName": "Armageddon",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Armageddon",
+      "manaCost": "{3}{W}",
+      "typeLine": "Sorcery",
+      "oracleText": "Destroy all lands.",
+      "image": "https://api.scryfall.com/cards/named?exact=Armageddon&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+        "cardName": "Armageddon",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Armageddon",
+          "manaCost": "{3}{W}",
+          "typeLine": "Sorcery",
+          "oracleText": "Destroy all lands.",
+          "image": "https://api.scryfall.com/cards/named?exact=Armageddon&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "59dbc873-72d9-4e7b-9442-2c7b8e8523e1",
+        "cardName": "Ruination",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Ruination",
+          "manaCost": "{3}{R}",
+          "typeLine": "Sorcery",
+          "oracleText": "Destroy all nonbasic lands.",
+          "image": "https://api.scryfall.com/cards/named?exact=Ruination&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2350.78,
+    "end": 2380.78,
+    "cardId": "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+    "cardName": "Blood Moon",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Blood Moon",
+      "manaCost": "{2}{R}",
+      "typeLine": "Enchantment",
+      "oracleText": "Nonbasic lands are Mountains.",
+      "image": "https://api.scryfall.com/cards/named?exact=Blood%20Moon&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+        "cardName": "Blood Moon",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Blood Moon",
+          "manaCost": "{2}{R}",
+          "typeLine": "Enchantment",
+          "oracleText": "Nonbasic lands are Mountains.",
+          "image": "https://api.scryfall.com/cards/named?exact=Blood%20Moon&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "fddc93a2-912e-402a-9d0e-34f778e659ea",
+        "cardName": "Sunder",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Sunder",
+          "manaCost": "{3}{U}{U}",
+          "typeLine": "Instant",
+          "oracleText": "Return all lands to their owners' hands.",
+          "image": "https://api.scryfall.com/cards/named?exact=Sunder&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "1dcbd583-3388-4b34-a7cd-131648aa6abd",
+        "cardName": "Winter Orb",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Winter Orb",
+          "manaCost": "{2}",
+          "typeLine": "Artifact",
+          "oracleText": "As long as this artifact is untapped, players can't untap more than one land during their untap steps.",
+          "image": "https://api.scryfall.com/cards/named?exact=Winter%20Orb&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2393.58,
+    "end": 2423.58,
+    "cardId": "358789f9-7d87-411d-919e-d597da665cbd",
+    "cardName": "Stoneforge Mystic",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Stoneforge Mystic",
+      "manaCost": "{1}{W}",
+      "typeLine": "Creature — Kor Artificer",
+      "oracleText": "When this creature enters, you may search your library for an Equipment card, reveal it, put it into your hand, then shuffle.\n{1}{W}, {T}: You may put an Equipment card from your hand onto the battlefield.",
+      "image": "https://api.scryfall.com/cards/named?exact=Stoneforge%20Mystic&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2405.9,
+    "end": 2435.9,
+    "cardId": "0ee06ed0-717a-4bfa-b634-d00e013c1f16",
+    "cardName": "Lonis, Cryptozoologist",
+    "confidence": 0.87,
+    "needsReview": true,
+    "card": {
+      "name": "Lonis, Cryptozoologist",
+      "manaCost": "{G}{U}",
+      "typeLine": "Legendary Creature — Snake Elf Scout",
+      "oracleText": "Whenever another nontoken creature you control enters, investigate.\n{T}, Sacrifice X Clues: Target opponent reveals the top X cards of their library. You may put a nonland permanent card with mana value X or less from among them onto the battlefield under your control. That player puts the rest on the bottom of their library in a random order.",
+      "image": "https://api.scryfall.com/cards/named?exact=Lonis%2C%20Cryptozoologist&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2411.86,
+    "end": 2441.86,
+    "cardId": "8b21062e-97b0-4967-96df-30e8309f4fba",
+    "cardName": "Kogla, the Titan Ape",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Kogla, the Titan Ape",
+      "manaCost": "{3}{G}{G}{G}",
+      "typeLine": "Legendary Creature — Ape",
+      "oracleText": "When Kogla enters, it fights up to one target creature you don't control.\nWhenever Kogla attacks, destroy target artifact or enchantment defending player controls.\n{1}{G}: Return target Human you control to its owner's hand. Kogla gains indestructible until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Kogla%2C%20the%20Titan%20Ape&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2413.86,
+    "end": 2443.86,
+    "cardId": "0f41cefc-d6ff-4db7-ba35-502b7e081de1",
+    "cardName": "Venser, Shaper Savant",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Venser, Shaper Savant",
+      "manaCost": "{2}{U}{U}",
+      "typeLine": "Legendary Creature — Human Wizard",
+      "oracleText": "Flash (You may cast this spell any time you could cast an instant.)\nWhen Venser enters, return target spell or permanent to its owner's hand.",
+      "image": "https://api.scryfall.com/cards/named?exact=Venser%2C%20Shaper%20Savant&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2415.82,
+    "end": 2445.82,
+    "cardId": "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+    "cardName": "Agent of Treachery",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Agent of Treachery",
+      "manaCost": "{5}{U}{U}",
+      "typeLine": "Creature — Human Rogue",
+      "oracleText": "When this creature enters, gain control of target permanent.\nAt the beginning of your end step, if you control three or more permanents you don't own, draw three cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Agent%20of%20Treachery&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2423.78,
+    "end": 2453.78,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2425.82,
+    "end": 2455.82,
+    "cardId": "8b21062e-97b0-4967-96df-30e8309f4fba",
+    "cardName": "Kogla, the Titan Ape",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Kogla, the Titan Ape",
+      "manaCost": "{3}{G}{G}{G}",
+      "typeLine": "Legendary Creature — Ape",
+      "oracleText": "When Kogla enters, it fights up to one target creature you don't control.\nWhenever Kogla attacks, destroy target artifact or enchantment defending player controls.\n{1}{G}: Return target Human you control to its owner's hand. Kogla gains indestructible until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Kogla%2C%20the%20Titan%20Ape&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2466.54,
+    "end": 2496.54,
+    "cardId": "5e816472-561d-43d1-ad28-80a829e2a91a",
+    "cardName": "Iona, Shield of Emeria",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Iona, Shield of Emeria",
+      "manaCost": "{6}{W}{W}{W}",
+      "typeLine": "Legendary Creature — Angel",
+      "oracleText": "Flying\nAs Iona enters, choose a color.\nYour opponents can't cast spells of the chosen color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Iona%2C%20Shield%20of%20Emeria&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2474.48,
+    "end": 2504.48,
+    "cardId": "d17d071d-dbee-4d65-8435-137f35cd89ca",
+    "cardName": "Sundering Titan",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sundering Titan",
+      "manaCost": "{8}",
+      "typeLine": "Artifact Creature — Golem",
+      "oracleText": "When this creature enters or leaves the battlefield, choose a land of each basic land type, then destroy those lands.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sundering%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2480.38,
+    "end": 2510.38,
+    "cardId": "d17d071d-dbee-4d65-8435-137f35cd89ca",
+    "cardName": "Sundering Titan",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sundering Titan",
+      "manaCost": "{8}",
+      "typeLine": "Artifact Creature — Golem",
+      "oracleText": "When this creature enters or leaves the battlefield, choose a land of each basic land type, then destroy those lands.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sundering%20Titan&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2482.38,
+    "end": 2512.38,
+    "cardId": "23216e59-f147-4bb7-a698-12777c2f8584",
+    "cardName": "Jeweled Lotus",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Jeweled Lotus",
+      "manaCost": "{0}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}, Sacrifice this artifact: Add three mana of any one color. Spend this mana only to cast your commander.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jeweled%20Lotus&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2487.26,
+    "end": 2517.26,
+    "cardId": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+    "cardName": "Rhystic Study",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Rhystic Study",
+      "manaCost": "{2}{U}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Rhystic%20Study&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2490.38,
+    "end": 2520.38,
+    "cardId": "3b21abb0-9a58-4e62-9650-4b04ce2bfb12",
+    "cardName": "Dack Fayden, Helping Hand",
+    "confidence": 0.77,
+    "needsReview": true,
+    "card": {
+      "name": "Dack Fayden, Helping Hand",
+      "manaCost": "{4}{W}{W}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "oracleText": "When Dack Fayden enters, reveal cards from the top of your library until you reveal X creature cards, where X is the number of opponents you have. Put those creature cards onto the battlefield, then shuffle. They're goaded for the rest of the game. For each of those permanents, choose a different opponent. Each opponent gains control of the permanent for which they were chosen.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dack%20Fayden%2C%20Helping%20Hand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2520.38,
+    "end": 2550.38,
+    "cardId": "db266661-f783-4907-9e52-6963eec05431",
+    "cardName": "Hashaton, Scarab's Fist",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Hashaton, Scarab's Fist",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Zombie Wizard",
+      "oracleText": "Whenever you discard a creature card, you may pay {2}{U}. If you do, create a tapped token that's a copy of that card, except it's a 4/4 black Zombie.",
+      "image": "https://api.scryfall.com/cards/named?exact=Hashaton%2C%20Scarab's%20Fist&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2541.62,
+    "end": 2571.62,
+    "cardId": "3b21abb0-9a58-4e62-9650-4b04ce2bfb12",
+    "cardName": "Dack Fayden, Helping Hand",
+    "confidence": 0.77,
+    "needsReview": true,
+    "card": {
+      "name": "Dack Fayden, Helping Hand",
+      "manaCost": "{4}{W}{W}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "oracleText": "When Dack Fayden enters, reveal cards from the top of your library until you reveal X creature cards, where X is the number of opponents you have. Put those creature cards onto the battlefield, then shuffle. They're goaded for the rest of the game. For each of those permanents, choose a different opponent. Each opponent gains control of the permanent for which they were chosen.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dack%20Fayden%2C%20Helping%20Hand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2556.8,
+    "end": 2586.8,
+    "cardId": "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+    "cardName": "Farseek",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Farseek",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Farseek&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2610.38,
+    "end": 2640.38,
+    "cardId": "3e057471-e415-4105-9064-8236a0a5047d",
+    "cardName": "Flash",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Flash",
+      "manaCost": "{1}{U}",
+      "typeLine": "Instant",
+      "oracleText": "You may put a creature card from your hand onto the battlefield. If you do, sacrifice it unless you pay its mana cost reduced by {2}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Flash&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2613.12,
+    "end": 2643.12,
+    "cardId": "1de1b591-a73f-4974-b507-8c63e07a0868",
+    "cardName": "Thassa's Oracle",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Thassa's Oracle",
+      "manaCost": "{U}{U}",
+      "typeLine": "Creature — Merfolk Wizard",
+      "oracleText": "When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Thassa's%20Oracle&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2617.38,
+    "end": 2647.38,
+    "cardId": "3b21abb0-9a58-4e62-9650-4b04ce2bfb12",
+    "cardName": "Dack Fayden, Helping Hand",
+    "confidence": 0.76,
+    "needsReview": true,
+    "card": {
+      "name": "Dack Fayden, Helping Hand",
+      "manaCost": "{4}{W}{W}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "oracleText": "When Dack Fayden enters, reveal cards from the top of your library until you reveal X creature cards, where X is the number of opponents you have. Put those creature cards onto the battlefield, then shuffle. They're goaded for the rest of the game. For each of those permanents, choose a different opponent. Each opponent gains control of the permanent for which they were chosen.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dack%20Fayden%2C%20Helping%20Hand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2649.76,
+    "end": 2679.76,
+    "cardId": "3b21abb0-9a58-4e62-9650-4b04ce2bfb12",
+    "cardName": "Dack Fayden, Helping Hand",
+    "confidence": 0.77,
+    "needsReview": true,
+    "card": {
+      "name": "Dack Fayden, Helping Hand",
+      "manaCost": "{4}{W}{W}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "oracleText": "When Dack Fayden enters, reveal cards from the top of your library until you reveal X creature cards, where X is the number of opponents you have. Put those creature cards onto the battlefield, then shuffle. They're goaded for the rest of the game. For each of those permanents, choose a different opponent. Each opponent gains control of the permanent for which they were chosen.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dack%20Fayden%2C%20Helping%20Hand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2654.36,
+    "end": 2684.36,
+    "cardId": "3b21abb0-9a58-4e62-9650-4b04ce2bfb12",
+    "cardName": "Dack Fayden, Helping Hand",
+    "confidence": 0.77,
+    "needsReview": true,
+    "card": {
+      "name": "Dack Fayden, Helping Hand",
+      "manaCost": "{4}{W}{W}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "oracleText": "When Dack Fayden enters, reveal cards from the top of your library until you reveal X creature cards, where X is the number of opponents you have. Put those creature cards onto the battlefield, then shuffle. They're goaded for the rest of the game. For each of those permanents, choose a different opponent. Each opponent gains control of the permanent for which they were chosen.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dack%20Fayden%2C%20Helping%20Hand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2677.44,
+    "end": 2707.44,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2680.46,
+    "end": 2710.46,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2684.12,
+    "end": 2714.12,
+    "cardId": "7f24c0b7-1d39-48b6-969f-ee97fdf99305",
+    "cardName": "Displacer Beast",
+    "confidence": 0.92,
+    "needsReview": true,
+    "card": {
+      "name": "Displacer Beast",
+      "manaCost": "{2}{U}",
+      "typeLine": "Creature — Cat Beast",
+      "oracleText": "When this creature enters, venture into the dungeon. (Enter the first room or advance to the next room.)\nDisplacement — {3}{U}: Return this creature to its owner's hand.",
+      "image": "https://api.scryfall.com/cards/named?exact=Displacer%20Beast&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2685.98,
+    "end": 2715.98,
+    "cardId": "09ef446c-a13d-49d9-a94c-cd5f5a2d440b",
+    "cardName": "Displacer Kitten",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Displacer Kitten",
+      "manaCost": "{3}{U}",
+      "typeLine": "Creature — Cat Beast",
+      "oracleText": "Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Displacer%20Kitten&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2690.78,
+    "end": 2720.78,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2694.16,
+    "end": 2724.16,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2728.2,
+    "end": 2758.2,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2869.98,
+    "end": 2899.98,
+    "cardId": "44e0ffa3-8915-4c1f-8f1a-4aeea1365f07",
+    "cardName": "Simian Spirit Guide",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Simian Spirit Guide",
+      "manaCost": "{2}{R}",
+      "typeLine": "Creature — Ape Spirit",
+      "oracleText": "Exile this card from your hand: Add {R}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Simian%20Spirit%20Guide&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2871.9,
+    "end": 2901.9,
+    "cardId": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+    "cardName": "Lotus Petal",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lotus Petal",
+      "manaCost": "{0}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}, Sacrifice this artifact: Add one mana of any color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Lotus%20Petal&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3036.12,
+    "end": 3066.12,
+    "cardId": "23467047-6dba-4498-b783-1ebc4f74b8c2",
+    "cardName": "Ancient Tomb",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ancient Tomb",
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}{C}. This land deals 2 damage to you.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ancient%20Tomb&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "23467047-6dba-4498-b783-1ebc4f74b8c2",
+        "cardName": "Ancient Tomb",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Ancient Tomb",
+          "typeLine": "Land",
+          "oracleText": "{T}: Add {C}{C}. This land deals 2 damage to you.",
+          "image": "https://api.scryfall.com/cards/named?exact=Ancient%20Tomb&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+        "cardName": "Chrome Mox",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Chrome Mox",
+          "manaCost": "{0}",
+          "typeLine": "Artifact",
+          "oracleText": "Imprint — When this artifact enters, you may exile a nonartifact, nonland card from your hand.\n{T}: Add one mana of any of the exiled card's colors.",
+          "image": "https://api.scryfall.com/cards/named?exact=Chrome%20Mox&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "7c427c3d-ecd8-45ef-bebd-8f10f4a311db",
+        "cardName": "Gaea's Cradle",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Gaea's Cradle",
+          "typeLine": "Legendary Land",
+          "oracleText": "{T}: Add {G} for each creature you control.",
+          "image": "https://api.scryfall.com/cards/named?exact=Gaea's%20Cradle&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+        "cardName": "Gemstone Caverns",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Gemstone Caverns",
+          "typeLine": "Legendary Land",
+          "oracleText": "If this card is in your opening hand and you're not the starting player, you may begin the game with Gemstone Caverns on the battlefield with a luck counter on it. If you do, exile a card from your hand.\n{T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.",
+          "image": "https://api.scryfall.com/cards/named?exact=Gemstone%20Caverns&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "229d6627-1292-4ae1-8849-b0f956fa6540",
+        "cardName": "Grim Monolith",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Grim Monolith",
+          "manaCost": "{2}",
+          "typeLine": "Artifact",
+          "oracleText": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{4}: Untap this artifact.",
+          "image": "https://api.scryfall.com/cards/named?exact=Grim%20Monolith&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "ee6099b0-fb1f-42f1-b862-7708c6e36d05",
+        "cardName": "Lion's Eye Diamond",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Lion's Eye Diamond",
+          "manaCost": "{0}",
+          "typeLine": "Artifact",
+          "oracleText": "Discard your hand, Sacrifice this artifact: Add three mana of any one color. Activate only as an instant.",
+          "image": "https://api.scryfall.com/cards/named?exact=Lion's%20Eye%20Diamond&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "736892cb-a34b-4bb9-b56c-e26e3db207a2",
+        "cardName": "Mana Vault",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Mana Vault",
+          "manaCost": "{1}",
+          "typeLine": "Artifact",
+          "oracleText": "This artifact doesn't untap during your untap step.\nAt the beginning of your upkeep, you may pay {4}. If you do, untap this artifact.\nAt the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you.\n{T}: Add {C}{C}{C}.",
+          "image": "https://api.scryfall.com/cards/named?exact=Mana%20Vault&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "ba284fe6-bb29-455c-8321-9714a0cdc05e",
+        "cardName": "Mishra's Workshop",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mishra's Workshop",
+          "typeLine": "Land",
+          "oracleText": "{T}: Add {C}{C}{C}. Spend this mana only to cast artifact spells.",
+          "image": "https://api.scryfall.com/cards/named?exact=Mishra's%20Workshop&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "7a43bd27-fdd8-41f0-9bc4-92568f3408f1",
+        "cardName": "Mox Amber",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mox Amber",
+          "manaCost": "{0}",
+          "typeLine": "Legendary Artifact",
+          "oracleText": "{T}: Add one mana of any color among legendary creatures and planeswalkers you control.",
+          "image": "https://api.scryfall.com/cards/named?exact=Mox%20Amber&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+        "cardName": "Mox Diamond",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mox Diamond",
+          "manaCost": "{0}",
+          "typeLine": "Artifact",
+          "oracleText": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
+          "image": "https://api.scryfall.com/cards/named?exact=Mox%20Diamond&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "de2440de-e948-4811-903c-0bbe376ff64d",
+        "cardName": "Mox Opal",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mox Opal",
+          "manaCost": "{0}",
+          "typeLine": "Legendary Artifact",
+          "oracleText": "Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.",
+          "image": "https://api.scryfall.com/cards/named?exact=Mox%20Opal&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "34187c71-6033-4058-aadc-2bc266f762be",
+        "cardName": "Serra's Sanctum",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Serra's Sanctum",
+          "typeLine": "Legendary Land",
+          "oracleText": "{T}: Add {W} for each enchantment you control.",
+          "image": "https://api.scryfall.com/cards/named?exact=Serra's%20Sanctum&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3086.62,
+    "end": 3116.62,
+    "cardId": "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+    "cardName": "Omnath, Locus of Creation",
+    "confidence": 0.86,
+    "needsReview": true,
+    "card": {
+      "name": "Omnath, Locus of Creation",
+      "manaCost": "{R}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Elemental",
+      "oracleText": "When Omnath enters, draw a card.\nLandfall — Whenever a land you control enters, you gain 4 life if this is the first time this ability has resolved this turn. If it's the second time, add {R}{G}{W}{U}. If it's the third time, Omnath deals 4 damage to each opponent and each planeswalker you don't control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Omnath%2C%20Locus%20of%20Creation&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3094.1,
+    "end": 3124.1,
+    "cardId": "09ef446c-a13d-49d9-a94c-cd5f5a2d440b",
+    "cardName": "Displacer Kitten",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Displacer Kitten",
+      "manaCost": "{3}{U}",
+      "typeLine": "Creature — Cat Beast",
+      "oracleText": "Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Displacer%20Kitten&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "09ef446c-a13d-49d9-a94c-cd5f5a2d440b",
+        "cardName": "Displacer Kitten",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Displacer Kitten",
+          "manaCost": "{3}{U}",
+          "typeLine": "Creature — Cat Beast",
+          "oracleText": "Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.",
+          "image": "https://api.scryfall.com/cards/named?exact=Displacer%20Kitten&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "162421d2-8761-437f-bed9-578b61c96f1f",
+        "cardName": "Flickering Hound",
+        "confidence": 0.75,
+        "needsReview": true,
+        "card": {
+          "name": "Flickering Hound",
+          "manaCost": "{3}{W}",
+          "typeLine": "Creature — Dog",
+          "oracleText": "Whenever you cast a creature spell, exile up to one other target creature you control, then return that card to the battlefield under its owner's control.",
+          "image": "https://api.scryfall.com/cards/named?exact=Flickering%20Hound&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3124.76,
+    "end": 3154.76,
+    "cardId": "0c2841bb-038c-4fbf-8360-bc0a1522b58d",
+    "cardName": "Exploration",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Exploration",
+      "manaCost": "{G}",
+      "typeLine": "Enchantment",
+      "oracleText": "You may play an additional land on each of your turns.",
+      "image": "https://api.scryfall.com/cards/named?exact=Exploration&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3143.64,
+    "end": 3173.64,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3154.1,
+    "end": 3184.1,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3165.32,
+    "end": 3195.32,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3174.98,
+    "end": 3204.98,
+    "cardId": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "cardName": "Sol Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sol Ring",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sol%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3433.96,
+    "end": 3463.96,
+    "cardId": "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+    "cardName": "Armageddon",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Armageddon",
+      "manaCost": "{3}{W}",
+      "typeLine": "Sorcery",
+      "oracleText": "Destroy all lands.",
+      "image": "https://api.scryfall.com/cards/named?exact=Armageddon&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3474.58,
+    "end": 3504.58,
+    "cardId": "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+    "cardName": "Strip Mine",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Strip Mine",
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target land.",
+      "image": "https://api.scryfall.com/cards/named?exact=Strip%20Mine&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3489.3,
+    "end": 3519.3,
+    "cardId": "109cdefd-e8cc-4ac7-b6ba-2cfdef8d780f",
+    "cardName": "Icetill Explorer",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Icetill Explorer",
+      "manaCost": "{2}{G}{G}",
+      "typeLine": "Creature — Insect Scout",
+      "oracleText": "You may play an additional land on each of your turns.\nYou may play lands from your graveyard.\nLandfall — Whenever a land you control enters, mill a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Icetill%20Explorer&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "109cdefd-e8cc-4ac7-b6ba-2cfdef8d780f",
+        "cardName": "Icetill Explorer",
+        "confidence": 0.98,
+        "needsReview": false,
+        "card": {
+          "name": "Icetill Explorer",
+          "manaCost": "{2}{G}{G}",
+          "typeLine": "Creature — Insect Scout",
+          "oracleText": "You may play an additional land on each of your turns.\nYou may play lands from your graveyard.\nLandfall — Whenever a land you control enters, mill a card.",
+          "image": "https://api.scryfall.com/cards/named?exact=Icetill%20Explorer&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+        "cardName": "Strip Mine",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Strip Mine",
+          "typeLine": "Land",
+          "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target land.",
+          "image": "https://api.scryfall.com/cards/named?exact=Strip%20Mine&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3494.78,
+    "end": 3524.78,
+    "cardId": "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+    "cardName": "Strip Mine",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Strip Mine",
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target land.",
+      "image": "https://api.scryfall.com/cards/named?exact=Strip%20Mine&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3499.74,
+    "end": 3529.74,
+    "cardId": "109cdefd-e8cc-4ac7-b6ba-2cfdef8d780f",
+    "cardName": "Icetill Explorer",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Icetill Explorer",
+      "manaCost": "{2}{G}{G}",
+      "typeLine": "Creature — Insect Scout",
+      "oracleText": "You may play an additional land on each of your turns.\nYou may play lands from your graveyard.\nLandfall — Whenever a land you control enters, mill a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Icetill%20Explorer&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3502.02,
+    "end": 3532.02,
+    "cardId": "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+    "cardName": "Strip Mine",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Strip Mine",
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target land.",
+      "image": "https://api.scryfall.com/cards/named?exact=Strip%20Mine&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3506.8,
+    "end": 3536.8,
+    "cardId": "109cdefd-e8cc-4ac7-b6ba-2cfdef8d780f",
+    "cardName": "Icetill Explorer",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Icetill Explorer",
+      "manaCost": "{2}{G}{G}",
+      "typeLine": "Creature — Insect Scout",
+      "oracleText": "You may play an additional land on each of your turns.\nYou may play lands from your graveyard.\nLandfall — Whenever a land you control enters, mill a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Icetill%20Explorer&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3512.24,
+    "end": 3542.24,
+    "cardId": "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+    "cardName": "Strip Mine",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Strip Mine",
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target land.",
+      "image": "https://api.scryfall.com/cards/named?exact=Strip%20Mine&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3516.9,
+    "end": 3546.9,
+    "cardId": "aa959340-c869-4caa-92c7-572bd8d23eef",
+    "cardName": "Field of the Dead",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Field of the Dead",
+      "typeLine": "Land",
+      "oracleText": "This land enters tapped.\n{T}: Add {C}.\nWhenever this land or another land you control enters, if you control seven or more lands with different names, create a 2/2 black Zombie creature token.",
+      "image": "https://api.scryfall.com/cards/named?exact=Field%20of%20the%20Dead&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "aa959340-c869-4caa-92c7-572bd8d23eef",
+        "cardName": "Field of the Dead",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Field of the Dead",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\n{T}: Add {C}.\nWhenever this land or another land you control enters, if you control seven or more lands with different names, create a 2/2 black Zombie creature token.",
+          "image": "https://api.scryfall.com/cards/named?exact=Field%20of%20the%20Dead&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "73e7a2ad-d11c-4867-b97d-f971809da778",
+        "cardName": "Glacial Chasm",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Glacial Chasm",
+          "typeLine": "Land",
+          "oracleText": "Cumulative upkeep—Pay 2 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhen this land enters, sacrifice a land.\nCreatures you control can't attack.\nPrevent all damage that would be dealt to you.",
+          "image": "https://api.scryfall.com/cards/named?exact=Glacial%20Chasm&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3522,
+    "end": 3552,
+    "cardId": "8a3ad2ef-8bcb-40c0-85de-f03328c2b644",
+    "cardName": "Springheart Nantuko",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Springheart Nantuko",
+      "manaCost": "{1}{G}",
+      "typeLine": "Enchantment Creature — Insect Monk",
+      "oracleText": "Bestow {1}{G}\nEnchanted creature gets +1/+1.\nLandfall — Whenever a land you control enters, you may pay {1}{G} if this permanent is attached to a creature you control. If you do, create a token that's a copy of that creature. If you didn't create a token this way, create a 1/1 green Insect creature token.",
+      "image": "https://api.scryfall.com/cards/named?exact=Springheart%20Nantuko&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "8a3ad2ef-8bcb-40c0-85de-f03328c2b644",
+        "cardName": "Springheart Nantuko",
+        "confidence": 0.97,
+        "needsReview": false,
+        "card": {
+          "name": "Springheart Nantuko",
+          "manaCost": "{1}{G}",
+          "typeLine": "Enchantment Creature — Insect Monk",
+          "oracleText": "Bestow {1}{G}\nEnchanted creature gets +1/+1.\nLandfall — Whenever a land you control enters, you may pay {1}{G} if this permanent is attached to a creature you control. If you do, create a token that's a copy of that creature. If you didn't create a token this way, create a 1/1 green Insect creature token.",
+          "image": "https://api.scryfall.com/cards/named?exact=Springheart%20Nantuko&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "d0ade00d-a496-441d-9b7e-7dc033d3292c",
+        "cardName": "Titania, Protector of Argoth",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Titania, Protector of Argoth",
+          "manaCost": "{3}{G}{G}",
+          "typeLine": "Legendary Creature — Elemental",
+          "oracleText": "When Titania enters, return target land card from your graveyard to the battlefield.\nWhenever a land you control is put into a graveyard from the battlefield, create a 5/3 green Elemental creature token.",
+          "image": "https://api.scryfall.com/cards/named?exact=Titania%2C%20Protector%20of%20Argoth&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3529.28,
+    "end": 3559.28,
+    "cardId": "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+    "cardName": "Lotus Cobra",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Lotus Cobra",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Snake",
+      "oracleText": "Landfall — Whenever a land you control enters, add one mana of any color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Lotus%20Cobra&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3553.02,
+    "end": 3583.02,
+    "cardId": "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+    "cardName": "Strip Mine",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Strip Mine",
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target land.",
+      "image": "https://api.scryfall.com/cards/named?exact=Strip%20Mine&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3560.02,
+    "end": 3590.02,
+    "cardId": "109cdefd-e8cc-4ac7-b6ba-2cfdef8d780f",
+    "cardName": "Icetill Explorer",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Icetill Explorer",
+      "manaCost": "{2}{G}{G}",
+      "typeLine": "Creature — Insect Scout",
+      "oracleText": "You may play an additional land on each of your turns.\nYou may play lands from your graveyard.\nLandfall — Whenever a land you control enters, mill a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Icetill%20Explorer&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "109cdefd-e8cc-4ac7-b6ba-2cfdef8d780f",
+        "cardName": "Icetill Explorer",
+        "confidence": 0.98,
+        "needsReview": false,
+        "card": {
+          "name": "Icetill Explorer",
+          "manaCost": "{2}{G}{G}",
+          "typeLine": "Creature — Insect Scout",
+          "oracleText": "You may play an additional land on each of your turns.\nYou may play lands from your graveyard.\nLandfall — Whenever a land you control enters, mill a card.",
+          "image": "https://api.scryfall.com/cards/named?exact=Icetill%20Explorer&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+        "cardName": "Strip Mine",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Strip Mine",
+          "typeLine": "Land",
+          "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Destroy target land.",
+          "image": "https://api.scryfall.com/cards/named?exact=Strip%20Mine&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3691.22,
+    "end": 3721.22,
+    "cardId": "299fc083-0834-4064-8344-f895aff68867",
+    "cardName": "Entomb",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Entomb",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Search your library for a card, put that card into your graveyard, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Entomb&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3695.38,
+    "end": 3725.38,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3699.56,
+    "end": 3729.56,
+    "cardId": "9a1412db-45ad-46ea-8f12-a85d203113d8",
+    "cardName": "Demonic Consultation",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Demonic Consultation",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.",
+      "image": "https://api.scryfall.com/cards/named?exact=Demonic%20Consultation&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "9a1412db-45ad-46ea-8f12-a85d203113d8",
+        "cardName": "Demonic Consultation",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Demonic Consultation",
+          "manaCost": "{B}",
+          "typeLine": "Instant",
+          "oracleText": "Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.",
+          "image": "https://api.scryfall.com/cards/named?exact=Demonic%20Consultation&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "1a85ba2b-ae10-4917-954a-7709b75a9740",
+        "cardName": "Tainted Pact",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Tainted Pact",
+          "manaCost": "{1}{B}",
+          "typeLine": "Instant",
+          "oracleText": "Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.",
+          "image": "https://api.scryfall.com/cards/named?exact=Tainted%20Pact&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "1de1b591-a73f-4974-b507-8c63e07a0868",
+        "cardName": "Thassa's Oracle",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Thassa's Oracle",
+          "manaCost": "{U}{U}",
+          "typeLine": "Creature — Merfolk Wizard",
+          "oracleText": "When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",
+          "image": "https://api.scryfall.com/cards/named?exact=Thassa's%20Oracle&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3705.52,
+    "end": 3735.52,
+    "cardId": "09ef446c-a13d-49d9-a94c-cd5f5a2d440b",
+    "cardName": "Displacer Kitten",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Displacer Kitten",
+      "manaCost": "{3}{U}",
+      "typeLine": "Creature — Cat Beast",
+      "oracleText": "Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Displacer%20Kitten&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3707.64,
+    "end": 3737.64,
+    "cardId": "74d3277a-38e5-4732-afed-084a56148f20",
+    "cardName": "Mana Drain",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Mana Drain",
+      "manaCost": "{U}{U}",
+      "typeLine": "Instant",
+      "oracleText": "Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value.",
+      "image": "https://api.scryfall.com/cards/named?exact=Mana%20Drain&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3709.54,
+    "end": 3739.54,
+    "cardId": "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+    "cardName": "Gemstone Caverns",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Gemstone Caverns",
+      "typeLine": "Legendary Land",
+      "oracleText": "If this card is in your opening hand and you're not the starting player, you may begin the game with Gemstone Caverns on the battlefield with a luck counter on it. If you do, exile a card from your hand.\n{T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Gemstone%20Caverns&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+        "cardName": "Gemstone Caverns",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Gemstone Caverns",
+          "typeLine": "Legendary Land",
+          "oracleText": "If this card is in your opening hand and you're not the starting player, you may begin the game with Gemstone Caverns on the battlefield with a luck counter on it. If you do, exile a card from your hand.\n{T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.",
+          "image": "https://api.scryfall.com/cards/named?exact=Gemstone%20Caverns&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "7a43bd27-fdd8-41f0-9bc4-92568f3408f1",
+        "cardName": "Mox Amber",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mox Amber",
+          "manaCost": "{0}",
+          "typeLine": "Legendary Artifact",
+          "oracleText": "{T}: Add one mana of any color among legendary creatures and planeswalkers you control.",
+          "image": "https://api.scryfall.com/cards/named?exact=Mox%20Amber&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "de2440de-e948-4811-903c-0bbe376ff64d",
+        "cardName": "Mox Opal",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mox Opal",
+          "manaCost": "{0}",
+          "typeLine": "Legendary Artifact",
+          "oracleText": "Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.",
+          "image": "https://api.scryfall.com/cards/named?exact=Mox%20Opal&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3715.98,
+    "end": 3745.98,
+    "cardId": "447de961-106c-4189-83ce-ca63d487e1cd",
+    "cardName": "Biorhythm",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Biorhythm",
+      "manaCost": "{6}{G}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Each player's life total becomes the number of creatures they control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Biorhythm&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "447de961-106c-4189-83ce-ca63d487e1cd",
+        "cardName": "Biorhythm",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Biorhythm",
+          "manaCost": "{6}{G}{G}",
+          "typeLine": "Sorcery",
+          "oracleText": "Each player's life total becomes the number of creatures they control.",
+          "image": "https://api.scryfall.com/cards/named?exact=Biorhythm&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "e9e25800-9ee7-40c9-b22d-611c7281c125",
+        "cardName": "Coalition Victory",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Coalition Victory",
+          "manaCost": "{3}{W}{U}{B}{R}{G}",
+          "typeLine": "Sorcery",
+          "oracleText": "You win the game if you control a land of each basic land type and a creature of each color.",
+          "image": "https://api.scryfall.com/cards/named?exact=Coalition%20Victory&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+        "cardName": "Consecrated Sphinx",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Consecrated Sphinx",
+          "manaCost": "{4}{U}{U}",
+          "typeLine": "Creature — Sphinx",
+          "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+          "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "505cb78d-b292-4d16-b3f2-110164b4cc93",
+        "cardName": "Panoptic Mirror",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Panoptic Mirror",
+          "manaCost": "{5}",
+          "typeLine": "Artifact",
+          "oracleText": "Imprint — {X}, {T}: You may exile an instant or sorcery card with mana value X from your hand.\nAt the beginning of your upkeep, you may copy a card exiled with this artifact. If you do, you may cast the copy without paying its mana cost.",
+          "image": "https://api.scryfall.com/cards/named?exact=Panoptic%20Mirror&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3722.18,
+    "end": 3752.18,
+    "cardId": "505cb78d-b292-4d16-b3f2-110164b4cc93",
+    "cardName": "Panoptic Mirror",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Panoptic Mirror",
+      "manaCost": "{5}",
+      "typeLine": "Artifact",
+      "oracleText": "Imprint — {X}, {T}: You may exile an instant or sorcery card with mana value X from your hand.\nAt the beginning of your upkeep, you may copy a card exiled with this artifact. If you do, you may cast the copy without paying its mana cost.",
+      "image": "https://api.scryfall.com/cards/named?exact=Panoptic%20Mirror&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3730.92,
+    "end": 3760.92,
+    "cardId": "447de961-106c-4189-83ce-ca63d487e1cd",
+    "cardName": "Biorhythm",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Biorhythm",
+      "manaCost": "{6}{G}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Each player's life total becomes the number of creatures they control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Biorhythm&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "447de961-106c-4189-83ce-ca63d487e1cd",
+        "cardName": "Biorhythm",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Biorhythm",
+          "manaCost": "{6}{G}{G}",
+          "typeLine": "Sorcery",
+          "oracleText": "Each player's life total becomes the number of creatures they control.",
+          "image": "https://api.scryfall.com/cards/named?exact=Biorhythm&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "e9e25800-9ee7-40c9-b22d-611c7281c125",
+        "cardName": "Coalition Victory",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Coalition Victory",
+          "manaCost": "{3}{W}{U}{B}{R}{G}",
+          "typeLine": "Sorcery",
+          "oracleText": "You win the game if you control a land of each basic land type and a creature of each color.",
+          "image": "https://api.scryfall.com/cards/named?exact=Coalition%20Victory&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3738.2,
+    "end": 3768.2,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3760.68,
+    "end": 3790.68,
+    "cardId": "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+    "cardName": "Farseek",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Farseek",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Farseek&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3761.98,
+    "end": 3791.98,
+    "cardId": "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+    "cardName": "Farseek",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Farseek",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Farseek&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3764.7,
+    "end": 3794.7,
+    "cardId": "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+    "cardName": "Dark Ritual",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Dark Ritual",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Add {B}{B}{B}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dark%20Ritual&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3767,
+    "end": 3797,
+    "cardId": "74d3277a-38e5-4732-afed-084a56148f20",
+    "cardName": "Mana Drain",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Mana Drain",
+      "manaCost": "{U}{U}",
+      "typeLine": "Instant",
+      "oracleText": "Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value.",
+      "image": "https://api.scryfall.com/cards/named?exact=Mana%20Drain&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3773.76,
+    "end": 3803.76,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3789.1,
+    "end": 3819.1,
+    "cardId": "299fc083-0834-4064-8344-f895aff68867",
+    "cardName": "Entomb",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Entomb",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Search your library for a card, put that card into your graveyard, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Entomb&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3790.78,
+    "end": 3820.78,
+    "cardId": "299fc083-0834-4064-8344-f895aff68867",
+    "cardName": "Entomb",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Entomb",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Search your library for a card, put that card into your graveyard, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Entomb&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3812.18,
+    "end": 3842.18,
+    "cardId": "79acdb37-8d52-4bc8-a7be-a7e92b6166e5",
+    "cardName": "Dark Petition",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Dark Petition",
+      "manaCost": "{3}{B}{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Search your library for a card, put that card into your hand, then shuffle.\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, add {B}{B}{B}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dark%20Petition&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3842.18,
+    "end": 3872.18,
+    "cardId": "9a1412db-45ad-46ea-8f12-a85d203113d8",
+    "cardName": "Demonic Consultation",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Demonic Consultation",
+      "manaCost": "{B}",
+      "typeLine": "Instant",
+      "oracleText": "Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.",
+      "image": "https://api.scryfall.com/cards/named?exact=Demonic%20Consultation&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "9a1412db-45ad-46ea-8f12-a85d203113d8",
+        "cardName": "Demonic Consultation",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Demonic Consultation",
+          "manaCost": "{B}",
+          "typeLine": "Instant",
+          "oracleText": "Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.",
+          "image": "https://api.scryfall.com/cards/named?exact=Demonic%20Consultation&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "299fc083-0834-4064-8344-f895aff68867",
+        "cardName": "Entomb",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Entomb",
+          "manaCost": "{B}",
+          "typeLine": "Instant",
+          "oracleText": "Search your library for a card, put that card into your graveyard, then shuffle.",
+          "image": "https://api.scryfall.com/cards/named?exact=Entomb&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "1a85ba2b-ae10-4917-954a-7709b75a9740",
+        "cardName": "Tainted Pact",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Tainted Pact",
+          "manaCost": "{1}{B}",
+          "typeLine": "Instant",
+          "oracleText": "Exile the top card of your library. You may put that card into your hand unless it has the same name as another card exiled this way. Repeat this process until you put a card into your hand or you exile two cards with the same name, whichever comes first.",
+          "image": "https://api.scryfall.com/cards/named?exact=Tainted%20Pact&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3846.02,
+    "end": 3876.02,
+    "cardId": "1de1b591-a73f-4974-b507-8c63e07a0868",
+    "cardName": "Thassa's Oracle",
+    "confidence": 0.94,
+    "needsReview": false,
+    "card": {
+      "name": "Thassa's Oracle",
+      "manaCost": "{U}{U}",
+      "typeLine": "Creature — Merfolk Wizard",
+      "oracleText": "When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Thassa's%20Oracle&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3859.54,
+    "end": 3889.54,
+    "cardId": "1de1b591-a73f-4974-b507-8c63e07a0868",
+    "cardName": "Thassa's Oracle",
+    "confidence": 0.94,
+    "needsReview": false,
+    "card": {
+      "name": "Thassa's Oracle",
+      "manaCost": "{U}{U}",
+      "typeLine": "Creature — Merfolk Wizard",
+      "oracleText": "When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Thassa's%20Oracle&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3872.18,
+    "end": 3902.18,
+    "cardId": "1de1b591-a73f-4974-b507-8c63e07a0868",
+    "cardName": "Thassa's Oracle",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Thassa's Oracle",
+      "manaCost": "{U}{U}",
+      "typeLine": "Creature — Merfolk Wizard",
+      "oracleText": "When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Thassa's%20Oracle&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3880.86,
+    "end": 3910.86,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3887,
+    "end": 3917,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3928.74,
+    "end": 3958.74,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+        "cardName": "Consecrated Sphinx",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Consecrated Sphinx",
+          "manaCost": "{4}{U}{U}",
+          "typeLine": "Creature — Sphinx",
+          "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+          "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+        "cardName": "Griselbrand",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Griselbrand",
+          "manaCost": "{4}{B}{B}{B}{B}",
+          "typeLine": "Legendary Creature — Demon",
+          "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+          "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3932.8,
+    "end": 3962.8,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+        "cardName": "Consecrated Sphinx",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Consecrated Sphinx",
+          "manaCost": "{4}{U}{U}",
+          "typeLine": "Creature — Sphinx",
+          "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+          "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+        "cardName": "Griselbrand",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Griselbrand",
+          "manaCost": "{4}{B}{B}{B}{B}",
+          "typeLine": "Legendary Creature — Demon",
+          "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+          "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3939.94,
+    "end": 3969.94,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3942.42,
+    "end": 3972.42,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3957.08,
+    "end": 3987.08,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3961.88,
+    "end": 3991.88,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3967.94,
+    "end": 3997.94,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3972.44,
+    "end": 4002.44,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3982.36,
+    "end": 4012.36,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3983.44,
+    "end": 4013.44,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3987.94,
+    "end": 4017.94,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3990.2,
+    "end": 4020.2,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3997.46,
+    "end": 4027.46,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4012.36,
+    "end": 4042.36,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4018.54,
+    "end": 4048.54,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4023.26,
+    "end": 4053.26,
+    "cardId": "b1544f21-7e98-461b-aed5-e748b0168c52",
+    "cardName": "Swords to Plowshares",
+    "confidence": 0.97,
+    "needsReview": false,
+    "card": {
+      "name": "Swords to Plowshares",
+      "manaCost": "{W}",
+      "typeLine": "Instant",
+      "oracleText": "Exile target creature. Its controller gains life equal to its power.",
+      "image": "https://api.scryfall.com/cards/named?exact=Swords%20to%20Plowshares&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4028.12,
+    "end": 4058.12,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4038.52,
+    "end": 4068.52,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4042.42,
+    "end": 4072.42,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4059.68,
+    "end": 4089.68,
+    "cardId": "311a449d-dc74-46e6-9a47-6a597931f736",
+    "cardName": "Consecrated Sphinx",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Consecrated Sphinx",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Creature — Sphinx",
+      "oracleText": "Flying\nWhenever an opponent draws a card, you may draw two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Consecrated%20Sphinx&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4077.36,
+    "end": 4107.360000000001,
+    "cardId": "e7e1b166-9267-426d-897d-24903327b48d",
+    "cardName": "Defense of the Heart",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Defense of the Heart",
+      "manaCost": "{3}{G}",
+      "typeLine": "Enchantment",
+      "oracleText": "At the beginning of your upkeep, if an opponent controls three or more creatures, sacrifice this enchantment, search your library for up to two creature cards, put those cards onto the battlefield, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Defense%20of%20the%20Heart&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4107.6,
+    "end": 4137.6,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4110.7,
+    "end": 4140.7,
+    "cardId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "cardName": "Griselbrand",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Griselbrand",
+      "manaCost": "{4}{B}{B}{B}{B}",
+      "typeLine": "Legendary Creature — Demon",
+      "oracleText": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Griselbrand&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4139.5,
+    "end": 4169.5,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4156.7,
+    "end": 4186.7,
+    "cardId": "0ff11a61-6fe3-4c70-aba8-417023a5e54e",
+    "cardName": "Nadu, Winged Wisdom",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Nadu, Winged Wisdom",
+      "manaCost": "{1}{G}{U}",
+      "typeLine": "Legendary Creature — Bird Wizard",
+      "oracleText": "Flying\nCreatures you control have \"Whenever this creature becomes the target of a spell or ability, reveal the top card of your library. If it's a land card, put it onto the battlefield. Otherwise, put it into your hand. This ability triggers only twice each turn.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Nadu%2C%20Winged%20Wisdom&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4161.32,
+    "end": 4191.32,
+    "cardId": "2f533667-e29b-4bec-897a-e7a9eee08314",
+    "cardName": "Hullbreacher",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Hullbreacher",
+      "manaCost": "{2}{U}",
+      "typeLine": "Creature — Merfolk Pirate",
+      "oracleText": "Flash\nIf an opponent would draw a card except the first one they draw in each of their draw steps, instead you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+      "image": "https://api.scryfall.com/cards/named?exact=Hullbreacher&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4225.88,
+    "end": 4255.88,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4277.1,
+    "end": 4307.1,
+    "cardId": "e9e25800-9ee7-40c9-b22d-611c7281c125",
+    "cardName": "Coalition Victory",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Coalition Victory",
+      "manaCost": "{3}{W}{U}{B}{R}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "You win the game if you control a land of each basic land type and a creature of each color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Coalition%20Victory&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4289.22,
+    "end": 4319.22,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4296.26,
+    "end": 4326.26,
+    "cardId": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "cardName": "Sylvan Primordial",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Sylvan Primordial",
+      "manaCost": "{5}{G}{G}",
+      "typeLine": "Creature — Avatar",
+      "oracleText": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sylvan%20Primordial&format=image&version=normal"
+    }
+  }
+]

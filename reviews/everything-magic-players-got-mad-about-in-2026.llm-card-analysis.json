@@ -1,0 +1,129 @@
+{
+  "model": "gpt-6-astra",
+  "title": "Everything Magic Players Got Mad About in 2026",
+  "chunks": 3,
+  "mentions": [
+    {
+      "canonicalName": "Elesh Norn, Grand Cenobite",
+      "spokenText": "Elish Norn",
+      "role": "incidental",
+      "startSeconds": 160.52,
+      "evidence": "for an Elish Norn that I don't think exists yet",
+      "confidence": 0.72,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elesh Norn, Grand Cenobite",
+      "spokenText": "Elish Norn",
+      "role": "incidental",
+      "startSeconds": 179.86,
+      "evidence": "Elish Norn, she was not a magical fairy school girl",
+      "confidence": 0.72,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "one ring",
+      "role": "incidental",
+      "startSeconds": 401.84,
+      "evidence": "got a one ring reprint finally",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the one on one ring",
+      "role": "incidental",
+      "startSeconds": 413.22,
+      "evidence": "he did the new version of the one on one ring",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Spider-UK",
+      "spokenText": "Spider-Man UK",
+      "role": "incidental",
+      "startSeconds": 504.5,
+      "evidence": "I remember like Spider-Man UK or something. Was it AI or not?",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eternity Vessel",
+      "spokenText": "eternity vessels",
+      "role": "incidental",
+      "startSeconds": 1063.94,
+      "evidence": "Or a slab of eternity vessels",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mox Diamond",
+      "spokenText": "Mox Diamond",
+      "role": "incidental",
+      "startSeconds": 2283.06,
+      "evidence": "take a little Mox Diamond and palm it and shuffle",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ajani's Mantra",
+      "spokenText": "a johnny",
+      "role": "incidental",
+      "startSeconds": 2845.54,
+      "evidence": "how do i beat a johnny right like what's my sideboard play",
+      "confidence": 0.76,
+      "modelName": "Ajani, Nacatl Pariah",
+      "catalogueConfidence": 0.864
+    },
+    {
+      "canonicalName": "Captain Kirk, Boldly Going",
+      "spokenText": "Captain Kirk boldly going",
+      "role": "incidental",
+      "startSeconds": 3784.84,
+      "evidence": "card from the Star Trek set, Captain Kirk boldly going",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Captain Kirk, Boldly Going",
+      "spokenText": "boldly going",
+      "role": "incidental",
+      "startSeconds": 3814.96,
+      "evidence": "boldly going with a toilet emoji",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Ajani's Mantra",
+    "Captain Kirk, Boldly Going",
+    "Elesh Norn, Grand Cenobite",
+    "Eternity Vessel",
+    "Mox Diamond",
+    "Spider-UK",
+    "The One Ring"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 35616,
+    "correctedMentions": 1,
+    "unresolvedMentions": []
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Ajani's Mantra",
+      "Captain Kirk, Boldly Going",
+      "Elesh Norn, Grand Cenobite",
+      "Eternity Vessel",
+      "Mox Diamond",
+      "Spider-UK",
+      "The One Ring"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

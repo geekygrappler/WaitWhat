@@ -1,5 +1,29 @@
 [
   {
+    "id": "will-star-wars-break-magic-the-gathering",
+    "title": "Will Star Wars Break Magic: the Gathering?",
+    "published": "2026-12-14T21:55:10.000Z",
+    "duration": 3765,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/3f8f615d-d46e-4dca-8f58-9b78dfffe1a7/mtggoldfish_podcast_618_WillStarWarsBreakMagicTheGathering.mp3",
+    "episodeUrl": "https://www.mtggoldfish.com",
+    "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
+    "processed": true,
+    "source": "MTGGoldfish Podcast RSS",
+    "cueSheet": "./data/will-star-wars-break-magic-the-gathering.cues.json"
+  },
+  {
+    "id": "everything-magic-players-got-mad-about-in-2026",
+    "title": "Everything Magic Players Got Mad About in 2026",
+    "published": "2026-12-07T22:28:26.000Z",
+    "duration": 4047,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/5bf87f82-3cc3-4d50-aaa9-677021b793c1/mtggoldfish_podcast_617_EverythingMagicPlayersGotMadAboutIn2026.mp3",
+    "episodeUrl": "https://www.mtggoldfish.com",
+    "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
+    "processed": true,
+    "source": "MTGGoldfish Podcast RSS",
+    "cueSheet": "./data/everything-magic-players-got-mad-about-in-2026.cues.json"
+  },
+  {
     "id": "we-draft-magic-s-biggest-problems",
     "title": "We Draft Magic's Biggest Problems",
     "published": "2026-11-30T22:13:29.000Z",
@@ -7,9 +31,9 @@
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/de74bfeb-9ed5-497d-89fa-f1e4be3d13da/mtggoldfish_podcast_616_WeDraftMagicsBiggestProblems.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
+    "cueSheet": "./data/we-draft-magic-s-biggest-problems.cues.json",
     "processed": true,
-    "source": "MTGGoldfish Podcast RSS",
-    "cueSheet": "./data/we-draft-magic-s-biggest-problems.cues.json"
+    "source": "MTGGoldfish Podcast RSS"
   },
   {
     "id": "wizards-brings-back-pioneer",
@@ -207,28 +231,6 @@
     "published": "2026-08-03T21:36:52.000Z",
     "duration": 4284,
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/05ee49c1-a793-4502-8797-0d403556453a/mtggoldfish_podcast_599_AreWeFinallyGettingABlackLotusToken.mp3",
-    "episodeUrl": "https://www.mtggoldfish.com",
-    "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
-    "processed": false,
-    "source": "MTGGoldfish Podcast RSS"
-  },
-  {
-    "id": "magic-players-keep-complaining-magic-keeps-breaking-records",
-    "title": "Magic Players Keep Complaining. Magic Keeps Breaking Records.",
-    "published": "2026-07-27T21:43:32.000Z",
-    "duration": 3748,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/49fa077f-2284-4db4-937d-f1985d679528/mtggoldfish_podcast_598_MagicPlayersComplainMagicKeepsBreakingRecords.mp3",
-    "episodeUrl": "https://www.mtggoldfish.com",
-    "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
-    "processed": false,
-    "source": "MTGGoldfish Podcast RSS"
-  },
-  {
-    "id": "is-the-hobbit-secretly-a-modern-set",
-    "title": "Is The Hobbit Secretly a Modern Set?",
-    "published": "2026-07-20T22:34:42.000Z",
-    "duration": 4031,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/28708d04-fed4-49af-a23b-983ff281b66e/mtggoldfish_podcast_597_IsTheHobbitSecretlyAModernSet_.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
     "processed": false,

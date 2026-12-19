@@ -1,0 +1,2459 @@
+{
+  "model": "gpt-6-astra",
+  "title": "What Did We Do with EDH in 2026?",
+  "chunks": 6,
+  "mentions": [
+    {
+      "canonicalName": "The Great Henge",
+      "spokenText": "the party tree",
+      "role": "incidental",
+      "startSeconds": 867.2,
+      "evidence": "all the stapely cards right true yeah the party tree",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "soul ring",
+      "role": "incidental",
+      "startSeconds": 886.82,
+      "evidence": "actually soul ring here",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mana Crypt",
+      "spokenText": "mana crypt",
+      "role": "incidental",
+      "startSeconds": 1095.56,
+      "evidence": "I don't think any of us had mana crypt",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mana Vault",
+      "spokenText": "man of vault",
+      "role": "incidental",
+      "startSeconds": 1097.12,
+      "evidence": "but I have a man of vault",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Curiosity",
+      "spokenText": "curiosity",
+      "role": "incidental",
+      "startSeconds": 1108.38,
+      "evidence": "something like Niv Mizzet curiosity in the zone",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Niv-Mizzet, the Firemind",
+      "spokenText": "Niv Mizzet",
+      "role": "incidental",
+      "startSeconds": 1108.38,
+      "evidence": "something like Niv Mizzet curiosity in the zone",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omniscience",
+      "spokenText": "omniscient",
+      "role": "incidental",
+      "startSeconds": 1122.48,
+      "evidence": "you guys knew i was trying to go omniscient",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Niv-Mizzet, the Firemind",
+      "spokenText": "niv mizzet",
+      "role": "incidental",
+      "startSeconds": 1126.96,
+      "evidence": "niv mizzet and it was a huge a huge it was a very long road",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gonti, Lord of Luxury",
+      "spokenText": "gaunti",
+      "role": "incidental",
+      "startSeconds": 1147.82,
+      "evidence": "my gaunti deck was just loaded",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gonti, Lord of Luxury",
+      "spokenText": "gaunti",
+      "role": "incidental",
+      "startSeconds": 1159.4,
+      "evidence": "changers around gaunti that i'm getting into your library",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nezahal, Primal Tide",
+      "spokenText": "nezahal",
+      "role": "incidental",
+      "startSeconds": 1163.38,
+      "evidence": "my nezahal deck had",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ancient Tomb",
+      "spokenText": "ancient tomb",
+      "role": "incidental",
+      "startSeconds": 1168.26,
+      "evidence": "my ancient tomb in it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fierce Guardianship",
+      "spokenText": "fierce guardianship",
+      "role": "incidental",
+      "startSeconds": 1168.26,
+      "evidence": "of course it had its own fierce guardianship",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erebos, God of the Dead",
+      "spokenText": "Erebus",
+      "role": "incidental",
+      "startSeconds": 1177.98,
+      "evidence": "you were running tutors like in your Erebus deck",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grave Pact",
+      "spokenText": "grave pack",
+      "role": "incidental",
+      "startSeconds": 1294.62,
+      "evidence": "i really feel like grave pack should be in",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "sensei's divining top",
+      "role": "incidental",
+      "startSeconds": 1417.86,
+      "evidence": "you can go infinite ... if you can use a sensei's divining top",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "divining top",
+      "role": "incidental",
+      "startSeconds": 1432.1,
+      "evidence": "divining top",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "sensei divining top",
+      "role": "incidental",
+      "startSeconds": 1457.12,
+      "evidence": "there's only one sensei divining top",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Future Sight",
+      "spokenText": "Future Sight",
+      "role": "incidental",
+      "startSeconds": 1471.66,
+      "evidence": "If I have Future Sight",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Helm of Awakening",
+      "spokenText": "Helm of Awakening",
+      "role": "incidental",
+      "startSeconds": 1471.66,
+      "evidence": "Helm of Awakening and a Sensei's Divining Top",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Niv-Mizzet, the Firemind",
+      "spokenText": "Niv-Mizzet",
+      "role": "incidental",
+      "startSeconds": 1471.66,
+      "evidence": "in my Niv-Mizzet deck",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "Sensei's Divining Top",
+      "role": "incidental",
+      "startSeconds": 1471.66,
+      "evidence": "a Sensei's Divining Top in my Niv-Mizzet deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Curiosity",
+      "spokenText": "Curiosity",
+      "role": "incidental",
+      "startSeconds": 1480.62,
+      "evidence": "the same destination as Curiosity on Niv-Mizzet",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Niv-Mizzet, the Firemind",
+      "spokenText": "Niv-Mizzet",
+      "role": "incidental",
+      "startSeconds": 1480.62,
+      "evidence": "Curiosity on Niv-Mizzet",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Future Sight",
+      "spokenText": "future sites",
+      "role": "incidental",
+      "startSeconds": 1489.36,
+      "evidence": "future sites kind of a huge turn to take off",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Future Sight",
+      "spokenText": "future site",
+      "role": "incidental",
+      "startSeconds": 1494.3,
+      "evidence": "get your future site going",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "sensei's divining tops",
+      "role": "incidental",
+      "startSeconds": 1494.3,
+      "evidence": "sensei's divining tops a little fussy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "that top",
+      "role": "incidental",
+      "startSeconds": 1505.04,
+      "evidence": "mess around with that top",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cloudstone Curio",
+      "spokenText": "cloud stone",
+      "role": "incidental",
+      "startSeconds": 1508.58,
+      "evidence": "yeah is the cloud stone",
+      "confidence": 0.78,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cloud Key",
+      "spokenText": "cloud key",
+      "role": "incidental",
+      "startSeconds": 1514.56,
+      "evidence": "is the cloud key only for this does it help the rest of the deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Future Sight",
+      "spokenText": "the future",
+      "role": "incidental",
+      "startSeconds": 1553.82,
+      "evidence": "all of those individual components maybe minus the the future",
+      "confidence": 0.86,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sai, Master Thopterist",
+      "spokenText": "psy master thopterist",
+      "role": "incidental",
+      "startSeconds": 1553.82,
+      "evidence": "is psy master thopterist",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mystic Forge",
+      "spokenText": "Mystic Forge",
+      "role": "incidental",
+      "startSeconds": 1563.96,
+      "evidence": "We'll just say the Mystic Forge or whatever",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Niv-Mizzet, the Firemind",
+      "spokenText": "Niv-Mizzet",
+      "role": "incidental",
+      "startSeconds": 1575.14,
+      "evidence": "that's what Niv-Mizzet wants me to do",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Geist of Saint Thalia",
+      "spokenText": "Geist of St. Thalia",
+      "role": "incidental",
+      "startSeconds": 1602.56,
+      "evidence": "the more recent one is Geist of St. Thalia to reduce the cost of non-creature spells",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "sensei divining top",
+      "role": "incidental",
+      "startSeconds": 1613.36,
+      "evidence": "If I only find the sensei divining top",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kiki-Jiki, Mirror Breaker",
+      "spokenText": "kiki jeeky",
+      "role": "incidental",
+      "startSeconds": 1637.26,
+      "evidence": "a kiki jeeky insert creature here",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kiki-Jiki, Mirror Breaker",
+      "spokenText": "kiki",
+      "role": "incidental",
+      "startSeconds": 1644.04,
+      "evidence": "decks could load their whole decks full of kiki combos",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sai, Master Thopterist",
+      "spokenText": "side master stopterist",
+      "role": "incidental",
+      "startSeconds": 1734.64,
+      "evidence": "using my side master stopterist as an example",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "the top",
+      "role": "incidental",
+      "startSeconds": 1734.64,
+      "evidence": "as an example with the thought with just the top",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "soul ring",
+      "role": "incidental",
+      "startSeconds": 1767.48,
+      "evidence": "we push soul ring openings",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "soul ring",
+      "role": "incidental",
+      "startSeconds": 1772.84,
+      "evidence": "start with your soul ring unless you drew it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "my ring",
+      "role": "incidental",
+      "startSeconds": 1786.9,
+      "evidence": "I actually hold my ring",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "ring",
+      "role": "incidental",
+      "startSeconds": 1794.66,
+      "evidence": "It's a legal ring and I'll hold it",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Concordant Crossroads",
+      "spokenText": "concordant crossroads",
+      "role": "incidental",
+      "startSeconds": 1812.56,
+      "evidence": "casting a turn one um concordant crossroads",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Concordant Crossroads",
+      "spokenText": "crossroads",
+      "role": "incidental",
+      "startSeconds": 1823.72,
+      "evidence": "crossroads when you're about to dump a bunch",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whip of Erebos",
+      "spokenText": "whip of erebus",
+      "role": "incidental",
+      "startSeconds": 1959.7,
+      "evidence": "something as simple as like a whip of erebus",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod's Altar",
+      "spokenText": "ashton's altar",
+      "role": "incidental",
+      "startSeconds": 2007.54,
+      "evidence": "ashton's altar uh cathodian",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cathodion",
+      "spokenText": "cathodian",
+      "role": "incidental",
+      "startSeconds": 2007.54,
+      "evidence": "ashton's altar uh cathodian",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impact Tremors",
+      "spokenText": "impact tremors",
+      "role": "incidental",
+      "startSeconds": 2015.18,
+      "evidence": "nim death mantle and an impact tremors",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nim Deathmantle",
+      "spokenText": "nim death mantle",
+      "role": "incidental",
+      "startSeconds": 2015.18,
+      "evidence": "nim death mantle and an impact tremors",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impact Tremors",
+      "spokenText": "impact tremor",
+      "role": "incidental",
+      "startSeconds": 2021.6,
+      "evidence": "all the impact tremor effects in your deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nim Deathmantle",
+      "spokenText": "nim death mantle",
+      "role": "incidental",
+      "startSeconds": 2021.6,
+      "evidence": "there's only one nim death mantle",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod's Altar",
+      "spokenText": "ash nots alter",
+      "role": "incidental",
+      "startSeconds": 2025.62,
+      "evidence": "find the one ash nots alter",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krark-Clan Ironworks",
+      "spokenText": "kci",
+      "role": "incidental",
+      "startSeconds": 2025.62,
+      "evidence": "maybe the kci",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grand Abolisher",
+      "spokenText": "grand abolisher",
+      "role": "incidental",
+      "startSeconds": 2162.76,
+      "evidence": "grand abolisher type stuff where my turn is my turn",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grand Abolisher",
+      "spokenText": "Grand Abolisher",
+      "role": "incidental",
+      "startSeconds": 2188.86,
+      "evidence": "I'm going to play my Grand Abolisher",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Overrun",
+      "spokenText": "overrun",
+      "role": "incidental",
+      "startSeconds": 2311.26,
+      "evidence": "there's not a lot of overrun effects",
+      "confidence": 0.86,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Craterhoof Behemoth",
+      "spokenText": "crater hoof behemoth",
+      "role": "incidental",
+      "startSeconds": 2315.66,
+      "evidence": "i just slotted a crater hoof behemoth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Naya Charm",
+      "spokenText": "naya charm",
+      "role": "incidental",
+      "startSeconds": 2400.56,
+      "evidence": "naya charm has has ended games",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Stock Up",
+      "spokenText": "stock up",
+      "role": "incidental",
+      "startSeconds": 2475.04,
+      "evidence": "a blue draw spell like i don't know stock up",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Faerie Mastermind",
+      "spokenText": "fairy masterminds",
+      "role": "incidental",
+      "startSeconds": 2481.52,
+      "evidence": "a fairy masterminds a flying two one",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flow State",
+      "spokenText": "flow state",
+      "role": "incidental",
+      "startSeconds": 2481.52,
+      "evidence": "what's the other one flow state",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sword of the Animist",
+      "spokenText": "Sword of the Animist",
+      "role": "incidental",
+      "startSeconds": 2493.42,
+      "evidence": "it was holding a Sword of the Animist",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Heroic Intervention",
+      "spokenText": "heroic interventions",
+      "role": "incidental",
+      "startSeconds": 2519.36,
+      "evidence": "the heroic interventions and its cousins",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Damnation",
+      "spokenText": "damnation",
+      "role": "incidental",
+      "startSeconds": 2535.06,
+      "evidence": "wrath of god and damnation were really good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wrath of God",
+      "spokenText": "wrath of god",
+      "role": "incidental",
+      "startSeconds": 2535.06,
+      "evidence": "wrath of god and damnation were really good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "By Invitation Only",
+      "spokenText": "by invitation only",
+      "role": "incidental",
+      "startSeconds": 2545.24,
+      "evidence": "doing stuff like by invitation only",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flawless Maneuver",
+      "spokenText": "flawless maneuver",
+      "role": "incidental",
+      "startSeconds": 2551.64,
+      "evidence": "i'm sick of flawless maneuver",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Heroic Intervention",
+      "spokenText": "heroic intervention",
+      "role": "incidental",
+      "startSeconds": 2551.64,
+      "evidence": "flawless maneuver heroic intervention",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar's Awakening",
+      "spokenText": "agonem's awakening",
+      "role": "incidental",
+      "startSeconds": 2580.72,
+      "evidence": "mass reanimate so now it's like agonem's awakening",
+      "confidence": 0.99,
+      "modelName": "Agadeem's Awakening",
+      "catalogueConfidence": 0.824
+    },
+    {
+      "canonicalName": "Patriarch's Bidding",
+      "spokenText": "patriarch bidding",
+      "role": "incidental",
+      "startSeconds": 2586.56,
+      "evidence": "patriarch bidding is like there's a reason to run a typo list",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Burakos, Party Leader",
+      "spokenText": "Burakos",
+      "role": "incidental",
+      "startSeconds": 2767.98,
+      "evidence": "was that Burakos deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Burakos, Party Leader",
+      "spokenText": "burukai",
+      "role": "incidental",
+      "startSeconds": 2769.8,
+      "evidence": "lot of burukai and then he would do the artifact",
+      "confidence": 0.76,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Xavier Sal, Infested Captain",
+      "spokenText": "xavier sal",
+      "role": "incidental",
+      "startSeconds": 2876.56,
+      "evidence": "the xavier sal",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Finale of Devastation",
+      "spokenText": "finale of devastation",
+      "role": "incidental",
+      "startSeconds": 3061.28,
+      "evidence": "the finale of devastation",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tooth and Nail",
+      "spokenText": "the nail",
+      "role": "incidental",
+      "startSeconds": 3068,
+      "evidence": "there's the nail that gives you the two",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Seedborn Muse",
+      "spokenText": "seedborne muse",
+      "role": "incidental",
+      "startSeconds": 3092.22,
+      "evidence": "seedborne muse is like among them",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Brutalizer Exarch",
+      "spokenText": "brutalizer exarch",
+      "role": "incidental",
+      "startSeconds": 3096.96,
+      "evidence": "brutalizer exarch is not a not a game changer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rune-Scarred Demon",
+      "spokenText": "rune scar demon",
+      "role": "incidental",
+      "startSeconds": 3102.66,
+      "evidence": "rune scar demon's not a tutor",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rune-Scarred Demon",
+      "spokenText": "rune scar demon",
+      "role": "incidental",
+      "startSeconds": 3111.96,
+      "evidence": "if i could get rune scar demon into my dance deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Razaketh, the Foulblooded",
+      "spokenText": "razziketh",
+      "role": "incidental",
+      "startSeconds": 3130.14,
+      "evidence": "finding their big black mana into razziketh",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gut, True Soul Zealot",
+      "spokenText": "gut, true soul, zealot",
+      "role": "incidental",
+      "startSeconds": 3234.88,
+      "evidence": "it was gut, true soul, zealot",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Agent of the Iron Throne",
+      "spokenText": "Agent of the Iron Throne",
+      "role": "incidental",
+      "startSeconds": 3242.48,
+      "evidence": "I think it was Agent of the Iron Throne",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gut, True Soul Zealot",
+      "spokenText": "gut",
+      "role": "incidental",
+      "startSeconds": 3283.44,
+      "evidence": "you would do gut and the inspiring leader now",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inspiring Leader",
+      "spokenText": "inspiring leader",
+      "role": "incidental",
+      "startSeconds": 3283.44,
+      "evidence": "you would do gut and the inspiring leader now",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod's Altar",
+      "spokenText": "ice on the altar",
+      "role": "incidental",
+      "startSeconds": 3316.98,
+      "evidence": "I'm going to grab the ice on the altar",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Derevi, Empyrial Tactician",
+      "spokenText": "derevi",
+      "role": "incidental",
+      "startSeconds": 3437.98,
+      "evidence": "to resurrect them the derevi army in a can deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Derevi, Empyrial Tactician",
+      "spokenText": "derevi",
+      "role": "incidental",
+      "startSeconds": 3456.5,
+      "evidence": "the whole concept of the deck is you use derevi",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Myr Turbine",
+      "spokenText": "mirror turbine",
+      "role": "incidental",
+      "startSeconds": 3480.98,
+      "evidence": "be like the mirror turbine right",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Derevi, Empyrial Tactician",
+      "spokenText": "derevi",
+      "role": "incidental",
+      "startSeconds": 3485.26,
+      "evidence": "if you hit somebody with derevi",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Derevi, Empyrial Tactician",
+      "spokenText": "Terevi's",
+      "role": "incidental",
+      "startSeconds": 3493.36,
+      "evidence": "you can use Terevi's untap trigger",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shorikai, Genesis Engine",
+      "spokenText": "shorakai",
+      "role": "incidental",
+      "startSeconds": 3528.6,
+      "evidence": "if you've got shorakai in your hand",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Derevi, Empyrial Tactician",
+      "spokenText": "derevi",
+      "role": "incidental",
+      "startSeconds": 3539.8,
+      "evidence": "because derevi only ever costs four mana",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thraben Doomsayer",
+      "spokenText": "thraben doomsayer",
+      "role": "incidental",
+      "startSeconds": 3539.8,
+      "evidence": "the thraben doomsayer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Combine Chrysalis",
+      "spokenText": "combine chrysalis",
+      "role": "incidental",
+      "startSeconds": 3580.36,
+      "evidence": "the combine chrysalis",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Midnight Pathlighter",
+      "spokenText": "midnight path lighter",
+      "role": "incidental",
+      "startSeconds": 3584.76,
+      "evidence": "Or the midnight path lighter, killer card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Derevi, Empyrial Tactician",
+      "spokenText": "Derevi",
+      "role": "incidental",
+      "startSeconds": 3590.6,
+      "evidence": "you have Derevi",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Derevi, Empyrial Tactician",
+      "spokenText": "Derevi",
+      "role": "incidental",
+      "startSeconds": 3593.8,
+      "evidence": "We always have Derevi because he's your commander",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Derevi, Empyrial Tactician",
+      "spokenText": "Derevi",
+      "role": "incidental",
+      "startSeconds": 3667.68,
+      "evidence": "I just need to get Derevi back out",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tasigur, the Golden Fang",
+      "spokenText": "Tassiger",
+      "role": "incidental",
+      "startSeconds": 3688.6,
+      "evidence": "Tassiger or somebody",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bident of Thassa",
+      "spokenText": "bite in a thassa",
+      "role": "incidental",
+      "startSeconds": 3726.82,
+      "evidence": "bite in a thassa or something and draw cards",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gollum, Obsessed Stalker",
+      "spokenText": "Gollum obsessed stalker",
+      "role": "incidental",
+      "startSeconds": 3839.18,
+      "evidence": "one of the lists I did it with was Gollum obsessed stalker",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gollum, Obsessed Stalker",
+      "spokenText": "Gollum obsessed stalker",
+      "role": "incidental",
+      "startSeconds": 3854.08,
+      "evidence": "a creature named Gollum obsessed stalker",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gray Merchant of Asphodel",
+      "spokenText": "gray merchant",
+      "role": "incidental",
+      "startSeconds": 3863.28,
+      "evidence": "gray merchant and things like that",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gray Merchant of Asphodel",
+      "spokenText": "gray merchant",
+      "role": "incidental",
+      "startSeconds": 3875.54,
+      "evidence": "life swings like gray merchant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shard of the Nightbringer",
+      "spokenText": "shard of the night bringer",
+      "role": "incidental",
+      "startSeconds": 3884.68,
+      "evidence": "it's the shard of the night bringer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Noxious Gearhulk",
+      "spokenText": "gear hulk",
+      "role": "incidental",
+      "startSeconds": 3894.32,
+      "evidence": "i got killed by the the gear hulk",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shard of the Nightbringer",
+      "spokenText": "shard of the night bringer",
+      "role": "incidental",
+      "startSeconds": 3906.02,
+      "evidence": "the shard of the night bringer says it enters a battlefield",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Repay in Kind",
+      "spokenText": "repay in kind",
+      "role": "incidental",
+      "startSeconds": 3930.36,
+      "evidence": "depending on the situation repay in kind",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Demonic Tutor",
+      "spokenText": "demonic tutor",
+      "role": "incidental",
+      "startSeconds": 3943.64,
+      "evidence": "vampiric tutor demonic tutor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vampiric Tutor",
+      "spokenText": "vampiric tutor",
+      "role": "incidental",
+      "startSeconds": 3943.64,
+      "evidence": "vampiric tutor demonic tutor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grim Servant",
+      "spokenText": "grim servant",
+      "role": "incidental",
+      "startSeconds": 3955.46,
+      "evidence": "a grim tutor or a grim servant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grim Tutor",
+      "spokenText": "grim tutor",
+      "role": "incidental",
+      "startSeconds": 3955.46,
+      "evidence": "i'll throw in a grim tutor or a grim servant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Craterhoof Behemoth",
+      "spokenText": "crater hoof",
+      "role": "incidental",
+      "startSeconds": 3984.64,
+      "evidence": "okay that's crater hoof",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vampiric Tutor",
+      "spokenText": "vampiric tutor",
+      "role": "incidental",
+      "startSeconds": 3988.88,
+      "evidence": "i'm gonna vampiric tutor before my turn",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Derevi, Empyrial Tactician",
+      "spokenText": "Derevi",
+      "role": "incidental",
+      "startSeconds": 4004.42,
+      "evidence": "bring that Derevi army can deck back",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Zur the Enchanter",
+      "spokenText": "zir",
+      "role": "incidental",
+      "startSeconds": 4032.16,
+      "evidence": "my zir deck",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dictate of Erebos",
+      "spokenText": "dictate",
+      "role": "incidental",
+      "startSeconds": 4101.82,
+      "evidence": "like grave pact and dictate",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grave Pact",
+      "spokenText": "grave pact",
+      "role": "incidental",
+      "startSeconds": 4101.82,
+      "evidence": "like grave pact and dictate",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Demonic Tutor",
+      "spokenText": "demonic tutor",
+      "role": "incidental",
+      "startSeconds": 4160.4,
+      "evidence": "demonic tutor yeah",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gollum, Obsessed Stalker",
+      "spokenText": "golem",
+      "role": "incidental",
+      "startSeconds": 4160.4,
+      "evidence": "i'm looking at my golem list right now",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fierce Guardianship",
+      "spokenText": "fierce guardianship",
+      "role": "incidental",
+      "startSeconds": 4207.4,
+      "evidence": "like it's sort of fierce guardianship",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erebos, God of the Dead",
+      "spokenText": "arabus",
+      "role": "incidental",
+      "startSeconds": 4234.74,
+      "evidence": "that mono black arabus deck",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Demonic Tutor",
+      "spokenText": "demonic tutor",
+      "role": "incidental",
+      "startSeconds": 4291.04,
+      "evidence": "run a demonic tutor and a vampiric tutor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vampiric Tutor",
+      "spokenText": "vampiric tutor",
+      "role": "incidental",
+      "startSeconds": 4291.04,
+      "evidence": "a demonic tutor and a vampiric tutor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkshield",
+      "spokenText": "ink shield",
+      "role": "incidental",
+      "startSeconds": 4386.16,
+      "evidence": "the solution was stuff like ink shield",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erebos, God of the Dead",
+      "spokenText": "Erebos",
+      "role": "incidental",
+      "startSeconds": 4433.04,
+      "evidence": "I finally cast an Erebos out of my 99",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nahiri, the Lithomancer",
+      "spokenText": "Nahiri planeswalker",
+      "role": "incidental",
+      "startSeconds": 4464.14,
+      "evidence": "Nahiri planeswalker this deck is so cool",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Zurgo Helmsmasher",
+      "spokenText": "zergo",
+      "role": "incidental",
+      "startSeconds": 4469.98,
+      "evidence": "he kind of took the zergo idea",
+      "confidence": 0.86,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erebos, God of the Dead",
+      "spokenText": "Erebos",
+      "role": "incidental",
+      "startSeconds": 4564,
+      "evidence": "Your, your Erebos deck",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Firja, Judge of Valor",
+      "spokenText": "Freya",
+      "role": "incidental",
+      "startSeconds": 4575.04,
+      "evidence": "his commander, it's Freya",
+      "confidence": 0.8,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Firja, Judge of Valor",
+      "spokenText": "Fear, fear, fear, fear",
+      "role": "incidental",
+      "startSeconds": 4579.62,
+      "evidence": "Fear, fear, fear, fear. Yeah.",
+      "confidence": 0.68,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erebos, God of the Dead",
+      "spokenText": "arabus",
+      "role": "incidental",
+      "startSeconds": 4594.88,
+      "evidence": "because arabus can get in his ass",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erebos, God of the Dead",
+      "spokenText": "Erebus",
+      "role": "incidental",
+      "startSeconds": 4835.06,
+      "evidence": "more time that you really weren't able to get with Erebus",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Geist of Saint Traft",
+      "spokenText": "Geist of St. Traft",
+      "role": "incidental",
+      "startSeconds": 5002.98,
+      "evidence": "Glunch and Geist of St. Traft",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gluntch, the Bestower",
+      "spokenText": "Glunch",
+      "role": "incidental",
+      "startSeconds": 5002.98,
+      "evidence": "It was Glunch and Geist of St. Traft.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gluntch, the Bestower",
+      "spokenText": "Glunch",
+      "role": "incidental",
+      "startSeconds": 5006,
+      "evidence": "I wanted Glunch for him",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gluntch, the Bestower",
+      "spokenText": "Glunch",
+      "role": "incidental",
+      "startSeconds": 5049.54,
+      "evidence": "So Glunch made sense for him.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Geist of Saint Traft",
+      "spokenText": "Geist of St. Traft",
+      "role": "incidental",
+      "startSeconds": 5067.76,
+      "evidence": "the other deck that we made for him was a Geist of St. Traft",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tocasia's Welcome",
+      "spokenText": "to cage his welcome",
+      "role": "incidental",
+      "startSeconds": 5105.7,
+      "evidence": "things like to cage his welcome so you can draw a card",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gluntch, the Bestower",
+      "spokenText": "glenched",
+      "role": "incidental",
+      "startSeconds": 5125.88,
+      "evidence": "he actually scrapped the the glenched deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Geist of Saint Thalia",
+      "spokenText": "guys to saint thalia",
+      "role": "incidental",
+      "startSeconds": 5171.5,
+      "evidence": "there's guys to saint thalia now",
+      "confidence": 0.82,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Queen of Dale",
+      "spokenText": "I do queen of Dales",
+      "role": "incidental",
+      "startSeconds": 5279.72,
+      "evidence": "I do queen of Dales in it",
+      "confidence": 0.45,
+      "modelName": "Idu, Queen of Dales",
+      "catalogueConfidence": 0.843
+    },
+    {
+      "canonicalName": "Curiosity",
+      "spokenText": "curiosity",
+      "role": "incidental",
+      "startSeconds": 5285.66,
+      "evidence": "where's the curiosity the tandem lookout",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tandem Lookout",
+      "spokenText": "tandem lookout",
+      "role": "incidental",
+      "startSeconds": 5285.66,
+      "evidence": "the curiosity the tandem lookout",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thassa, God of the Sea",
+      "spokenText": "thassa",
+      "role": "incidental",
+      "startSeconds": 5354.86,
+      "evidence": "i'm doing thassa sea creatures",
+      "confidence": 0.8,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Pharika, God of Affliction",
+      "spokenText": "Farika",
+      "role": "incidental",
+      "startSeconds": 5447.66,
+      "evidence": "Zach was playing Farika",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Calix, Guided by Fate",
+      "spokenText": "calyx",
+      "role": "incidental",
+      "startSeconds": 5530.42,
+      "evidence": "i was playing my calyx deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "bear umbra",
+      "role": "incidental",
+      "startSeconds": 5539.7,
+      "evidence": "i put a bear umbra on a flyer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Calix, Guided by Fate",
+      "spokenText": "calyx",
+      "role": "incidental",
+      "startSeconds": 5548.58,
+      "evidence": "with the calyx trigger",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "bear umbras",
+      "role": "incidental",
+      "startSeconds": 5555.46,
+      "evidence": "So I had two bear umbras",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Calix, Guided by Fate",
+      "spokenText": "Calix",
+      "role": "incidental",
+      "startSeconds": 5555.46,
+      "evidence": "copy of it on Calix",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "Bear Umbra",
+      "role": "incidental",
+      "startSeconds": 5598.52,
+      "evidence": "that's happened to me with the Bear Umbra",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "Bear Umbra",
+      "role": "incidental",
+      "startSeconds": 5606.7,
+      "evidence": "I can get the Bear Umbra out and clone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Heroic Intervention",
+      "spokenText": "heroic intervention",
+      "role": "incidental",
+      "startSeconds": 5643.22,
+      "evidence": "I had cast a heroic intervention",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Heroic Intervention",
+      "spokenText": "heroic intervention",
+      "role": "incidental",
+      "startSeconds": 5655.22,
+      "evidence": "that makes sense for a heroic intervention",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Heroic Intervention",
+      "spokenText": "heroic interventioning",
+      "role": "incidental",
+      "startSeconds": 5657.42,
+      "evidence": "I'm heroic interventioning because my follow-up is Bear Umbra",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "Bear Umbra",
+      "role": "incidental",
+      "startSeconds": 5659.08,
+      "evidence": "my follow-up is Bear Umbra",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "Bear Umbra",
+      "role": "incidental",
+      "startSeconds": 5661.4,
+      "evidence": "clone Bear Umbra",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "bear Umbra",
+      "role": "incidental",
+      "startSeconds": 5695.66,
+      "evidence": "cloning bear Umbra",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "bear umbra",
+      "role": "incidental",
+      "startSeconds": 5786.7,
+      "evidence": "mana doubling things like feast and famine bear umbra",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sword of Feast and Famine",
+      "spokenText": "feast and famine",
+      "role": "incidental",
+      "startSeconds": 5786.7,
+      "evidence": "mana doubling things like feast and famine bear umbra",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "bear umbra",
+      "role": "incidental",
+      "startSeconds": 5952.24,
+      "evidence": "you did that bear umbra play into the late game",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "bear umbra",
+      "role": "incidental",
+      "startSeconds": 5997.8,
+      "evidence": "i'd have the mana right with the bear umbra",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "bear Umbra",
+      "role": "incidental",
+      "startSeconds": 6046.04,
+      "evidence": "able to do a bear Umbra play",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "bear umbra",
+      "role": "incidental",
+      "startSeconds": 6137.1,
+      "evidence": "bear umbra is going to push me in front of everybody",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shigeki, Jukai Visionary",
+      "spokenText": "Shigeki",
+      "role": "incidental",
+      "startSeconds": 6251.28,
+      "evidence": "one of my tougher decks is the Shigeki list",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sygg, River Cutthroat",
+      "spokenText": "sig river cutthroat",
+      "role": "incidental",
+      "startSeconds": 6268.68,
+      "evidence": "sig river cutthroat that deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wound Reflection",
+      "spokenText": "wound reflection",
+      "role": "incidental",
+      "startSeconds": 6286.06,
+      "evidence": "can't just put out wound reflection and pass",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wound Reflection",
+      "spokenText": "wound reflection",
+      "role": "incidental",
+      "startSeconds": 6291.92,
+      "evidence": "for me to wound reflection go to combat",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wound Reflection",
+      "spokenText": "wound",
+      "role": "incidental",
+      "startSeconds": 6301.98,
+      "evidence": "happen with the wound",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wound Reflection",
+      "spokenText": "wound reflection",
+      "role": "incidental",
+      "startSeconds": 6317.38,
+      "evidence": "I had wound reflection in it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bloodthirsty Conqueror",
+      "spokenText": "conqueror",
+      "role": "incidental",
+      "startSeconds": 6351.14,
+      "evidence": "conqueror the guy it's like anytime anybody loses life you gain that much life",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gollum, Obsessed Stalker",
+      "spokenText": "golem",
+      "role": "incidental",
+      "startSeconds": 6373.08,
+      "evidence": "have that one in my golem list",
+      "confidence": 0.78,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Golgari Charm",
+      "spokenText": "golgari charm",
+      "role": "incidental",
+      "startSeconds": 6431.66,
+      "evidence": "all creatures get negative one negative one the golgari charm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumble flower",
+      "role": "incidental",
+      "startSeconds": 6598.5,
+      "evidence": "from bumble flower to where we're at now",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hope Estheim",
+      "spokenText": "hope s time",
+      "role": "incidental",
+      "startSeconds": 6605.18,
+      "evidence": "like my hope s time i i brought that",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shigeki, Jukai Visionary",
+      "spokenText": "shigeki",
+      "role": "incidental",
+      "startSeconds": 6699.94,
+      "evidence": "the shigeki deck i have to change it a lot",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tormod's Crypt",
+      "spokenText": "tormod script",
+      "role": "incidental",
+      "startSeconds": 6752.02,
+      "evidence": "putting out a tormod script",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tormod's Crypt",
+      "spokenText": "Tormod script",
+      "role": "incidental",
+      "startSeconds": 6791.62,
+      "evidence": "I've got a Tormod script out",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Release to Memory",
+      "spokenText": "release to memory",
+      "role": "incidental",
+      "startSeconds": 6803.7,
+      "evidence": "do a release to memory and everything's gone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rishkar's Expertise",
+      "spokenText": "Rishkar's expertise",
+      "role": "incidental",
+      "startSeconds": 6825.48,
+      "evidence": "all the versions of Rishkar's expertise",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Guardian Project",
+      "spokenText": "guardians project",
+      "role": "incidental",
+      "startSeconds": 6837.3,
+      "evidence": "guardians project and I'm for each creature I'm casting",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Guardian Project",
+      "spokenText": "guardians project",
+      "role": "incidental",
+      "startSeconds": 6840.84,
+      "evidence": "fuck guardians project",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Beast Whisperer",
+      "spokenText": "beast whisperer",
+      "role": "incidental",
+      "startSeconds": 6856.96,
+      "evidence": "you're never going to block with your beast whisperer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rishkar's Expertise",
+      "spokenText": "risk cars expertise",
+      "role": "incidental",
+      "startSeconds": 6872.68,
+      "evidence": "drawn 10 cards off of a risk cars expertise",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bear Umbra",
+      "spokenText": "bear number",
+      "role": "incidental",
+      "startSeconds": 6943.18,
+      "evidence": "that bear number play didn't work",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Baneslayer Angel",
+      "spokenText": "Baneslayer",
+      "role": "incidental",
+      "startSeconds": 7124.82,
+      "evidence": "the kid that brings out the Baneslayer",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Baneslayer Angel",
+      "spokenText": "Baneslayers",
+      "role": "incidental",
+      "startSeconds": 7127.26,
+      "evidence": "the ever goaded Baneslayers",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erebos, God of the Dead",
+      "spokenText": "arabus",
+      "role": "incidental",
+      "startSeconds": 7186.56,
+      "evidence": "i've got the arabus thing",
+      "confidence": 0.78,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gonti, Night Minister",
+      "spokenText": "gaunti",
+      "role": "incidental",
+      "startSeconds": 7193.64,
+      "evidence": "aggro gaunti",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genku, Future Shaper",
+      "spokenText": "Genku",
+      "role": "incidental",
+      "startSeconds": 7306.56,
+      "evidence": "that Genku list that, that Chris put together",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shigeki, Jukai Visionary",
+      "spokenText": "Shigeki",
+      "role": "incidental",
+      "startSeconds": 7312.12,
+      "evidence": "my Shigeki deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genku, Future Shaper",
+      "spokenText": "Genku",
+      "role": "incidental",
+      "startSeconds": 7357.02,
+      "evidence": "I actually like Genku",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Genku, Future Shaper",
+      "spokenText": "Genku's",
+      "role": "incidental",
+      "startSeconds": 7359.06,
+      "evidence": "Genku's sick dude",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nezahal, Primal Tide",
+      "spokenText": "Nezahal",
+      "role": "incidental",
+      "startSeconds": 7442.58,
+      "evidence": "Nezahal, you know, and bring him back",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Glissa, the Traitor",
+      "spokenText": "Glissa",
+      "role": "incidental",
+      "startSeconds": 7474.02,
+      "evidence": "Glissa with everything",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod the Uncaring",
+      "spokenText": "Ashnaud",
+      "role": "incidental",
+      "startSeconds": 7486.46,
+      "evidence": "Zach's Ashnaud deck",
+      "confidence": 0.82,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Betor, Kin to All",
+      "spokenText": "Bay tour",
+      "role": "incidental",
+      "startSeconds": 7538.66,
+      "evidence": "It's my Bay tour deck",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shigeki, Jukai Visionary",
+      "spokenText": "shigeki",
+      "role": "incidental",
+      "startSeconds": 7637.62,
+      "evidence": "yeah dude shigeki is",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Troyan, Gutsy Explorer",
+      "spokenText": "trojan",
+      "role": "incidental",
+      "startSeconds": 7669.76,
+      "evidence": "trojan list it's just a it's just a big mana hunk",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Zara, Renegade Recruiter",
+      "spokenText": "Zara Renegade Captain",
+      "role": "incidental",
+      "startSeconds": 7754.52,
+      "evidence": "There's Zara Renegade Captain",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "General Kudro of Drannith",
+      "spokenText": "general Kudrow",
+      "role": "incidental",
+      "startSeconds": 7876.24,
+      "evidence": "I really like the, the general Kudrow",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jirina, Dauntless General",
+      "spokenText": "Jarena",
+      "role": "incidental",
+      "startSeconds": 7881.42,
+      "evidence": "I had a Jarena list for a while",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bojuka Bog",
+      "spokenText": "bajuca bog",
+      "role": "incidental",
+      "startSeconds": 7893.24,
+      "evidence": "it was a bajuca bog in my command zone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jirina, Dauntless General",
+      "spokenText": "jarina",
+      "role": "incidental",
+      "startSeconds": 7948.6,
+      "evidence": "that merry christmas text from jarina",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exsanguinate",
+      "spokenText": "Exsanguinate",
+      "role": "incidental",
+      "startSeconds": 8128.24,
+      "evidence": "group slug decks all have Exsanguinate and Gray Merchant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gray Merchant of Asphodel",
+      "spokenText": "Gray Merchant",
+      "role": "incidental",
+      "startSeconds": 8128.24,
+      "evidence": "group slug decks all have Exsanguinate and Gray Merchant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Valgavoth, Harrower of Souls",
+      "spokenText": "Valgovoth",
+      "role": "incidental",
+      "startSeconds": 8165.2,
+      "evidence": "picking the right commander for it that's not Valgovoth",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nelly Borca, Impulsive Accuser",
+      "spokenText": "Nelly Bell Borka",
+      "role": "incidental",
+      "startSeconds": 8194.16,
+      "evidence": "you get Nelly Bell Borka",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "Mrs. Bumbleflower",
+      "role": "incidental",
+      "startSeconds": 8197.52,
+      "evidence": "you get fucking Mrs. Bumbleflower",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Valgavoth, Harrower of Souls",
+      "spokenText": "Val Gavoth",
+      "role": "incidental",
+      "startSeconds": 8204.06,
+      "evidence": "and you get Val Gavoth for",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exsanguinate",
+      "spokenText": "exsanguine",
+      "role": "incidental",
+      "startSeconds": 8311.98,
+      "evidence": "it was an exsanguine or gray merchant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gray Merchant of Asphodel",
+      "spokenText": "gray merchant",
+      "role": "incidental",
+      "startSeconds": 8311.98,
+      "evidence": "it was an exsanguine or gray merchant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Keranos, God of Storms",
+      "spokenText": "keranos",
+      "role": "incidental",
+      "startSeconds": 8331.24,
+      "evidence": "it had keranos as the commander",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Niv-Mizzet, Visionary",
+      "spokenText": "Niv-Mizzet Visionary",
+      "role": "incidental",
+      "startSeconds": 8352.44,
+      "evidence": "Niv-Mizzet Visionary",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "con sphinx",
+      "role": "incidental",
+      "startSeconds": 8386.34,
+      "evidence": "that sure looks like a con sphinx that hurts me",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sulfuric Vortex",
+      "spokenText": "sulfuric vortex",
+      "role": "incidental",
+      "startSeconds": 8386.34,
+      "evidence": "like a sulfuric vortex",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "con sphinx",
+      "role": "incidental",
+      "startSeconds": 8393.54,
+      "evidence": "it's like an ouchy con sphinx",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fevered Visions",
+      "spokenText": "searing visions",
+      "role": "incidental",
+      "startSeconds": 8405.22,
+      "evidence": "searing visions or whatever the other one is",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sygg, River Cutthroat",
+      "spokenText": "sig river cutthroat",
+      "role": "incidental",
+      "startSeconds": 8481.44,
+      "evidence": "my sig river cutthroat",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gylwain, Casting Director",
+      "spokenText": "gilwain",
+      "role": "incidental",
+      "startSeconds": 8487.96,
+      "evidence": "my gilwain deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Calix, Guided by Fate",
+      "spokenText": "calyx",
+      "role": "incidental",
+      "startSeconds": 8603.42,
+      "evidence": "one of them is calyx that's mostly auras",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Austere Command",
+      "spokenText": "austere command",
+      "role": "incidental",
+      "startSeconds": 8814.86,
+      "evidence": "austere command every time you show up",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bane of Progress",
+      "spokenText": "bane of progress",
+      "role": "incidental",
+      "startSeconds": 8814.86,
+      "evidence": "and bane of progress",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Austere Command",
+      "spokenText": "austere command's",
+      "role": "incidental",
+      "startSeconds": 8828.8,
+      "evidence": "oddly austere command's pretty good for my decks too",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Austere Command",
+      "spokenText": "cluster command",
+      "role": "incidental",
+      "startSeconds": 8835.42,
+      "evidence": "cluster command's a great card",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Conqueror's Flail",
+      "spokenText": "conqueror's flail",
+      "role": "incidental",
+      "startSeconds": 8840.2,
+      "evidence": "running a conqueror's flail",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erebos, God of the Dead",
+      "spokenText": "Erebus",
+      "role": "incidental",
+      "startSeconds": 8866.92,
+      "evidence": "Brad's solution was Erebus",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rocco, Street Chef",
+      "spokenText": "Rocco",
+      "role": "incidental",
+      "startSeconds": 8933.44,
+      "evidence": "playing out of exile with that Rocco",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chandra's Ignition",
+      "spokenText": "chandra's ignition",
+      "role": "incidental",
+      "startSeconds": 8971.74,
+      "evidence": "i have in it is um chandra's ignition",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chandra's Ignition",
+      "spokenText": "Chandra's ignition",
+      "role": "incidental",
+      "startSeconds": 9057.5,
+      "evidence": "I love a good Chandra's ignition play.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chandra's Ignition",
+      "spokenText": "Chandra's ignition",
+      "role": "incidental",
+      "startSeconds": 9062.02,
+      "evidence": "seen games go the fuck South on a Chandra's ignition.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rocco, Street Chef",
+      "spokenText": "Rocco's",
+      "role": "incidental",
+      "startSeconds": 9097.58,
+      "evidence": "Rocco's currently able to do five damage",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rocco, Street Chef",
+      "spokenText": "rocco street chef",
+      "role": "incidental",
+      "startSeconds": 9116.76,
+      "evidence": "has shown me rocco street chef",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chandra's Ignition",
+      "spokenText": "Chandra's Ignition",
+      "role": "incidental",
+      "startSeconds": 9246.1,
+      "evidence": "Chandra's Ignition makes a lot of goddamn sense",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rocco, Street Chef",
+      "spokenText": "Rocco",
+      "role": "incidental",
+      "startSeconds": 9268.24,
+      "evidence": "revealed it off the Rocco card at the end of his turn.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mega Flare",
+      "spokenText": "mega flare",
+      "role": "incidental",
+      "startSeconds": 9276.98,
+      "evidence": "he's showing a mega flare",
+      "confidence": 0.99,
+      "modelName": "Megaflare",
+      "catalogueConfidence": 0.98
+    },
+    {
+      "canonicalName": "Chandra's Ignition",
+      "spokenText": "chandra's ignition",
+      "role": "incidental",
+      "startSeconds": 9287.48,
+      "evidence": "it's not as crazy i guess as a chandra's ignition",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tormod's Crypt",
+      "spokenText": "Tormod's Crypt",
+      "role": "incidental",
+      "startSeconds": 9370.74,
+      "evidence": "I don't have a Tormod's Crypt in the deck.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thraben Charm",
+      "spokenText": "Thraven Charm",
+      "role": "incidental",
+      "startSeconds": 9373.1,
+      "evidence": "I have a Thraven Charm.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Agent of the Iron Throne",
+    "Ancient Tomb",
+    "Ashnod the Uncaring",
+    "Ashnod's Altar",
+    "Austere Command",
+    "Bane of Progress",
+    "Baneslayer Angel",
+    "Bear Umbra",
+    "Beast Whisperer",
+    "Betor, Kin to All",
+    "Bident of Thassa",
+    "Bloodthirsty Conqueror",
+    "Bojuka Bog",
+    "Brutalizer Exarch",
+    "Burakos, Party Leader",
+    "By Invitation Only",
+    "Calix, Guided by Fate",
+    "Cathodion",
+    "Chandra's Ignition",
+    "Cloud Key",
+    "Cloudstone Curio",
+    "Combine Chrysalis",
+    "Concordant Crossroads",
+    "Conqueror's Flail",
+    "Consecrated Sphinx",
+    "Craterhoof Behemoth",
+    "Curiosity",
+    "Damnation",
+    "Demonic Tutor",
+    "Derevi, Empyrial Tactician",
+    "Dictate of Erebos",
+    "Edgar's Awakening",
+    "Erebos, God of the Dead",
+    "Exsanguinate",
+    "Faerie Mastermind",
+    "Fevered Visions",
+    "Fierce Guardianship",
+    "Finale of Devastation",
+    "Firja, Judge of Valor",
+    "Flawless Maneuver",
+    "Flow State",
+    "Future Sight",
+    "Geist of Saint Thalia",
+    "Geist of Saint Traft",
+    "General Kudro of Drannith",
+    "Genku, Future Shaper",
+    "Glissa, the Traitor",
+    "Gluntch, the Bestower",
+    "Golgari Charm",
+    "Gollum, Obsessed Stalker",
+    "Gonti, Lord of Luxury",
+    "Gonti, Night Minister",
+    "Grand Abolisher",
+    "Grave Pact",
+    "Gray Merchant of Asphodel",
+    "Grim Servant",
+    "Grim Tutor",
+    "Guardian Project",
+    "Gut, True Soul Zealot",
+    "Gylwain, Casting Director",
+    "Helm of Awakening",
+    "Heroic Intervention",
+    "Hope Estheim",
+    "Impact Tremors",
+    "Inkshield",
+    "Inspiring Leader",
+    "Jirina, Dauntless General",
+    "Keranos, God of Storms",
+    "Kiki-Jiki, Mirror Breaker",
+    "Krark-Clan Ironworks",
+    "Mana Crypt",
+    "Mana Vault",
+    "Mega Flare",
+    "Midnight Pathlighter",
+    "Ms. Bumbleflower",
+    "Myr Turbine",
+    "Mystic Forge",
+    "Nahiri, the Lithomancer",
+    "Naya Charm",
+    "Nelly Borca, Impulsive Accuser",
+    "Nezahal, Primal Tide",
+    "Nim Deathmantle",
+    "Niv-Mizzet, the Firemind",
+    "Niv-Mizzet, Visionary",
+    "Noxious Gearhulk",
+    "Omniscience",
+    "Overrun",
+    "Patriarch's Bidding",
+    "Pharika, God of Affliction",
+    "Razaketh, the Foulblooded",
+    "Release to Memory",
+    "Repay in Kind",
+    "Rishkar's Expertise",
+    "Rocco, Street Chef",
+    "Rune-Scarred Demon",
+    "Sai, Master Thopterist",
+    "Seedborn Muse",
+    "Sensei's Divining Top",
+    "Shard of the Nightbringer",
+    "Shigeki, Jukai Visionary",
+    "Shorikai, Genesis Engine",
+    "Sol Ring",
+    "Stock Up",
+    "Sulfuric Vortex",
+    "Sword of Feast and Famine",
+    "Sword of the Animist",
+    "Sygg, River Cutthroat",
+    "Tandem Lookout",
+    "Tasigur, the Golden Fang",
+    "Thassa, God of the Sea",
+    "The Great Henge",
+    "The Queen of Dale",
+    "Thraben Charm",
+    "Thraben Doomsayer",
+    "Tocasia's Welcome",
+    "Tooth and Nail",
+    "Tormod's Crypt",
+    "Troyan, Gutsy Explorer",
+    "Valgavoth, Harrower of Souls",
+    "Vampiric Tutor",
+    "Whip of Erebos",
+    "Wound Reflection",
+    "Wrath of God",
+    "Xavier Sal, Infested Captain",
+    "Zara, Renegade Recruiter",
+    "Zur the Enchanter",
+    "Zurgo Helmsmasher"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 35616,
+    "correctedMentions": 3,
+    "unresolvedMentions": []
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Agent of the Iron Throne",
+      "Ancient Tomb",
+      "Ashnod the Uncaring",
+      "Ashnod's Altar",
+      "Austere Command",
+      "Bane of Progress",
+      "Baneslayer Angel",
+      "Bear Umbra",
+      "Beast Whisperer",
+      "Betor, Kin to All",
+      "Bident of Thassa",
+      "Bloodthirsty Conqueror",
+      "Bojuka Bog",
+      "Brutalizer Exarch",
+      "Burakos, Party Leader",
+      "By Invitation Only",
+      "Calix, Guided by Fate",
+      "Cathodion",
+      "Chandra's Ignition",
+      "Cloud Key",
+      "Cloudstone Curio",
+      "Combine Chrysalis",
+      "Concordant Crossroads",
+      "Conqueror's Flail",
+      "Consecrated Sphinx",
+      "Craterhoof Behemoth",
+      "Curiosity",
+      "Damnation",
+      "Demonic Tutor",
+      "Derevi, Empyrial Tactician",
+      "Dictate of Erebos",
+      "Edgar's Awakening",
+      "Erebos, God of the Dead",
+      "Exsanguinate",
+      "Faerie Mastermind",
+      "Fevered Visions",
+      "Fierce Guardianship",
+      "Finale of Devastation",
+      "Firja, Judge of Valor",
+      "Flawless Maneuver",
+      "Flow State",
+      "Future Sight",
+      "Geist of Saint Thalia",
+      "Geist of Saint Traft",
+      "General Kudro of Drannith",
+      "Genku, Future Shaper",
+      "Glissa, the Traitor",
+      "Gluntch, the Bestower",
+      "Golgari Charm",
+      "Gollum, Obsessed Stalker",
+      "Gonti, Lord of Luxury",
+      "Gonti, Night Minister",
+      "Grand Abolisher",
+      "Grave Pact",
+      "Gray Merchant of Asphodel",
+      "Grim Servant",
+      "Grim Tutor",
+      "Guardian Project",
+      "Gut, True Soul Zealot",
+      "Gylwain, Casting Director",
+      "Helm of Awakening",
+      "Heroic Intervention",
+      "Hope Estheim",
+      "Impact Tremors",
+      "Inkshield",
+      "Inspiring Leader",
+      "Jirina, Dauntless General",
+      "Keranos, God of Storms",
+      "Kiki-Jiki, Mirror Breaker",
+      "Krark-Clan Ironworks",
+      "Mana Crypt",
+      "Mana Vault",
+      "Mega Flare",
+      "Midnight Pathlighter",
+      "Ms. Bumbleflower",
+      "Myr Turbine",
+      "Mystic Forge",
+      "Nahiri, the Lithomancer",
+      "Naya Charm",
+      "Nelly Borca, Impulsive Accuser",
+      "Nezahal, Primal Tide",
+      "Nim Deathmantle",
+      "Niv-Mizzet, the Firemind",
+      "Niv-Mizzet, Visionary",
+      "Noxious Gearhulk",
+      "Omniscience",
+      "Overrun",
+      "Patriarch's Bidding",
+      "Pharika, God of Affliction",
+      "Razaketh, the Foulblooded",
+      "Release to Memory",
+      "Repay in Kind",
+      "Rishkar's Expertise",
+      "Rocco, Street Chef",
+      "Rune-Scarred Demon",
+      "Sai, Master Thopterist",
+      "Seedborn Muse",
+      "Sensei's Divining Top",
+      "Shard of the Nightbringer",
+      "Shigeki, Jukai Visionary",
+      "Shorikai, Genesis Engine",
+      "Sol Ring",
+      "Stock Up",
+      "Sulfuric Vortex",
+      "Sword of Feast and Famine",
+      "Sword of the Animist",
+      "Sygg, River Cutthroat",
+      "Tandem Lookout",
+      "Tasigur, the Golden Fang",
+      "Thassa, God of the Sea",
+      "The Great Henge",
+      "The Queen of Dale",
+      "Thraben Charm",
+      "Thraben Doomsayer",
+      "Tocasia's Welcome",
+      "Tooth and Nail",
+      "Tormod's Crypt",
+      "Troyan, Gutsy Explorer",
+      "Valgavoth, Harrower of Souls",
+      "Vampiric Tutor",
+      "Whip of Erebos",
+      "Wound Reflection",
+      "Wrath of God",
+      "Xavier Sal, Infested Captain",
+      "Zara, Renegade Recruiter",
+      "Zur the Enchanter",
+      "Zurgo Helmsmasher"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

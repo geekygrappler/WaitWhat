@@ -1,5 +1,29 @@
 [
   {
+    "id": "we-react-to-griselbrand-and-sylvan-primordial-unbannings",
+    "title": "We React to Griselbrand and Sylvan Primordial Unbannings",
+    "published": "2026-12-15T06:24:00.000Z",
+    "duration": 4340,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/062902e5-8163-4031-9bce-eebd65230827/Commander_Clash_Podcast_282_Commander Banned and Restricted Update December 2026.mp3",
+    "episodeUrl": "https://www.mtggoldfish.com",
+    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "processed": true,
+    "source": "MTGGoldfish Commander Clash Podcast RSS",
+    "cueSheet": "./data/we-react-to-griselbrand-and-sylvan-primordial-unbannings.cues.json"
+  },
+  {
+    "id": "we-rank-popular-commanders-by-how-much-it-sucks-to-play-against-them",
+    "title": "We Rank Popular Commanders (By How Much It Sucks To Play Against Them)",
+    "published": "2026-12-08T16:00:15.000Z",
+    "duration": 4014,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/d06a4b0d-1d6c-4baf-8540-564ed5e092ab/Commander_Clash_Podcast_281_Popular_Commanders.mp3",
+    "episodeUrl": "https://www.mtggoldfish.com",
+    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "processed": true,
+    "source": "MTGGoldfish Commander Clash Podcast RSS",
+    "cueSheet": "./data/we-rank-popular-commanders-by-how-much-it-sucks-to-play-against-them.cues.json"
+  },
+  {
     "id": "every-universes-beyond-set",
     "title": "Every Universes Beyond Set",
     "published": "2026-12-01T02:10:00.000Z",
@@ -7,20 +31,19 @@
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/f39aeca6-ca74-46ba-9182-c4fd6846c743/Commander_Clash_Podcast_280_Every Universes Beyond Set.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "cueSheet": "./data/every-universes-beyond-set.cues.json",
     "processed": true,
-    "source": "MTGGoldfish Commander Clash Podcast RSS",
-    "cueSheet": "./data/every-universes-beyond-set.cues.json"
+    "source": "MTGGoldfish Commander Clash Podcast RSS"
   },
   {
     "id": "best-card-in-each-3-color-combination",
     "title": "Best Card in Each 3-Color Combination",
-    "published": "2026-11-24T16:00:12.000Z",
+    "published": "2026-11-24T16:00:00.000Z",
     "duration": 5034,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/0ec33500-52b4-4bb3-8efd-4703ab436ed2/Commander_Clash_Podcast_279_Bestincolor2.mp3",
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/9a004faa-f4fe-4026-823f-b3a2c9537ce9/Commander_Clash_Podcast_279_Best3Color_NoMusic.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
-    "cueSheet": "./data/best-card-in-each-3-color-combination.cues.json",
-    "processed": true,
+    "processed": false,
     "source": "MTGGoldfish Commander Clash Podcast RSS"
   },
   {
@@ -207,28 +230,6 @@
     "published": "2026-08-04T15:00:11.000Z",
     "duration": 5270,
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/ad70bf64-1c03-493a-b18f-6bfdcd1b0edf/commander_clash_podcast_263_the_hobbit.mp3",
-    "episodeUrl": "https://www.mtggoldfish.com",
-    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
-    "processed": false,
-    "source": "MTGGoldfish Commander Clash Podcast RSS"
-  },
-  {
-    "id": "fake-group-hug-cards",
-    "title": "Fake Group Hug Cards",
-    "published": "2026-07-28T15:00:11.000Z",
-    "duration": 4025,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/1a1a8765-2d9c-4e6c-bc95-5fa69e456cc1/commander_clash_podcast_262_fake_group_hug.mp3",
-    "episodeUrl": "https://www.mtggoldfish.com",
-    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
-    "processed": false,
-    "source": "MTGGoldfish Commander Clash Podcast RSS"
-  },
-  {
-    "id": "new-jace-is-a-blue-staple-change-my-mind",
-    "title": "New Jace is a Blue Staple. Change My Mind.",
-    "published": "2026-07-21T15:00:13.000Z",
-    "duration": 3816,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/fc4bdf31-eb72-4dae-8a1d-2436dd75cf6e/commander_clash_podcast_261_new_jace_is_a_blue_staple.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
     "processed": false,

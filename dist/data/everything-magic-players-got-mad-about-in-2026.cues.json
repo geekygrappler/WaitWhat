@@ -1,0 +1,162 @@
+[
+  {
+    "track": "mentioned",
+    "start": 160.52,
+    "end": 190.52,
+    "cardId": "958d71ff-c9f7-46f0-96ca-79e7f4d65a16",
+    "cardName": "Elesh Norn, Grand Cenobite",
+    "confidence": 0.72,
+    "needsReview": true,
+    "card": {
+      "name": "Elesh Norn, Grand Cenobite",
+      "manaCost": "{5}{W}{W}",
+      "typeLine": "Legendary Creature — Phyrexian Praetor",
+      "oracleText": "Vigilance\nOther creatures you control get +2/+2.\nCreatures your opponents control get -2/-2.",
+      "image": "https://api.scryfall.com/cards/named?exact=Elesh%20Norn%2C%20Grand%20Cenobite&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 179.86,
+    "end": 209.86,
+    "cardId": "958d71ff-c9f7-46f0-96ca-79e7f4d65a16",
+    "cardName": "Elesh Norn, Grand Cenobite",
+    "confidence": 0.72,
+    "needsReview": true,
+    "card": {
+      "name": "Elesh Norn, Grand Cenobite",
+      "manaCost": "{5}{W}{W}",
+      "typeLine": "Legendary Creature — Phyrexian Praetor",
+      "oracleText": "Vigilance\nOther creatures you control get +2/+2.\nCreatures your opponents control get -2/-2.",
+      "image": "https://api.scryfall.com/cards/named?exact=Elesh%20Norn%2C%20Grand%20Cenobite&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 401.84,
+    "end": 431.84,
+    "cardId": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "cardName": "The One Ring",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "The One Ring",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact",
+      "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "image": "https://api.scryfall.com/cards/named?exact=The%20One%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 413.22,
+    "end": 443.22,
+    "cardId": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "cardName": "The One Ring",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "The One Ring",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact",
+      "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "image": "https://api.scryfall.com/cards/named?exact=The%20One%20Ring&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 504.5,
+    "end": 534.5,
+    "cardId": "ebf8d006-2997-431b-b4cb-9692741b45ca",
+    "cardName": "Spider-UK",
+    "confidence": 0.93,
+    "needsReview": true,
+    "card": {
+      "name": "Spider-UK",
+      "manaCost": "{3}{W}",
+      "typeLine": "Legendary Creature — Spider Human Hero",
+      "oracleText": "Web-slinging {2}{W} (You may cast this spell for {2}{W} if you also return a tapped creature you control to its owner's hand.)\nAt the beginning of your end step, if two or more creatures entered the battlefield under your control this turn, you draw a card and gain 2 life.",
+      "image": "https://api.scryfall.com/cards/named?exact=Spider-UK&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1063.94,
+    "end": 1093.94,
+    "cardId": "c8fa1319-6623-4999-acb5-a5e15e6d868c",
+    "cardName": "Eternity Vessel",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Eternity Vessel",
+      "manaCost": "{6}",
+      "typeLine": "Artifact",
+      "oracleText": "This artifact enters with X charge counters on it, where X is your life total.\nLandfall — Whenever a land you control enters, you may have your life total become the number of charge counters on this artifact.",
+      "image": "https://api.scryfall.com/cards/named?exact=Eternity%20Vessel&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2283.06,
+    "end": 2313.06,
+    "cardId": "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+    "cardName": "Mox Diamond",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Mox Diamond",
+      "manaCost": "{0}",
+      "typeLine": "Artifact",
+      "oracleText": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
+      "image": "https://api.scryfall.com/cards/named?exact=Mox%20Diamond&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2845.54,
+    "end": 2875.54,
+    "cardId": "2f47661e-a107-4d98-8773-0a068a63df49",
+    "cardName": "Ajani's Mantra",
+    "confidence": 0.76,
+    "needsReview": true,
+    "card": {
+      "name": "Ajani's Mantra",
+      "manaCost": "{1}{W}",
+      "typeLine": "Enchantment",
+      "oracleText": "At the beginning of your upkeep, you may gain 1 life.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ajani's%20Mantra&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3784.84,
+    "end": 3814.84,
+    "cardId": "5228fffe-6347-4177-bccb-b15621c7159c",
+    "cardName": "Captain Kirk, Boldly Going",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Captain Kirk, Boldly Going",
+      "manaCost": "{1}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Human Officer",
+      "oracleText": "Vigilance\nSpacecraft creatures you control get +3/+3.\nWhenever Captain Kirk enters or attacks, search your library and/or graveyard for a basic land card or a card named Starship Enterprise, reveal it, and put it into your hand. If you search your library this way, shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Captain%20Kirk%2C%20Boldly%20Going&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3814.96,
+    "end": 3844.96,
+    "cardId": "5228fffe-6347-4177-bccb-b15621c7159c",
+    "cardName": "Captain Kirk, Boldly Going",
+    "confidence": 0.88,
+    "needsReview": true,
+    "card": {
+      "name": "Captain Kirk, Boldly Going",
+      "manaCost": "{1}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Human Officer",
+      "oracleText": "Vigilance\nSpacecraft creatures you control get +3/+3.\nWhenever Captain Kirk enters or attacks, search your library and/or graveyard for a basic land card or a card named Starship Enterprise, reveal it, and put it into your hand. If you search your library this way, shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Captain%20Kirk%2C%20Boldly%20Going&format=image&version=normal"
+    }
+  }
+]

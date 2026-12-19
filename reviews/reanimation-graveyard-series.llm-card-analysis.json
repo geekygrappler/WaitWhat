@@ -1,0 +1,3981 @@
+{
+  "model": "gpt-6-astra",
+  "title": "Reanimation | Graveyard Series",
+  "chunks": 5,
+  "mentions": [
+    {
+      "canonicalName": "Songs of the Damned",
+      "spokenText": "song of the damned",
+      "role": "incidental",
+      "startSeconds": 198.52,
+      "evidence": "it's song of the damned",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Icetill Explorer",
+      "spokenText": "ice till explorer",
+      "role": "incidental",
+      "startSeconds": 283.78,
+      "evidence": "ice till explorer is just so upside down strong",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ramunap Excavator",
+      "spokenText": "ramunap excavator",
+      "role": "incidental",
+      "startSeconds": 283.78,
+      "evidence": "compared to just the ramunap excavator",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Scrap Mastery",
+      "spokenText": "scrap mastery",
+      "role": "incidental",
+      "startSeconds": 326.74,
+      "evidence": "have things like scrap mastery back that up",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Slobad, Goblin Tinkerer",
+      "spokenText": "slow bad",
+      "role": "incidental",
+      "startSeconds": 342.84,
+      "evidence": "a slow bad deck that i was working on",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Slobad, Goblin Tinkerer",
+      "spokenText": "slow bad",
+      "role": "incidental",
+      "startSeconds": 349.68,
+      "evidence": "slow bad basically lets you sacrifice",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Yahenni, Undying Partisan",
+      "spokenText": "henny",
+      "role": "incidental",
+      "startSeconds": 392.46,
+      "evidence": "He looks like a red henny",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impact Tremors",
+      "spokenText": "impact tremor",
+      "role": "incidental",
+      "startSeconds": 406.38,
+      "evidence": "like impact tremor style stuff",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod's Altar",
+      "spokenText": "Ashnod's altar",
+      "role": "incidental",
+      "startSeconds": 422.02,
+      "evidence": "something like Ashnod's altar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod's Altar",
+      "spokenText": "ashnaught's altar",
+      "role": "incidental",
+      "startSeconds": 427.98,
+      "evidence": "kci is another copy of ashnaught's altar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krark-Clan Ironworks",
+      "spokenText": "kci",
+      "role": "incidental",
+      "startSeconds": 427.98,
+      "evidence": "kci is another copy of ashnaught's altar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashnod's Altar",
+      "spokenText": "ashnaught's altar",
+      "role": "incidental",
+      "startSeconds": 445.5,
+      "evidence": "ashnaught's altar in my deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Krark-Clan Ironworks",
+      "spokenText": "kci",
+      "role": "incidental",
+      "startSeconds": 445.5,
+      "evidence": "in the form of kci and ashnaught's altar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Auramancer",
+      "spokenText": "aromancers",
+      "role": "incidental",
+      "startSeconds": 603.08,
+      "evidence": "get them out of your yard you know like aromancers",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Monk Idealist",
+      "spokenText": "monk idealist",
+      "role": "incidental",
+      "startSeconds": 603.08,
+      "evidence": "there's a monk idealist",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Replenish",
+      "spokenText": "replenish",
+      "role": "incidental",
+      "startSeconds": 634.56,
+      "evidence": "use enchantments as a good example replenish",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Replenish",
+      "spokenText": "replenish",
+      "role": "incidental",
+      "startSeconds": 659.96,
+      "evidence": "something like replenish",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bane of Progress",
+      "spokenText": "bane of progress",
+      "role": "incidental",
+      "startSeconds": 666.72,
+      "evidence": "put in the yard from a bane of progress",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Replenish",
+      "spokenText": "replenish",
+      "role": "incidental",
+      "startSeconds": 676.68,
+      "evidence": "like replenishes fema",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Claws of Gix",
+      "spokenText": "claws of gix",
+      "role": "incidental",
+      "startSeconds": 706.68,
+      "evidence": "using claw to claws of gix to sacrifice",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eternal Witness",
+      "spokenText": "eternal witness",
+      "role": "incidental",
+      "startSeconds": 787.64,
+      "evidence": "I've got like an eternal witness",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archaeomancer",
+      "spokenText": "Archaomancer",
+      "role": "incidental",
+      "startSeconds": 791.56,
+      "evidence": "it's a blue deck I should just run your Archaomancer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archaeomancer",
+      "spokenText": "Archaomancer",
+      "role": "incidental",
+      "startSeconds": 817.44,
+      "evidence": "I'm in blue I may as well run an Archaomancer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eternal Witness",
+      "spokenText": "eternal witness",
+      "role": "incidental",
+      "startSeconds": 820.9,
+      "evidence": "an eternal witness coming in and returning something",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Animate Dead",
+      "spokenText": "animate dead",
+      "role": "incidental",
+      "startSeconds": 827.64,
+      "evidence": "playing an animate dead",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Animate Dead",
+      "spokenText": "animate dead",
+      "role": "incidental",
+      "startSeconds": 833.46,
+      "evidence": "yeah animate dead",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Reanimate",
+      "spokenText": "reanimate",
+      "role": "incidental",
+      "startSeconds": 844.26,
+      "evidence": "same with reanimate",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sevinne's Reclamation",
+      "spokenText": "Savine's Reclamation",
+      "role": "incidental",
+      "startSeconds": 876.66,
+      "evidence": "Savine's Reclamation, that's",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swords to Plowshares",
+      "spokenText": "swords",
+      "role": "incidental",
+      "startSeconds": 980.5,
+      "evidence": "the only removal people run is like swords",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chaos Warp",
+      "spokenText": "chaos warp",
+      "role": "incidental",
+      "startSeconds": 1010.48,
+      "evidence": "a chaos warp I've seen just as many turn on a",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swords to Plowshares",
+      "spokenText": "swords plowshares",
+      "role": "incidental",
+      "startSeconds": 1012.42,
+      "evidence": "swords plowshares",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nethroi, Apex of Death",
+      "spokenText": "nethroy",
+      "role": "incidental",
+      "startSeconds": 1073.64,
+      "evidence": "that nethroy list was pretty fucking wild",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teshar, Ancestor's Apostle",
+      "spokenText": "tushar",
+      "role": "incidental",
+      "startSeconds": 1079.38,
+      "evidence": "tushar which is combo",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Mimeoplasm",
+      "spokenText": "the mimeoplasm",
+      "role": "incidental",
+      "startSeconds": 1093.2,
+      "evidence": "my earliest foray into this was the mimeoplasm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Mimeoplasm",
+      "spokenText": "mimeoplasm",
+      "role": "incidental",
+      "startSeconds": 1100.76,
+      "evidence": "mimeoplasm is kind of a reanimation",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Invisible Stalker",
+      "spokenText": "invisible stalker",
+      "role": "incidental",
+      "startSeconds": 1116.7,
+      "evidence": "a copy of uh the invisible stalker",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lord of Extinction",
+      "spokenText": "lord of extinction",
+      "role": "incidental",
+      "startSeconds": 1124.78,
+      "evidence": "what is it lord of extinction",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Reanimate",
+      "spokenText": "reanimate",
+      "role": "incidental",
+      "startSeconds": 1134.3,
+      "evidence": "shouldn't i run stuff like reanimate",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sharuum the Hegemon",
+      "spokenText": "Shroom",
+      "role": "incidental",
+      "startSeconds": 1151.86,
+      "evidence": "running a Shroom deck for a while",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Phyrexian Metamorph",
+      "spokenText": "Phyrexian Metamorph",
+      "role": "incidental",
+      "startSeconds": 1183.3,
+      "evidence": "like Sculpting Steel, Phyrexian Metamorph",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sculpting Steel",
+      "spokenText": "Sculpting Steel",
+      "role": "incidental",
+      "startSeconds": 1183.3,
+      "evidence": "like Sculpting Steel, Phyrexian Metamorph",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Magister Sphinx",
+      "spokenText": "the magistrate",
+      "role": "incidental",
+      "startSeconds": 1201.56,
+      "evidence": "somebody to 10 ... yeah the magistrate",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doom Blade",
+      "spokenText": "doom blade",
+      "role": "incidental",
+      "startSeconds": 1220.3,
+      "evidence": "you can't doom blade it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sphinx of the Steel Wind",
+      "spokenText": "sphinx of the still wind",
+      "role": "incidental",
+      "startSeconds": 1234.24,
+      "evidence": "i think it's sphinx of the still wind",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkwell Leviathan",
+      "spokenText": "inkwell leviathan",
+      "role": "incidental",
+      "startSeconds": 1245.88,
+      "evidence": "inkwell leviathan like it was just a",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sharuum the Hegemon",
+      "spokenText": "the room",
+      "role": "incidental",
+      "startSeconds": 1267.4,
+      "evidence": "okay well then I catch the room",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bruna, Light of Alabaster",
+      "spokenText": "Bruna",
+      "role": "incidental",
+      "startSeconds": 1282.58,
+      "evidence": "in my Bruna list",
+      "confidence": 0.99,
+      "modelName": "Bruna, the Fading Light",
+      "catalogueConfidence": 0.829
+    },
+    {
+      "canonicalName": "Bruna, Light of Alabaster",
+      "spokenText": "Bruna",
+      "role": "incidental",
+      "startSeconds": 1290.56,
+      "evidence": "recover with Bruna",
+      "confidence": 0.99,
+      "modelName": "Bruna, the Fading Light",
+      "catalogueConfidence": 0.829
+    },
+    {
+      "canonicalName": "Bruna, Light of Alabaster",
+      "spokenText": "Bruna",
+      "role": "incidental",
+      "startSeconds": 1292.62,
+      "evidence": "control both Bruna and",
+      "confidence": 0.99,
+      "modelName": "Bruna, the Fading Light",
+      "catalogueConfidence": 0.829
+    },
+    {
+      "canonicalName": "Meren of Clan Nel Toth",
+      "spokenText": "Mirren",
+      "role": "incidental",
+      "startSeconds": 1302.32,
+      "evidence": "We had a Mirren deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fleshbag Marauder",
+      "spokenText": "flesh bag",
+      "role": "incidental",
+      "startSeconds": 1312.58,
+      "evidence": "repeated flesh bag effects",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gray Merchant of Asphodel",
+      "spokenText": "gray merchant",
+      "role": "incidental",
+      "startSeconds": 1315.7,
+      "evidence": "repeated gray merchant moments",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karador, Ghost Chieftain",
+      "spokenText": "Carador",
+      "role": "incidental",
+      "startSeconds": 1319.2,
+      "evidence": "Tiff's Carador deck was very similar",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "Sun Titan",
+      "role": "incidental",
+      "startSeconds": 1335.38,
+      "evidence": "looking for Sun Titan style",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "Sun Titan",
+      "role": "incidental",
+      "startSeconds": 1343.28,
+      "evidence": "so many ways just to go off with Sun Titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Animate Dead",
+      "spokenText": "animate dead",
+      "role": "incidental",
+      "startSeconds": 1345.12,
+      "evidence": "and an animate dead and a necromancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Necromancy",
+      "spokenText": "necromancy",
+      "role": "incidental",
+      "startSeconds": 1345.12,
+      "evidence": "and an animate dead and a necromancy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emet-Selch of the Third Seat",
+      "spokenText": "Emmett Setch",
+      "role": "incidental",
+      "startSeconds": 1359.24,
+      "evidence": "Cameron's Dimir Emmett Setch",
+      "confidence": 0.99,
+      "modelName": "Emet-Selch, Unsundered",
+      "catalogueConfidence": 0.842
+    },
+    {
+      "canonicalName": "Emet-Selch of the Third Seat",
+      "spokenText": "Emmett Selcher",
+      "role": "incidental",
+      "startSeconds": 1360.64,
+      "evidence": "or Emmett Selcher how are you supposed to fucking say it",
+      "confidence": 0.99,
+      "modelName": "Emet-Selch, Unsundered",
+      "catalogueConfidence": 0.842
+    },
+    {
+      "canonicalName": "Tocasia, Dig Site Mentor",
+      "spokenText": "takasha dig site mentor",
+      "role": "incidental",
+      "startSeconds": 1386.68,
+      "evidence": "takasha dig site mentor where i",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eternal Witness",
+      "spokenText": "eternal witness",
+      "role": "incidental",
+      "startSeconds": 1400.2,
+      "evidence": "eternal witness timeless witness type stuff",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Timeless Witness",
+      "spokenText": "timeless witness",
+      "role": "incidental",
+      "startSeconds": 1400.2,
+      "evidence": "eternal witness timeless witness type stuff",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mazzy, Truesword Paladin",
+      "spokenText": "maizey",
+      "role": "incidental",
+      "startSeconds": 1421.98,
+      "evidence": "enchants maybe you could call it reanimator with maizey",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mazzy, Truesword Paladin",
+      "spokenText": "mazy",
+      "role": "incidental",
+      "startSeconds": 1436.16,
+      "evidence": "she puts them in this like mazy zone",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mazzy, Truesword Paladin",
+      "spokenText": "mazy",
+      "role": "incidental",
+      "startSeconds": 1440.48,
+      "evidence": "the mazy zone",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Gitrog Monster",
+      "spokenText": "the gitrog monster",
+      "role": "incidental",
+      "startSeconds": 1447.74,
+      "evidence": "i did do the gitrog monster for a little while",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Buried Alive",
+      "spokenText": "buried alive",
+      "role": "incidental",
+      "startSeconds": 1478.68,
+      "evidence": "my reanimates and buried alive",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Reanimate",
+      "spokenText": "reanimates",
+      "role": "incidental",
+      "startSeconds": 1478.68,
+      "evidence": "my reanimates and buried alive",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exhume",
+      "spokenText": "exhume",
+      "role": "incidental",
+      "startSeconds": 1484.7,
+      "evidence": "that deck was just flush with those cards yeah exhume",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Avatar of Woe",
+      "spokenText": "avatar woe",
+      "role": "incidental",
+      "startSeconds": 1489.68,
+      "evidence": "i had the avatar woe in it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Zur, Eternal Schemer",
+      "spokenText": "Zer",
+      "role": "incidental",
+      "startSeconds": 1510.16,
+      "evidence": "Zer sagas list",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Danse Macabre",
+      "spokenText": "Dance Macabre",
+      "role": "incidental",
+      "startSeconds": 1545.16,
+      "evidence": "one of the decks I'm a little bit more infamous for is Dance Macabre",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archaeomancer",
+      "spokenText": "Archaeomancer",
+      "role": "incidental",
+      "startSeconds": 1551.14,
+      "evidence": "involves an Archaeomancer, Eternal Witness",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Danse Macabre",
+      "spokenText": "Dance Macabre",
+      "role": "incidental",
+      "startSeconds": 1551.14,
+      "evidence": "The Dance Macabre loop involves",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eternal Witness",
+      "spokenText": "Eternal Witness",
+      "role": "incidental",
+      "startSeconds": 1551.14,
+      "evidence": "involves an Archaeomancer, Eternal Witness",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ardent Elementalist",
+      "spokenText": "Ardent Elementalist",
+      "role": "incidental",
+      "startSeconds": 1556.98,
+      "evidence": "those style cards, Ardent Elementalist",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Danse Macabre",
+      "spokenText": "Dance Macabre",
+      "role": "incidental",
+      "startSeconds": 1572.46,
+      "evidence": "based off of the card Dance Macabre",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archaeomancer",
+      "spokenText": "Archaomancer",
+      "role": "incidental",
+      "startSeconds": 1575.88,
+      "evidence": "if the Archaomancer is the guy that you sack",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archon of Cruelty",
+      "spokenText": "archon of cruelty",
+      "role": "incidental",
+      "startSeconds": 1633.8,
+      "evidence": "pulling things out of the yard like the archon of cruelty",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dusk Mangler",
+      "spokenText": "dusk mangler",
+      "role": "incidental",
+      "startSeconds": 1638.84,
+      "evidence": "dusk mangler you know",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flayer of the Hatebound",
+      "spokenText": "hate flare the hate bound",
+      "role": "incidental",
+      "startSeconds": 1643.28,
+      "evidence": "and hate flare the hate bound",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terror of the Peaks",
+      "spokenText": "terror of the peaks",
+      "role": "incidental",
+      "startSeconds": 1643.28,
+      "evidence": "terror of the peaks war storm surge",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Warstorm Surge",
+      "spokenText": "war storm surge",
+      "role": "incidental",
+      "startSeconds": 1643.28,
+      "evidence": "terror of the peaks war storm surge",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Crucible of Worlds",
+      "spokenText": "crucible of worlds",
+      "role": "incidental",
+      "startSeconds": 1776.1,
+      "evidence": "crucible of worlds package in a deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goblin Welder",
+      "spokenText": "Goblin Welder",
+      "role": "incidental",
+      "startSeconds": 1806.66,
+      "evidence": "You look no further than Goblin Welder",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goblin Welder",
+      "spokenText": "Goblin Welder",
+      "role": "incidental",
+      "startSeconds": 1808.68,
+      "evidence": "no other card like Goblin Welder",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Daretti, Rocketeer Engineer",
+      "spokenText": "Rockabilly Doretti",
+      "role": "incidental",
+      "startSeconds": 1824.16,
+      "evidence": "or Rockabilly Doretti, or whatever",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Soul of New Phyrexia",
+      "spokenText": "Slowbad",
+      "role": "incidental",
+      "startSeconds": 1840.92,
+      "evidence": "Slowbad and artifacts and creatures",
+      "confidence": 0.8,
+      "modelName": "Slobad, Soul of New Phyrexia",
+      "catalogueConfidence": 0.84
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "Blade Wing",
+      "role": "incidental",
+      "startSeconds": 1874.18,
+      "evidence": "I've got a Blade Wing deck",
+      "confidence": 0.73,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "wing",
+      "role": "incidental",
+      "startSeconds": 1880.64,
+      "evidence": "wing, Tara, or lore hold",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Tara",
+      "role": "incidental",
+      "startSeconds": 1880.64,
+      "evidence": "wing, Tara, or lore hold",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Velomachus Lorehold",
+      "spokenText": "lore hold",
+      "role": "incidental",
+      "startSeconds": 1882.44,
+      "evidence": "lore hold. Which one do you want to start with?",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Tara",
+      "role": "incidental",
+      "startSeconds": 1884.72,
+      "evidence": "I actually want to do Tara",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Tara, Herald of Hope",
+      "role": "incidental",
+      "startSeconds": 1894.78,
+      "evidence": "Tara, Herald of Hope",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Tara",
+      "role": "incidental",
+      "startSeconds": 1908.52,
+      "evidence": "cards, Tara gains Flying",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Taro",
+      "role": "incidental",
+      "startSeconds": 2100.46,
+      "evidence": "back to Taro",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 2119.78,
+      "evidence": "Whenever Terra deals combat",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Celes, Rune Knight",
+      "spokenText": "Celeste",
+      "role": "incidental",
+      "startSeconds": 2172.96,
+      "evidence": "the Celeste creature",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Celes, Rune Knight",
+      "spokenText": "celeste",
+      "role": "incidental",
+      "startSeconds": 2204.52,
+      "evidence": "in that celeste chick's case she actually gives them counters",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 2223.76,
+      "evidence": "I actually think Terra is pretty crazy",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bruna, Light of Alabaster",
+      "spokenText": "bruna",
+      "role": "incidental",
+      "startSeconds": 2249.44,
+      "evidence": "one of the stronger plays for me in that bruna list",
+      "confidence": 0.99,
+      "modelName": "Bruna, the Fading Light",
+      "catalogueConfidence": 0.829
+    },
+    {
+      "canonicalName": "Bruna, Light of Alabaster",
+      "spokenText": "bruna",
+      "role": "incidental",
+      "startSeconds": 2255.46,
+      "evidence": "i cast bruna pulling karmic guide into play",
+      "confidence": 1,
+      "modelName": "Bruna, the Fading Light",
+      "catalogueConfidence": 0.829
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 2255.46,
+      "evidence": "karmic guide down there in the graveyard",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 2275.62,
+      "evidence": "she'll just grab the karmic guide",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 2300.88,
+      "evidence": "you're using your karmic guide",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "sun titan",
+      "role": "incidental",
+      "startSeconds": 2306.08,
+      "evidence": "to bring your sun titan back",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 2313.02,
+      "evidence": "The karmic guide's a big one in those chains",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 2317.82,
+      "evidence": "the karmic guide is the best of them",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 2326.52,
+      "evidence": "Terra doesn't look like she can reanimate",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Redemption Choir",
+      "spokenText": "Redemption Choir",
+      "role": "incidental",
+      "startSeconds": 2341.48,
+      "evidence": "the seven I landed on are Redemption Choir",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "Karmic Guide",
+      "role": "incidental",
+      "startSeconds": 2343.52,
+      "evidence": "Karmic Guide of course",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Phyrexian Delver",
+      "spokenText": "Phyrexian Delver",
+      "role": "incidental",
+      "startSeconds": 2345.72,
+      "evidence": "Phyrexian Delver",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Young Necromancer",
+      "spokenText": "Young Necromancer",
+      "role": "incidental",
+      "startSeconds": 2347.16,
+      "evidence": "Young Necromancer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Metamorphosis Fanatic",
+      "spokenText": "Metamorphosis Fanatic",
+      "role": "incidental",
+      "startSeconds": 2349.48,
+      "evidence": "Metamorphosis Fanatic, Sister Hospitaller",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sister Hospitaller",
+      "spokenText": "Sister Hospitaller",
+      "role": "incidental",
+      "startSeconds": 2349.48,
+      "evidence": "Metamorphosis Fanatic, Sister Hospitaller",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "Sun Titan",
+      "role": "incidental",
+      "startSeconds": 2352.16,
+      "evidence": "and then Sun Titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "Sun Titan",
+      "role": "incidental",
+      "startSeconds": 2355.56,
+      "evidence": "the Sun Titan reaches what the Redemption Choir does",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Redemption Choir",
+      "spokenText": "Redemption Choir",
+      "role": "incidental",
+      "startSeconds": 2357.44,
+      "evidence": "Redemption Choir does",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Redemption Choir",
+      "spokenText": "Redemption Choir",
+      "role": "incidental",
+      "startSeconds": 2362.6,
+      "evidence": "the Redemption Choir actually goes when it attacks too",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Angel of Indemnity",
+      "spokenText": "Angel of Indemnity",
+      "role": "incidental",
+      "startSeconds": 2368.84,
+      "evidence": "would probably be the Angel of Indemnity",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Angel of Indemnity",
+      "spokenText": "Angel of Indemnity",
+      "role": "incidental",
+      "startSeconds": 2373.46,
+      "evidence": "Angel of Indemnity",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ardent Elementalist",
+      "spokenText": "Arden Elementalist",
+      "role": "incidental",
+      "startSeconds": 2409,
+      "evidence": "there's an Arden Elementalist in this list",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Victimize",
+      "spokenText": "victimize",
+      "role": "incidental",
+      "startSeconds": 2415.82,
+      "evidence": "zone change one more time with the victimize",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ardent Elementalist",
+      "spokenText": "Arden Elementalist",
+      "role": "incidental",
+      "startSeconds": 2420.78,
+      "evidence": "So like Arden Elementalist",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doomed Necromancer",
+      "spokenText": "doomed necromancer",
+      "role": "incidental",
+      "startSeconds": 2423.16,
+      "evidence": "doomed necromancer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "Sun Titan",
+      "role": "incidental",
+      "startSeconds": 2424.64,
+      "evidence": "it's Sun Titan compliant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Priest of Fell Rites",
+      "spokenText": "priest of the fell rights",
+      "role": "incidental",
+      "startSeconds": 2426.68,
+      "evidence": "priest of the fell rights is another sun titan compliant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "sun titan",
+      "role": "incidental",
+      "startSeconds": 2426.68,
+      "evidence": "another sun titan compliant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rejoin the Fight",
+      "spokenText": "rejoin the fight",
+      "role": "incidental",
+      "startSeconds": 2460.26,
+      "evidence": "It's called rejoin the fight",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 2482.64,
+      "evidence": "if karmic guide is one of your only options",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 2525.2,
+      "evidence": "karmic guide into a sister uh hospital or",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sister Hospitaller",
+      "spokenText": "sister uh hospital or",
+      "role": "incidental",
+      "startSeconds": 2525.2,
+      "evidence": "karmic guide into a sister uh hospital or",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sister Hospitaller",
+      "spokenText": "sister hospital or",
+      "role": "incidental",
+      "startSeconds": 2532.36,
+      "evidence": "the sister hospital or is a three two",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Blood Artist",
+      "spokenText": "blood artist",
+      "role": "incidental",
+      "startSeconds": 2579.94,
+      "evidence": "there's a blood artist",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Syr Konrad, the Grim",
+      "spokenText": "sir conrad",
+      "role": "incidental",
+      "startSeconds": 2584.18,
+      "evidence": "a sir conrad that's watching stuff leave graveyard",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 2596.78,
+      "evidence": "that Terra doesn't speak to necessarily",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Blasphemous Act",
+      "spokenText": "Blasphemous Act",
+      "role": "incidental",
+      "startSeconds": 2615.98,
+      "evidence": "I'm going to cast Blasphemous Act",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Blasphemous Act",
+      "spokenText": "blasphemous act",
+      "role": "incidental",
+      "startSeconds": 2619.12,
+      "evidence": "they'll blasphemous act all your stuff away",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malakir Bloodwitch",
+      "spokenText": "malakir rebirth",
+      "role": "incidental",
+      "startSeconds": 2619.12,
+      "evidence": "if i malakir rebirth one of these chainers in response",
+      "confidence": 1,
+      "modelName": "Malakir Rebirth",
+      "catalogueConfidence": 0.893
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "tara",
+      "role": "incidental",
+      "startSeconds": 2632.6,
+      "evidence": "if tara is among these creatures",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "sun titan",
+      "role": "incidental",
+      "startSeconds": 2636.8,
+      "evidence": "okay well sun titan her",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 2641.3,
+      "evidence": "malakir rebirth the karmic guide",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malakir Bloodwitch",
+      "spokenText": "malakir rebirth",
+      "role": "incidental",
+      "startSeconds": 2641.3,
+      "evidence": "you could malakir rebirth the karmic guide",
+      "confidence": 1,
+      "modelName": "Malakir Rebirth",
+      "catalogueConfidence": 0.893
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "sun titan",
+      "role": "incidental",
+      "startSeconds": 2648.7,
+      "evidence": "brings back the sun titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "tara",
+      "role": "incidental",
+      "startSeconds": 2648.7,
+      "evidence": "that then brings back tara",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "sun titan",
+      "role": "incidental",
+      "startSeconds": 2652.9,
+      "evidence": "a six six sun titan tara",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "tara",
+      "role": "incidental",
+      "startSeconds": 2652.9,
+      "evidence": "a six six sun titan tara",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 2657.78,
+      "evidence": "i'm gonna do karmic guide again with her",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archpriest of Shadows",
+      "spokenText": "arch priest arch priest of shadows",
+      "role": "incidental",
+      "startSeconds": 2689.42,
+      "evidence": "arch priest arch priest of shadows",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Guardian Scalelord",
+      "spokenText": "guardian scale lord",
+      "role": "incidental",
+      "startSeconds": 2689.42,
+      "evidence": "introduce guardian scale lord",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Writ of Return",
+      "spokenText": "writ of return",
+      "role": "incidental",
+      "startSeconds": 2689.42,
+      "evidence": "writ of return to her",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Guardian Scalelord",
+      "spokenText": "guardian scale lord",
+      "role": "incidental",
+      "startSeconds": 2696.74,
+      "evidence": "guardian scale lord is five mana",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archpriest of Shadows",
+      "spokenText": "Archpriest of Shadows",
+      "role": "incidental",
+      "startSeconds": 2741.87,
+      "evidence": "Archpriest of Shadows, same idea",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archpriest of Shadows",
+      "spokenText": "Archpriest's Shadows",
+      "role": "incidental",
+      "startSeconds": 2761.37,
+      "evidence": "I love Archpriest's Shadows",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Writ of Return",
+      "spokenText": "Rid of return",
+      "role": "incidental",
+      "startSeconds": 2771.45,
+      "evidence": "Rid of return",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Writ of Return",
+      "spokenText": "Rite of Return",
+      "role": "incidental",
+      "startSeconds": 2807.37,
+      "evidence": "think about Rite of Return, dear listener",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Olivia, Crimson Bride",
+      "spokenText": "in Bride",
+      "role": "incidental",
+      "startSeconds": 2812.85,
+      "evidence": "in Bride. She's flying, she's Haze, she's 3-4",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Olivia, Crimson Bride",
+      "spokenText": "Olivia",
+      "role": "incidental",
+      "startSeconds": 2826.83,
+      "evidence": "if you lose Olivia",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Living Death",
+      "spokenText": "living death",
+      "role": "incidental",
+      "startSeconds": 2858.95,
+      "evidence": "in decks like this like the living death",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unburial Rites",
+      "spokenText": "on burial rites",
+      "role": "incidental",
+      "startSeconds": 2861.25,
+      "evidence": "I've gone on burial rites",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unburial Rites",
+      "spokenText": "burial rites",
+      "role": "incidental",
+      "startSeconds": 2868.67,
+      "evidence": "the burial rites",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rejoin the Fight",
+      "spokenText": "rejoin the fighter",
+      "role": "incidental",
+      "startSeconds": 2871.39,
+      "evidence": "the rejoin the fighter",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Victimize",
+      "spokenText": "victimized",
+      "role": "incidental",
+      "startSeconds": 2872.85,
+      "evidence": "I already mentioned victimized",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Stitch Together",
+      "spokenText": "stitched together",
+      "role": "incidental",
+      "startSeconds": 2875.29,
+      "evidence": "stitched together",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Priest of Fell Rites",
+      "spokenText": "priest of the fell rights",
+      "role": "incidental",
+      "startSeconds": 2876.41,
+      "evidence": "priest of the fell rights",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Tara",
+      "role": "incidental",
+      "startSeconds": 2917.67,
+      "evidence": "I want to stop Tara from having her cake",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 2939.99,
+      "evidence": "you don't get a trigger off of Terra",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Animate Dead",
+      "spokenText": "reanimate dead",
+      "role": "incidental",
+      "startSeconds": 2942.75,
+      "evidence": "just cast a reanimate dead",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 2966.71,
+      "evidence": "just say well Terra does it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 2981.07,
+      "evidence": "Terra and the chaining ones",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cathar Commando",
+      "spokenText": "Cathar Commando",
+      "role": "incidental",
+      "startSeconds": 2994.47,
+      "evidence": "so like Cathar Commando",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cathar Commando",
+      "spokenText": "Cathar Commando",
+      "role": "incidental",
+      "startSeconds": 2998.43,
+      "evidence": "an early Cathar Commando",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Arcane Signet",
+      "spokenText": "arcane signet",
+      "role": "incidental",
+      "startSeconds": 3006.39,
+      "evidence": "somebody's fucking arcane signet",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Westfold Rider",
+      "spokenText": "Westfold Rider",
+      "role": "incidental",
+      "startSeconds": 3026.25,
+      "evidence": "there's the Westfold Rider",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Generous Gift",
+      "spokenText": "generous gift",
+      "role": "incidental",
+      "startSeconds": 3048.39,
+      "evidence": "target her with generous gift",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sun Titan",
+      "spokenText": "sun Titan",
+      "role": "incidental",
+      "startSeconds": 3054.53,
+      "evidence": "reanimate it with your sun Titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witch Hunter",
+      "spokenText": "witch enchanter",
+      "role": "incidental",
+      "startSeconds": 3061.65,
+      "evidence": "talk about cards like witch enchanter",
+      "confidence": 1,
+      "modelName": "Witch Enchanter",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Witch Hunter",
+      "spokenText": "witch enchanter",
+      "role": "incidental",
+      "startSeconds": 3067.15,
+      "evidence": "they had played the witch enchanter",
+      "confidence": 1,
+      "modelName": "Witch Enchanter",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Witch Hunter",
+      "spokenText": "witch enchanter",
+      "role": "incidental",
+      "startSeconds": 3072.77,
+      "evidence": "They routed the witch enchanter",
+      "confidence": 1,
+      "modelName": "Witch Enchanter",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Witch Hunter",
+      "spokenText": "witch enchanter",
+      "role": "incidental",
+      "startSeconds": 3074.35,
+      "evidence": "It might not have been a witch enchanter",
+      "confidence": 1,
+      "modelName": "Witch Enchanter",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Skyclave Apparition",
+      "spokenText": "Skyclave Apparition",
+      "role": "incidental",
+      "startSeconds": 3092.07,
+      "evidence": "Skyclave Apparition and a Sack Outlet and her",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Primaris Eliminator",
+      "spokenText": "Primaris Eliminator",
+      "role": "incidental",
+      "startSeconds": 3099.39,
+      "evidence": "Primaris Eliminator",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Massacre Wurm",
+      "spokenText": "Massacre Worm",
+      "role": "incidental",
+      "startSeconds": 3108.31,
+      "evidence": "A Massacre Worm and a Chupacabra all rolled into one",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ravenous Chupacabra",
+      "spokenText": "Chupacabra",
+      "role": "incidental",
+      "startSeconds": 3108.31,
+      "evidence": "a Chupacabra all rolled into one",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Puppeteer Clique",
+      "spokenText": "Puppeteer Click",
+      "role": "incidental",
+      "startSeconds": 3113.49,
+      "evidence": "Puppeteer Click",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Puppeteer Clique",
+      "spokenText": "Puppeteer Click",
+      "role": "incidental",
+      "startSeconds": 3118.87,
+      "evidence": "good outcomes with the Puppeteer Click",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Alabaster Host Intercessor",
+      "spokenText": "Alabaster Host Intercessor",
+      "role": "incidental",
+      "startSeconds": 3140.09,
+      "evidence": "Another one is the Alabaster Host Intercessor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Oblivion Ring",
+      "spokenText": "O-ring",
+      "role": "incidental",
+      "startSeconds": 3152.07,
+      "evidence": "it's an O-ring that you can ditch into your graveyard",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Meteor Golem",
+      "spokenText": "Meteor Golem",
+      "role": "incidental",
+      "startSeconds": 3164.79,
+      "evidence": "That's cool. Meteor Golem",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Alabaster Host Intercessor",
+      "spokenText": "alabaster or alabaster host intercessor",
+      "role": "incidental",
+      "startSeconds": 3168.31,
+      "evidence": "with the alabaster or alabaster host intercessor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Angel of the Ruins",
+      "spokenText": "the ruins",
+      "role": "incidental",
+      "startSeconds": 3168.31,
+      "evidence": "the ruins same kind of situation with the alabaster",
+      "confidence": 0.76,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Zur, Eternal Schemer",
+      "spokenText": "zur",
+      "role": "incidental",
+      "startSeconds": 3182.49,
+      "evidence": "some of my learnings from the zur list",
+      "confidence": 0.78,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Far Traveler",
+      "spokenText": "far traveler",
+      "role": "incidental",
+      "startSeconds": 3186.85,
+      "evidence": "running something like far traveler",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Far Traveler",
+      "spokenText": "far traveler",
+      "role": "incidental",
+      "startSeconds": 3192.51,
+      "evidence": "background of far traveler will just flicker them",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "tara",
+      "role": "incidental",
+      "startSeconds": 3192.51,
+      "evidence": "tara is now background of far traveler",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teleportation Circle",
+      "spokenText": "teleportation circle",
+      "role": "incidental",
+      "startSeconds": 3207.55,
+      "evidence": "Or teleportation circle",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Conjurer's Closet",
+      "spokenText": "Conjurus Closet",
+      "role": "incidental",
+      "startSeconds": 3209.11,
+      "evidence": "going with Conjurus Closet",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nahiri's Resolve",
+      "spokenText": "Nahiri's Resolve",
+      "role": "incidental",
+      "startSeconds": 3228.31,
+      "evidence": "I even put Nahiri's Resolve in here",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Polluted Cistern // Dim Oubliette",
+      "spokenText": "Polluted Cistern",
+      "role": "incidental",
+      "startSeconds": 3264.47,
+      "evidence": "A Polluted Cistern",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Polluted Cistern // Dim Oubliette",
+      "spokenText": "Dim Oubliette",
+      "role": "incidental",
+      "startSeconds": 3266.89,
+      "evidence": "it's Dim Oubliette and Polluted Cistern",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Polluted Cistern // Dim Oubliette",
+      "spokenText": "Dim Oubliette",
+      "role": "incidental",
+      "startSeconds": 3269.85,
+      "evidence": "So the Dim Oubliette",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Polluted Cistern // Dim Oubliette",
+      "spokenText": "Polluted Cistern",
+      "role": "incidental",
+      "startSeconds": 3281.41,
+      "evidence": "Polluted Cistern is one in a black",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Polluted Cistern // Dim Oubliette",
+      "spokenText": "cistern",
+      "role": "incidental",
+      "startSeconds": 3318.67,
+      "evidence": "which triggers the cistern",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Polluted Cistern // Dim Oubliette",
+      "spokenText": "cistern",
+      "role": "incidental",
+      "startSeconds": 3322.75,
+      "evidence": "the cistern",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sidisi, Brood Tyrant",
+      "spokenText": "Sidisi",
+      "role": "incidental",
+      "startSeconds": 3330.57,
+      "evidence": "Sidisi list",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "General Tazri",
+      "spokenText": "General Crete",
+      "role": "incidental",
+      "startSeconds": 3358.21,
+      "evidence": "things like General Crete",
+      "confidence": 1,
+      "modelName": "General Kreat",
+      "catalogueConfidence": 0.92
+    },
+    {
+      "canonicalName": "Molten Gatekeeper",
+      "spokenText": "Molten Gatekeeper",
+      "role": "incidental",
+      "startSeconds": 3362.77,
+      "evidence": "Molten Gatekeeper, Purphoros, God of the Forge",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Purphoros, God of the Forge",
+      "spokenText": "Purphoros, God of the Forge",
+      "role": "incidental",
+      "startSeconds": 3362.77,
+      "evidence": "Molten Gatekeeper, Purphoros, God of the Forge",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Impact Tremors",
+      "spokenText": "impact tremor",
+      "role": "incidental",
+      "startSeconds": 3370.09,
+      "evidence": "do impact tremor style effects that are creatures",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Purphoros, God of the Forge",
+      "spokenText": "perforos",
+      "role": "incidental",
+      "startSeconds": 3374.03,
+      "evidence": "get your perforos out of your graveyard",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Metamorphosis Fanatic",
+      "spokenText": "metastatic whatever dude is the metamorphosis fanatic",
+      "role": "incidental",
+      "startSeconds": 3378.53,
+      "evidence": "your metastatic whatever dude is the metamorphosis fanatic",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Phyrexian Delver",
+      "spokenText": "phyrexian whatever",
+      "role": "incidental",
+      "startSeconds": 3378.53,
+      "evidence": "with your phyrexian whatever",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gau, Feral Youth",
+      "spokenText": "gau feral youth",
+      "role": "incidental",
+      "startSeconds": 3389.49,
+      "evidence": "one of the top cards with her is gau feral youth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gau, Feral Youth",
+      "spokenText": "gow",
+      "role": "incidental",
+      "startSeconds": 3403.35,
+      "evidence": "gowdil's damage equal to its power to each opponent",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cataclysmic Gearhulk",
+      "spokenText": "cataclysmic gear hulk",
+      "role": "incidental",
+      "startSeconds": 3429.51,
+      "evidence": "the cataclysmic gear hulk that you have in here",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "tara",
+      "role": "incidental",
+      "startSeconds": 3472.73,
+      "evidence": "tara's still in the game",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Soul of New Phyrexia",
+      "spokenText": "slow bad",
+      "role": "incidental",
+      "startSeconds": 3507.11,
+      "evidence": "the slow bad deck",
+      "confidence": 0.8,
+      "modelName": "Slobad, Soul of New Phyrexia",
+      "catalogueConfidence": 0.84
+    },
+    {
+      "canonicalName": "Slobad, Iron Goblin",
+      "spokenText": "slow, bad",
+      "role": "incidental",
+      "startSeconds": 3636.47,
+      "evidence": "that same slow, bad deck",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "General Marhault Elsdragon",
+      "spokenText": "general Marhott",
+      "role": "incidental",
+      "startSeconds": 3643.27,
+      "evidence": "in my general Marhott list",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vicious Shadows",
+      "spokenText": "vicious shadows",
+      "role": "incidental",
+      "startSeconds": 3652.55,
+      "evidence": "that vicious shadows",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Oblivion Stone",
+      "spokenText": "Oblivion Stone",
+      "role": "incidental",
+      "startSeconds": 3696.27,
+      "evidence": "take Oblivion Stone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nevinyrral's Disk",
+      "spokenText": "Nev's disc",
+      "role": "incidental",
+      "startSeconds": 3698.31,
+      "evidence": "Nev's disc and I take",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Oblivion Stone",
+      "spokenText": "Oblivion Stone",
+      "role": "incidental",
+      "startSeconds": 3714.17,
+      "evidence": "Oblivion Stone shows up",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Oblivion Stone",
+      "spokenText": "the stone",
+      "role": "incidental",
+      "startSeconds": 3734.59,
+      "evidence": "I'm going to blow the stone",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Daretti, Scrap Savant",
+      "spokenText": "Duretti",
+      "role": "incidental",
+      "startSeconds": 3739.67,
+      "evidence": "I had that Duretti",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Reckless Fireweaver",
+      "spokenText": "reckless fire weaver",
+      "role": "incidental",
+      "startSeconds": 3765.77,
+      "evidence": "put stuff like reckless fire weaver down",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cataclysmic Gearhulk",
+      "spokenText": "cataclysmic gear hulk",
+      "role": "incidental",
+      "startSeconds": 3777.79,
+      "evidence": "when it comes to this cataclysmic gear hulk",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ruinous Ultimatum",
+      "spokenText": "ruinous ultimatum",
+      "role": "incidental",
+      "startSeconds": 3789.51,
+      "evidence": "totally like ruinous ultimatum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ruinous Ultimatum",
+      "spokenText": "ruinous ultimatum",
+      "role": "incidental",
+      "startSeconds": 3793.99,
+      "evidence": "yeah ruinous ultimatum is this color",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ondu Rising",
+      "spokenText": "undo inversion",
+      "role": "incidental",
+      "startSeconds": 3800.77,
+      "evidence": "in here i've got undo inversion instead",
+      "confidence": 0.99,
+      "modelName": "Ondu Inversion",
+      "catalogueConfidence": 0.875
+    },
+    {
+      "canonicalName": "Primaris Eliminator",
+      "spokenText": "primaris execution exterminator guy",
+      "role": "incidental",
+      "startSeconds": 3826.55,
+      "evidence": "keep doing this primaris execution exterminator guy",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Massacre Wurm",
+      "spokenText": "massacre worm",
+      "role": "incidental",
+      "startSeconds": 3833.85,
+      "evidence": "massacre worm in here probably should",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cataclysmic Gearhulk",
+      "spokenText": "cataclysm and gear hulk",
+      "role": "incidental",
+      "startSeconds": 3849.41,
+      "evidence": "doing cataclysm and gear hulk over and over",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "tara",
+      "role": "incidental",
+      "startSeconds": 3868.97,
+      "evidence": "keep using tara to bring back",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cataclysmic Gearhulk",
+      "spokenText": "cataclysmic gear hold",
+      "role": "incidental",
+      "startSeconds": 3876.23,
+      "evidence": "brings back the cataclysmic gear hold",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sister Hospitaller",
+      "spokenText": "sister hospitaler",
+      "role": "incidental",
+      "startSeconds": 3876.23,
+      "evidence": "sister hospitaler that then brings back",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Farewell",
+      "spokenText": "farewelled",
+      "role": "incidental",
+      "startSeconds": 3949.09,
+      "evidence": "it was like, he farewelled me",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Farewell",
+      "spokenText": "farewell",
+      "role": "incidental",
+      "startSeconds": 3955.35,
+      "evidence": "without actually having a farewell",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Atris, Oracle of Half-Truths",
+      "spokenText": "Atrus",
+      "role": "incidental",
+      "startSeconds": 3978.15,
+      "evidence": "I've got Atrus in the zone here",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 4030.39,
+      "evidence": "what you can do with something like Terra",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "lore hold",
+      "role": "incidental",
+      "startSeconds": 4073.35,
+      "evidence": "the new lore hold commander",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "lore hold the historian",
+      "role": "incidental",
+      "startSeconds": 4081.55,
+      "evidence": "lore hold the historian",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "con sphinx",
+      "role": "incidental",
+      "startSeconds": 4123.53,
+      "evidence": "that looks like a con sphinx to me",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Restoration Seminar",
+      "spokenText": "restoration seminar",
+      "role": "incidental",
+      "startSeconds": 4172.33,
+      "evidence": "In this case, the restoration seminar",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "lore hold",
+      "role": "incidental",
+      "startSeconds": 4198.39,
+      "evidence": "lore hold deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Insurrection",
+      "spokenText": "insurrection",
+      "role": "incidental",
+      "startSeconds": 4205.95,
+      "evidence": "somebody do an insurrection",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Insurrection",
+      "spokenText": "Insurrection",
+      "role": "incidental",
+      "startSeconds": 4219.75,
+      "evidence": "You're like, Insurrection, damn it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Insurrection",
+      "spokenText": "Insurrection",
+      "role": "incidental",
+      "startSeconds": 4221.51,
+      "evidence": "Insurrection's a great card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 4267.71,
+      "evidence": "Terra is doing",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 4269.73,
+      "evidence": "about Terra is that she feeds your yard",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Winter, Cynical Opportunist",
+      "spokenText": "winter",
+      "role": "incidental",
+      "startSeconds": 4323.17,
+      "evidence": "the realization I had with that winter",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Winter, Cynical Opportunist",
+      "spokenText": "Golgari winter",
+      "role": "incidental",
+      "startSeconds": 4325.37,
+      "evidence": "the Golgari winter",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bruna, Light of Alabaster",
+      "spokenText": "Bruna",
+      "role": "incidental",
+      "startSeconds": 4373.97,
+      "evidence": "I'm missing from Bruna",
+      "confidence": 0.99,
+      "modelName": "Bruna, the Fading Light",
+      "catalogueConfidence": 0.829
+    },
+    {
+      "canonicalName": "Matzalantli, the Great Door // The Core",
+      "spokenText": "matt lazani",
+      "role": "incidental",
+      "startSeconds": 4420.67,
+      "evidence": "the matt lazani",
+      "confidence": 0.93,
+      "modelName": "Matzalantli, the Great Door",
+      "catalogueConfidence": 0.949
+    },
+    {
+      "canonicalName": "Murmuring Volume",
+      "spokenText": "murmuring tome",
+      "role": "incidental",
+      "startSeconds": 4431.97,
+      "evidence": "murmuring tome dropped",
+      "confidence": 0.96,
+      "modelName": "Murmuring Tome",
+      "catalogueConfidence": 0.948
+    },
+    {
+      "canonicalName": "Thrór's Map",
+      "spokenText": "Thor's map",
+      "role": "incidental",
+      "startSeconds": 4431.97,
+      "evidence": "Thor's map dropped",
+      "confidence": 0.76,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "lore hold",
+      "role": "incidental",
+      "startSeconds": 4548.17,
+      "evidence": "legends like lore hold",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Slobad, Iron Goblin",
+      "spokenText": "slow, bad",
+      "role": "incidental",
+      "startSeconds": 4704.65,
+      "evidence": "the slow, bad list",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nim Deathmantle",
+      "spokenText": "Nim Deathmantle",
+      "role": "incidental",
+      "startSeconds": 4717.05,
+      "evidence": "Nim Deathmantle style stuff",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Avacyn, Angel of Hope",
+      "spokenText": "Avacyn",
+      "role": "incidental",
+      "startSeconds": 4877.23,
+      "evidence": "Avacyn to cast this restoration seminar",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Restoration Seminar",
+      "spokenText": "restoration seminar",
+      "role": "incidental",
+      "startSeconds": 4881.35,
+      "evidence": "restoration seminar",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "lore holds",
+      "role": "incidental",
+      "startSeconds": 4944.99,
+      "evidence": "the more that lore holds out",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rise of the Eldrazi",
+      "spokenText": "rise of the Eldrazi",
+      "role": "incidental",
+      "startSeconds": 4976.21,
+      "evidence": "hitting that rise of the Eldrazi",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Soulfire Eruption",
+      "spokenText": "soul fire eruption",
+      "role": "incidental",
+      "startSeconds": 4976.21,
+      "evidence": "with a soul fire eruption",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "Sensei's Defining Tops",
+      "role": "incidental",
+      "startSeconds": 5018.17,
+      "evidence": "do Sensei's Defining Tops to try to make it happen",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Storm Herd",
+      "spokenText": "Storm Heard",
+      "role": "incidental",
+      "startSeconds": 5028.15,
+      "evidence": "Like, oh, Storm Heard",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "Lorehold",
+      "role": "incidental",
+      "startSeconds": 5052.77,
+      "evidence": "that version of Lorehold",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "Lorehold",
+      "role": "incidental",
+      "startSeconds": 5055.35,
+      "evidence": "two Lorehold decks",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "Lorehold",
+      "role": "incidental",
+      "startSeconds": 5061.41,
+      "evidence": "which version of Lorehold are we playing",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "khalia of the vast",
+      "role": "incidental",
+      "startSeconds": 5115.79,
+      "evidence": "it is a khalia of the vast list",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "lore hold of the vast",
+      "role": "incidental",
+      "startSeconds": 5115.79,
+      "evidence": "lore hold of the vast if you want to call it that",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "False Defeat",
+      "spokenText": "false defeat",
+      "role": "incidental",
+      "startSeconds": 5142.63,
+      "evidence": "in the form of false defeat",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gisela, Blade of Goldnight",
+      "spokenText": "Gisela the Blade of the Gold Knight",
+      "role": "incidental",
+      "startSeconds": 5148.37,
+      "evidence": "you have your Gisela the Blade of the Gold Knight",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Reya Dawnbringer",
+      "spokenText": "Rhea Dawnbringer",
+      "role": "incidental",
+      "startSeconds": 5163.33,
+      "evidence": "Rhea Dawnbringer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emerge from the Cocoon",
+      "spokenText": "emerge from the cocoon",
+      "role": "incidental",
+      "startSeconds": 5178.37,
+      "evidence": "or your emerge from the cocoon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Invoke Justice",
+      "spokenText": "invoke justice",
+      "role": "incidental",
+      "startSeconds": 5178.37,
+      "evidence": "or your invoke justice",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Karmic Guide",
+      "spokenText": "karmic guide",
+      "role": "incidental",
+      "startSeconds": 5178.37,
+      "evidence": "something like your karmic guide",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Defy Death",
+      "spokenText": "defy death",
+      "role": "incidental",
+      "startSeconds": 5183.75,
+      "evidence": "defy death or your resurrection",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Marshal's Anthem",
+      "spokenText": "marshals anthem",
+      "role": "incidental",
+      "startSeconds": 5183.75,
+      "evidence": "god forbid your marshals anthem",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Resurrection",
+      "spokenText": "resurrection",
+      "role": "incidental",
+      "startSeconds": 5183.75,
+      "evidence": "defy death or your resurrection",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 5224.13,
+      "evidence": "different with Terra",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strike It Rich",
+      "spokenText": "strike it rich",
+      "role": "incidental",
+      "startSeconds": 5236.15,
+      "evidence": "The strike it rich",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Storm Herd",
+      "spokenText": "storm hurt",
+      "role": "incidental",
+      "startSeconds": 5238.37,
+      "evidence": "storm hurt or whatever",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "lore hold",
+      "role": "incidental",
+      "startSeconds": 5243.69,
+      "evidence": "with your lore hold list",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rise of the Eldrazi",
+      "spokenText": "rise of the old dross",
+      "role": "incidental",
+      "startSeconds": 5253.93,
+      "evidence": "this two mana rise of the old dross",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "Lorehold",
+      "role": "incidental",
+      "startSeconds": 5268.03,
+      "evidence": "I've played against Lorehold",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 5282.35,
+      "evidence": "what you just illustrated with Terra",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lorehold, the Historian",
+      "spokenText": "Lorehold",
+      "role": "incidental",
+      "startSeconds": 5284.97,
+      "evidence": "Lorehold gives you",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archaeomancer",
+      "spokenText": "Archaomancer",
+      "role": "incidental",
+      "startSeconds": 5322.07,
+      "evidence": "that's an Archaomancer",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Avacyn, Angel of Hope",
+      "spokenText": "avacyn angel of hope",
+      "role": "incidental",
+      "startSeconds": 5334.35,
+      "evidence": "cheat avacyn angel of hope in play",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Akroma, Angel of Wrath",
+      "spokenText": "Akruma",
+      "role": "incidental",
+      "startSeconds": 5363.53,
+      "evidence": "Akruma is a",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Akroma, Angel of Wrath",
+      "spokenText": "Akruma",
+      "role": "incidental",
+      "startSeconds": 5368.77,
+      "evidence": "to deal with Akruma",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gisela, Blade of Goldnight",
+      "spokenText": "Gisela",
+      "role": "incidental",
+      "startSeconds": 5436.27,
+      "evidence": "I've got Gisela in my opening hand",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gisela, Blade of Goldnight",
+      "spokenText": "Gisela",
+      "role": "incidental",
+      "startSeconds": 5448.65,
+      "evidence": "Gisela.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Velomachus Lorehold",
+      "spokenText": "lore hold",
+      "role": "incidental",
+      "startSeconds": 5451.55,
+      "evidence": "to lore hold and hit them with the haste",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Velomachus Lorehold",
+      "spokenText": "lore holds",
+      "role": "incidental",
+      "startSeconds": 5487.29,
+      "evidence": "played against these lore holds",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rise of the Eldrazi",
+      "spokenText": "risey ladrazi",
+      "role": "incidental",
+      "startSeconds": 5499.07,
+      "evidence": "risey ladrazi that came out for two mana",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Library of Leng",
+      "spokenText": "library of links",
+      "role": "incidental",
+      "startSeconds": 5524.91,
+      "evidence": "i've got a library of links",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sensei's Divining Top",
+      "spokenText": "sensei's divine",
+      "role": "incidental",
+      "startSeconds": 5530.49,
+      "evidence": "i've got a sensei's divine",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "High Market",
+      "spokenText": "high market",
+      "role": "incidental",
+      "startSeconds": 5567.63,
+      "evidence": "i'll high market it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gisela, Blade of Goldnight",
+      "spokenText": "gisella",
+      "role": "incidental",
+      "startSeconds": 5571.69,
+      "evidence": "get rid of this gisella i'm taking double damage",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sunblast Angel",
+      "spokenText": "Sunblast Angel",
+      "role": "incidental",
+      "startSeconds": 5602.97,
+      "evidence": "If the Sunblast Angel wasn't there",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cataclysmic Gearhulk",
+      "spokenText": "cataclysmic gear Hulk",
+      "role": "incidental",
+      "startSeconds": 5612.53,
+      "evidence": "put cataclysmic gear Hulk in here",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cataclysmic Gearhulk",
+      "spokenText": "cataclysmic gear",
+      "role": "incidental",
+      "startSeconds": 5623.83,
+      "evidence": "cataclysmic gear",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Velomachus Lorehold",
+      "spokenText": "lore hold",
+      "role": "incidental",
+      "startSeconds": 5657.35,
+      "evidence": "your lore hold list",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bruna, Light of Alabaster",
+      "spokenText": "Bruna",
+      "role": "incidental",
+      "startSeconds": 5682.27,
+      "evidence": "blow slots on with Bruna",
+      "confidence": 0.97,
+      "modelName": "Bruna, the Fading Light",
+      "catalogueConfidence": 0.829
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "Kali of the Vast",
+      "role": "incidental",
+      "startSeconds": 5693.93,
+      "evidence": "I am an old Kali of the Vast player",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "Kali",
+      "role": "incidental",
+      "startSeconds": 5706.09,
+      "evidence": "one of the problems with Kali contemporarily",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "kalya",
+      "role": "incidental",
+      "startSeconds": 5729.61,
+      "evidence": "kalya would",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fire Lord Azula",
+      "spokenText": "fire lord azula",
+      "role": "incidental",
+      "startSeconds": 5752.17,
+      "evidence": "fire lord azula",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ms. Bumbleflower",
+      "spokenText": "bumbleflower",
+      "role": "incidental",
+      "startSeconds": 5763.57,
+      "evidence": "bumbleflower i think is is up there",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kaalia of the Vast",
+      "spokenText": "call you the vast",
+      "role": "incidental",
+      "startSeconds": 5776.81,
+      "evidence": "make a call you the vast list",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Velomachus Lorehold",
+      "spokenText": "lower hold",
+      "role": "incidental",
+      "startSeconds": 5796.27,
+      "evidence": "those lower hold decks",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Anger",
+      "spokenText": "anger",
+      "role": "incidental",
+      "startSeconds": 5821.45,
+      "evidence": "I discarded an anger",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "Bladewing the Arisen",
+      "role": "incidental",
+      "startSeconds": 5828.23,
+      "evidence": "Bladewing the Arisen",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 5835.63,
+      "evidence": "you picked Terra",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "Bladewing the Arisen",
+      "role": "incidental",
+      "startSeconds": 5841.41,
+      "evidence": "Bladewing the Arisen is three black black black",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "Bladewing the Arisen",
+      "role": "incidental",
+      "startSeconds": 5847.61,
+      "evidence": "when Bladewing the Arisen enters the battlefield",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bruna, Light of Alabaster",
+      "spokenText": "bruna",
+      "role": "incidental",
+      "startSeconds": 5871.43,
+      "evidence": "what i set out to do with the bruna list",
+      "confidence": 0.99,
+      "modelName": "Bruna, the Fading Light",
+      "catalogueConfidence": 0.829
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "the ur dragon",
+      "role": "incidental",
+      "startSeconds": 5917.25,
+      "evidence": "the ur dragon it globally reduces the cost",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Miirym, Sentinel Wyrm",
+      "spokenText": "mirim",
+      "role": "incidental",
+      "startSeconds": 5932.45,
+      "evidence": "mirim is like hey",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ureni of the Unwritten",
+      "spokenText": "Urany",
+      "role": "incidental",
+      "startSeconds": 5951.83,
+      "evidence": "Urany or whatever",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ureni of the Unwritten",
+      "spokenText": "Urine Dragon",
+      "role": "incidental",
+      "startSeconds": 5953.95,
+      "evidence": "Urine Dragon",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sarkhan, Soul Aflame",
+      "spokenText": "sarkhan",
+      "role": "incidental",
+      "startSeconds": 5990.75,
+      "evidence": "more cost reduction in the form of like sarkhan",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "soul ring",
+      "role": "incidental",
+      "startSeconds": 6006.47,
+      "evidence": "he's like a soul ring out of your command zone",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Velomachus Lorehold",
+      "spokenText": "lore hold",
+      "role": "incidental",
+      "startSeconds": 6016.99,
+      "evidence": "a version of this lore hold deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Patriarch's Bidding",
+      "spokenText": "patriarchs bidding",
+      "role": "incidental",
+      "startSeconds": 6036.81,
+      "evidence": "to mind right away is patriarchs bidding",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "tara",
+      "role": "incidental",
+      "startSeconds": 6072.39,
+      "evidence": "the tara deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sister Hospitaller",
+      "spokenText": "sister hospitler",
+      "role": "incidental",
+      "startSeconds": 6077.59,
+      "evidence": "sister hospitler is human",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Young Necromancer",
+      "spokenText": "young necromancer",
+      "role": "incidental",
+      "startSeconds": 6083.69,
+      "evidence": "the young necromancer is human",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Patriarch's Bidding",
+      "spokenText": "patriarch spitting",
+      "role": "incidental",
+      "startSeconds": 6087.17,
+      "evidence": "you replace with patriarch spitting",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Velomachus Lorehold",
+      "spokenText": "Lorehold",
+      "role": "incidental",
+      "startSeconds": 6133.37,
+      "evidence": "you lose from having Lorehold",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Big Score",
+      "spokenText": "big score",
+      "role": "incidental",
+      "startSeconds": 6141.95,
+      "evidence": "You've got big score",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Moria Scavenger",
+      "spokenText": "moria scavenger",
+      "role": "incidental",
+      "startSeconds": 6144.15,
+      "evidence": "this cool little guy the moria scavenger",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "blade wing",
+      "role": "incidental",
+      "startSeconds": 6159.45,
+      "evidence": "wished that blade wing had a titan effect",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "blade wing",
+      "role": "incidental",
+      "startSeconds": 6170.63,
+      "evidence": "a modern blade wing would have it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "blade",
+      "role": "incidental",
+      "startSeconds": 6172.37,
+      "evidence": "a modern blade",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Brass Secretary",
+      "spokenText": "Brass's Tunnel Grinder",
+      "role": "incidental",
+      "startSeconds": 6173.61,
+      "evidence": "yeah Brass's Tunnel Grinder",
+      "confidence": 1,
+      "modelName": "Brass's Tunnel-Grinder",
+      "catalogueConfidence": 0.836
+    },
+    {
+      "canonicalName": "Declare Dominance",
+      "spokenText": "decadent dragon",
+      "role": "incidental",
+      "startSeconds": 6215.51,
+      "evidence": "Like the decadent dragon",
+      "confidence": 1,
+      "modelName": "Decadent Dragon",
+      "catalogueConfidence": 0.826
+    },
+    {
+      "canonicalName": "Smaug the Magnificent",
+      "spokenText": "smog the magnificent",
+      "role": "incidental",
+      "startSeconds": 6217.75,
+      "evidence": "smog the magnificent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Stirring Bard",
+      "spokenText": "stirring bard",
+      "role": "incidental",
+      "startSeconds": 6217.75,
+      "evidence": "the stirring bard. It gives you the initiative",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ganax, Astral Hunter",
+      "spokenText": "Ganax",
+      "role": "incidental",
+      "startSeconds": 6226.51,
+      "evidence": "so Ganax",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goldlust Triad",
+      "spokenText": "gold lust triad",
+      "role": "incidental",
+      "startSeconds": 6229.89,
+      "evidence": "the gold lust triad",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goldspan Dragon",
+      "spokenText": "gold span dragon",
+      "role": "incidental",
+      "startSeconds": 6230.91,
+      "evidence": "the gold span dragon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goldlust Triad",
+      "spokenText": "gold lust dragon",
+      "role": "incidental",
+      "startSeconds": 6237.99,
+      "evidence": "gold lust dragon",
+      "confidence": 0.83,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swashbuckler Extraordinaire",
+      "spokenText": "swashbuckler extraordinaire",
+      "role": "incidental",
+      "startSeconds": 6246.59,
+      "evidence": "the swashbuckler extraordinaire",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swashbuckler Extraordinaire",
+      "spokenText": "swashbuckling",
+      "role": "incidental",
+      "startSeconds": 6262.29,
+      "evidence": "I love that swashbuckling",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swashbuckler Extraordinaire",
+      "spokenText": "Swashbuckling extraordinary",
+      "role": "incidental",
+      "startSeconds": 6264.93,
+      "evidence": "Swashbuckling extraordinary",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 6293.99,
+      "evidence": "in maybe the Terra deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Haunting Voyage",
+      "spokenText": "Haunting Voyage",
+      "role": "incidental",
+      "startSeconds": 6310.25,
+      "evidence": "you pick up Haunting Voyage",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Patriarch's Bidding",
+      "spokenText": "Patriarch's bidding",
+      "role": "incidental",
+      "startSeconds": 6328.25,
+      "evidence": "Patriarch's bidding we mentioned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bloodline Bidding",
+      "spokenText": "Bloodline bidding",
+      "role": "incidental",
+      "startSeconds": 6330.55,
+      "evidence": "what is it Bloodline bidding",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Metamorphosis Fanatic",
+      "spokenText": "metamorphosis fanatic",
+      "role": "incidental",
+      "startSeconds": 6339.89,
+      "evidence": "that metamorphosis fanatic is here",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rejoin the Fight",
+      "spokenText": "rejoin the fight",
+      "role": "incidental",
+      "startSeconds": 6339.89,
+      "evidence": "rejoin the fights here",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Basilisk Collar",
+      "spokenText": "Basilisk Caller",
+      "role": "incidental",
+      "startSeconds": 6358.21,
+      "evidence": "I just had Basilisk Caller on the side",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Basilisk Collar",
+      "spokenText": "Basilisk Caller",
+      "role": "incidental",
+      "startSeconds": 6378.59,
+      "evidence": "lately Basilisk Caller has just been",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "blade wing",
+      "role": "incidental",
+      "startSeconds": 6388.41,
+      "evidence": "the blade wing says dragons you control get plus one",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rejoin the Fight",
+      "spokenText": "rejoin the fight",
+      "role": "incidental",
+      "startSeconds": 6454.75,
+      "evidence": "Instead of rejoin the fight",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bladewing the Risen",
+      "spokenText": "Bladewing",
+      "role": "incidental",
+      "startSeconds": 6493.39,
+      "evidence": "because of the nature of Bladewing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malakir Bloodwitch",
+      "spokenText": "Malachir Rebirth",
+      "role": "incidental",
+      "startSeconds": 6504.35,
+      "evidence": "I mean like Malachir Rebirth",
+      "confidence": 1,
+      "modelName": "Malakir Rebirth",
+      "catalogueConfidence": 0.893
+    },
+    {
+      "canonicalName": "Malakir Bloodwitch",
+      "spokenText": "Malachir Rebirth",
+      "role": "incidental",
+      "startSeconds": 6508.55,
+      "evidence": "But you scam Malachir Rebirth",
+      "confidence": 1,
+      "modelName": "Malakir Rebirth",
+      "catalogueConfidence": 0.893
+    },
+    {
+      "canonicalName": "Incarnation Technique",
+      "spokenText": "incarnation technique",
+      "role": "incidental",
+      "startSeconds": 6524.77,
+      "evidence": "like incarnation technique, victimize",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Victimize",
+      "spokenText": "victimize",
+      "role": "incidental",
+      "startSeconds": 6524.77,
+      "evidence": "like incarnation technique, victimize",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Heartless Summoning",
+      "spokenText": "Heartless Summoning",
+      "role": "incidental",
+      "startSeconds": 6549.59,
+      "evidence": "I got Heartless Summoning in here",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza's Incubator",
+      "spokenText": "urza's incubator",
+      "role": "incidental",
+      "startSeconds": 6576.73,
+      "evidence": "you shouldn't run urza's incubator",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza's Incubator",
+      "spokenText": "urza's incubator",
+      "role": "incidental",
+      "startSeconds": 6587.49,
+      "evidence": "cast the urza's incubator",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza's Incubator",
+      "spokenText": "Urza's Incubator",
+      "role": "incidental",
+      "startSeconds": 6608.57,
+      "evidence": "into Urza's Incubator",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Heartless Summoning",
+      "spokenText": "Heartless Summoning",
+      "role": "incidental",
+      "startSeconds": 6611.69,
+      "evidence": "just run Heartless Summoning",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza's Incubator",
+      "spokenText": "Urza's incubator",
+      "role": "incidental",
+      "startSeconds": 6627.09,
+      "evidence": "not sold on avoiding Urza's incubator",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza's Incubator",
+      "spokenText": "incubator",
+      "role": "incidental",
+      "startSeconds": 6658.95,
+      "evidence": "incubator yeah",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza's Incubator",
+      "spokenText": "urza incubator",
+      "role": "incidental",
+      "startSeconds": 6662.49,
+      "evidence": "start my turn with an urza incubator",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Parapet Thrasher",
+      "spokenText": "parapet thrasher",
+      "role": "incidental",
+      "startSeconds": 6689.91,
+      "evidence": "you got the parapet thrasher wrathful red dragon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wrathful Red Dragon",
+      "spokenText": "wrathful red dragon",
+      "role": "incidental",
+      "startSeconds": 6689.91,
+      "evidence": "you got the parapet thrasher wrathful red dragon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Eldest Reborn",
+      "spokenText": "the eldest reborn",
+      "role": "incidental",
+      "startSeconds": 6693.91,
+      "evidence": "the eldest reborn forces a sack on everybody",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Toxrill, the Corrosive",
+      "spokenText": "tox rule",
+      "role": "incidental",
+      "startSeconds": 7237.89,
+      "evidence": "i do this thing with tox rule",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Toxrill, the Corrosive",
+      "spokenText": "tox rule",
+      "role": "incidental",
+      "startSeconds": 7242.07,
+      "evidence": "tox rule is fucking wild",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Blasphemous Act",
+      "spokenText": "blasphemous act",
+      "role": "incidental",
+      "startSeconds": 7250.95,
+      "evidence": "their one copy of blasphemous act is enough",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mishra, Tamer of Mak Fawa",
+      "spokenText": "Mishra, a tamer of Makfwa",
+      "role": "incidental",
+      "startSeconds": 7317.51,
+      "evidence": "for example, like Mishra, a tamer of Makfwa",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mishra, Tamer of Mak Fawa",
+      "spokenText": "Makfwa",
+      "role": "incidental",
+      "startSeconds": 7320.65,
+      "evidence": "He's like Makfwa or whatever",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goblin Welder",
+      "spokenText": "Goblin Wilder",
+      "role": "incidental",
+      "startSeconds": 7349.83,
+      "evidence": "we finally got rid of his Goblin Wilder",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mana Geyser",
+      "spokenText": "mana geyser",
+      "role": "incidental",
+      "startSeconds": 7366.43,
+      "evidence": "and you're like, mana geyser?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teysa Karlov",
+      "spokenText": "tasa",
+      "role": "incidental",
+      "startSeconds": 7388.17,
+      "evidence": "tasa likes the things to die",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teshar, Ancestor's Apostle",
+      "spokenText": "tishar",
+      "role": "incidental",
+      "startSeconds": 7392.73,
+      "evidence": "artifact synergy there too where it's like tishar",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 7406.57,
+      "evidence": "I think the Terra deck is, it's pretty simple",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terra, Herald of Hope",
+      "spokenText": "Terra",
+      "role": "incidental",
+      "startSeconds": 7485.75,
+      "evidence": "like Terra, fine, I'll just keep adding new things to the yard",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Velomachus Lorehold",
+      "spokenText": "Lorehold",
+      "role": "incidental",
+      "startSeconds": 7490.05,
+      "evidence": "Lorehold, fine. I'll just keep adding new things to the yard",
+      "confidence": 0.72,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Traumatize",
+      "spokenText": "traumatized",
+      "role": "incidental",
+      "startSeconds": 7502.83,
+      "evidence": "He traumatized himself, and we cleared it",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Greasefang, Okiba Boss",
+      "spokenText": "Grease Fang",
+      "role": "incidental",
+      "startSeconds": 7550.33,
+      "evidence": "it's Grease Fang",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Greasefang, Okiba Boss",
+      "spokenText": "Grease Fang",
+      "role": "incidental",
+      "startSeconds": 7551.89,
+      "evidence": "Grease Fang can stomp on people",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Demonic Junker",
+      "spokenText": "Demonic Junker",
+      "role": "incidental",
+      "startSeconds": 7561.31,
+      "evidence": "like Demonic Junker",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Birthing Pod",
+      "spokenText": "birthing pod",
+      "role": "incidental",
+      "startSeconds": 7704.47,
+      "evidence": "birthing pod and",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doom Blade",
+      "spokenText": "doom blade",
+      "role": "incidental",
+      "startSeconds": 7712.37,
+      "evidence": "I'm going to doom blade it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tormod, the Desecrator",
+      "spokenText": "Tormod",
+      "role": "incidental",
+      "startSeconds": 7754.07,
+      "evidence": "with Tormod and",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tormod, the Desecrator",
+      "spokenText": "Tormod",
+      "role": "incidental",
+      "startSeconds": 7760.11,
+      "evidence": "things that are just like Tormod too",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Breach the Multiverse",
+      "spokenText": "breach the multiverse",
+      "role": "incidental",
+      "startSeconds": 7825.91,
+      "evidence": "you think breach the multiverse was the last big thing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Akroma, Angel of Wrath",
+    "Alabaster Host Intercessor",
+    "Angel of Indemnity",
+    "Angel of the Ruins",
+    "Anger",
+    "Animate Dead",
+    "Arcane Signet",
+    "Archaeomancer",
+    "Archon of Cruelty",
+    "Archpriest of Shadows",
+    "Ardent Elementalist",
+    "Ashnod's Altar",
+    "Atris, Oracle of Half-Truths",
+    "Auramancer",
+    "Avacyn, Angel of Hope",
+    "Avatar of Woe",
+    "Bane of Progress",
+    "Basilisk Collar",
+    "Big Score",
+    "Birthing Pod",
+    "Bladewing the Risen",
+    "Blasphemous Act",
+    "Blood Artist",
+    "Bloodline Bidding",
+    "Brass Secretary",
+    "Breach the Multiverse",
+    "Bruna, Light of Alabaster",
+    "Buried Alive",
+    "Cataclysmic Gearhulk",
+    "Cathar Commando",
+    "Celes, Rune Knight",
+    "Chaos Warp",
+    "Claws of Gix",
+    "Conjurer's Closet",
+    "Consecrated Sphinx",
+    "Crucible of Worlds",
+    "Danse Macabre",
+    "Daretti, Rocketeer Engineer",
+    "Daretti, Scrap Savant",
+    "Declare Dominance",
+    "Defy Death",
+    "Demonic Junker",
+    "Doom Blade",
+    "Doomed Necromancer",
+    "Dusk Mangler",
+    "Emerge from the Cocoon",
+    "Emet-Selch of the Third Seat",
+    "Eternal Witness",
+    "Exhume",
+    "False Defeat",
+    "Far Traveler",
+    "Farewell",
+    "Fire Lord Azula",
+    "Flayer of the Hatebound",
+    "Fleshbag Marauder",
+    "Ganax, Astral Hunter",
+    "Gau, Feral Youth",
+    "General Marhault Elsdragon",
+    "General Tazri",
+    "Generous Gift",
+    "Gisela, Blade of Goldnight",
+    "Goblin Welder",
+    "Goldlust Triad",
+    "Goldspan Dragon",
+    "Gray Merchant of Asphodel",
+    "Greasefang, Okiba Boss",
+    "Guardian Scalelord",
+    "Haunting Voyage",
+    "Heartless Summoning",
+    "High Market",
+    "Icetill Explorer",
+    "Impact Tremors",
+    "Incarnation Technique",
+    "Inkwell Leviathan",
+    "Insurrection",
+    "Invisible Stalker",
+    "Invoke Justice",
+    "Kaalia of the Vast",
+    "Karador, Ghost Chieftain",
+    "Karmic Guide",
+    "Krark-Clan Ironworks",
+    "Library of Leng",
+    "Living Death",
+    "Lord of Extinction",
+    "Lorehold, the Historian",
+    "Magister Sphinx",
+    "Malakir Bloodwitch",
+    "Mana Geyser",
+    "Marshal's Anthem",
+    "Massacre Wurm",
+    "Matzalantli, the Great Door // The Core",
+    "Mazzy, Truesword Paladin",
+    "Meren of Clan Nel Toth",
+    "Metamorphosis Fanatic",
+    "Meteor Golem",
+    "Miirym, Sentinel Wyrm",
+    "Mishra, Tamer of Mak Fawa",
+    "Molten Gatekeeper",
+    "Monk Idealist",
+    "Moria Scavenger",
+    "Ms. Bumbleflower",
+    "Murmuring Volume",
+    "Nahiri's Resolve",
+    "Necromancy",
+    "Nethroi, Apex of Death",
+    "Nevinyrral's Disk",
+    "Nim Deathmantle",
+    "Oblivion Ring",
+    "Oblivion Stone",
+    "Olivia, Crimson Bride",
+    "Ondu Rising",
+    "Parapet Thrasher",
+    "Patriarch's Bidding",
+    "Phyrexian Delver",
+    "Phyrexian Metamorph",
+    "Polluted Cistern // Dim Oubliette",
+    "Priest of Fell Rites",
+    "Primaris Eliminator",
+    "Puppeteer Clique",
+    "Purphoros, God of the Forge",
+    "Ramunap Excavator",
+    "Ravenous Chupacabra",
+    "Reanimate",
+    "Reckless Fireweaver",
+    "Redemption Choir",
+    "Rejoin the Fight",
+    "Replenish",
+    "Restoration Seminar",
+    "Resurrection",
+    "Reya Dawnbringer",
+    "Rise of the Eldrazi",
+    "Ruinous Ultimatum",
+    "Sarkhan, Soul Aflame",
+    "Scrap Mastery",
+    "Sculpting Steel",
+    "Sensei's Divining Top",
+    "Sevinne's Reclamation",
+    "Sharuum the Hegemon",
+    "Sidisi, Brood Tyrant",
+    "Sister Hospitaller",
+    "Skyclave Apparition",
+    "Slobad, Goblin Tinkerer",
+    "Slobad, Iron Goblin",
+    "Smaug the Magnificent",
+    "Sol Ring",
+    "Songs of the Damned",
+    "Soul of New Phyrexia",
+    "Soulfire Eruption",
+    "Sphinx of the Steel Wind",
+    "Stirring Bard",
+    "Stitch Together",
+    "Storm Herd",
+    "Strike It Rich",
+    "Sun Titan",
+    "Sunblast Angel",
+    "Swashbuckler Extraordinaire",
+    "Swords to Plowshares",
+    "Syr Konrad, the Grim",
+    "Teleportation Circle",
+    "Terra, Herald of Hope",
+    "Terror of the Peaks",
+    "Teshar, Ancestor's Apostle",
+    "Teysa Karlov",
+    "The Eldest Reborn",
+    "The Gitrog Monster",
+    "The Mimeoplasm",
+    "The Ur-Dragon",
+    "Thrór's Map",
+    "Timeless Witness",
+    "Tocasia, Dig Site Mentor",
+    "Tormod, the Desecrator",
+    "Toxrill, the Corrosive",
+    "Traumatize",
+    "Unburial Rites",
+    "Ureni of the Unwritten",
+    "Urza's Incubator",
+    "Velomachus Lorehold",
+    "Vicious Shadows",
+    "Victimize",
+    "Warstorm Surge",
+    "Westfold Rider",
+    "Winter, Cynical Opportunist",
+    "Witch Hunter",
+    "Wrathful Red Dragon",
+    "Writ of Return",
+    "Yahenni, Undying Partisan",
+    "Young Necromancer",
+    "Zur, Eternal Schemer"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 35616,
+    "correctedMentions": 26,
+    "unresolvedMentions": []
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Akroma, Angel of Wrath",
+      "Alabaster Host Intercessor",
+      "Angel of Indemnity",
+      "Angel of the Ruins",
+      "Anger",
+      "Animate Dead",
+      "Arcane Signet",
+      "Archaeomancer",
+      "Archon of Cruelty",
+      "Archpriest of Shadows",
+      "Ardent Elementalist",
+      "Ashnod's Altar",
+      "Atris, Oracle of Half-Truths",
+      "Auramancer",
+      "Avacyn, Angel of Hope",
+      "Avatar of Woe",
+      "Bane of Progress",
+      "Basilisk Collar",
+      "Big Score",
+      "Birthing Pod",
+      "Bladewing the Risen",
+      "Blasphemous Act",
+      "Blood Artist",
+      "Bloodline Bidding",
+      "Brass Secretary",
+      "Breach the Multiverse",
+      "Bruna, Light of Alabaster",
+      "Buried Alive",
+      "Cataclysmic Gearhulk",
+      "Cathar Commando",
+      "Celes, Rune Knight",
+      "Chaos Warp",
+      "Claws of Gix",
+      "Conjurer's Closet",
+      "Consecrated Sphinx",
+      "Crucible of Worlds",
+      "Danse Macabre",
+      "Daretti, Rocketeer Engineer",
+      "Daretti, Scrap Savant",
+      "Declare Dominance",
+      "Defy Death",
+      "Demonic Junker",
+      "Doom Blade",
+      "Doomed Necromancer",
+      "Dusk Mangler",
+      "Emerge from the Cocoon",
+      "Emet-Selch of the Third Seat",
+      "Eternal Witness",
+      "Exhume",
+      "False Defeat",
+      "Far Traveler",
+      "Farewell",
+      "Fire Lord Azula",
+      "Flayer of the Hatebound",
+      "Fleshbag Marauder",
+      "Ganax, Astral Hunter",
+      "Gau, Feral Youth",
+      "General Marhault Elsdragon",
+      "General Tazri",
+      "Generous Gift",
+      "Gisela, Blade of Goldnight",
+      "Goblin Welder",
+      "Goldlust Triad",
+      "Goldspan Dragon",
+      "Gray Merchant of Asphodel",
+      "Greasefang, Okiba Boss",
+      "Guardian Scalelord",
+      "Haunting Voyage",
+      "Heartless Summoning",
+      "High Market",
+      "Icetill Explorer",
+      "Impact Tremors",
+      "Incarnation Technique",
+      "Inkwell Leviathan",
+      "Insurrection",
+      "Invisible Stalker",
+      "Invoke Justice",
+      "Kaalia of the Vast",
+      "Karador, Ghost Chieftain",
+      "Karmic Guide",
+      "Krark-Clan Ironworks",
+      "Library of Leng",
+      "Living Death",
+      "Lord of Extinction",
+      "Lorehold, the Historian",
+      "Magister Sphinx",
+      "Malakir Bloodwitch",
+      "Mana Geyser",
+      "Marshal's Anthem",
+      "Massacre Wurm",
+      "Matzalantli, the Great Door // The Core",
+      "Mazzy, Truesword Paladin",
+      "Meren of Clan Nel Toth",
+      "Metamorphosis Fanatic",
+      "Meteor Golem",
+      "Miirym, Sentinel Wyrm",
+      "Mishra, Tamer of Mak Fawa",
+      "Molten Gatekeeper",
+      "Monk Idealist",
+      "Moria Scavenger",
+      "Ms. Bumbleflower",
+      "Murmuring Volume",
+      "Nahiri's Resolve",
+      "Necromancy",
+      "Nethroi, Apex of Death",
+      "Nevinyrral's Disk",
+      "Nim Deathmantle",
+      "Oblivion Ring",
+      "Oblivion Stone",
+      "Olivia, Crimson Bride",
+      "Ondu Rising",
+      "Parapet Thrasher",
+      "Patriarch's Bidding",
+      "Phyrexian Delver",
+      "Phyrexian Metamorph",
+      "Polluted Cistern // Dim Oubliette",
+      "Priest of Fell Rites",
+      "Primaris Eliminator",
+      "Puppeteer Clique",
+      "Purphoros, God of the Forge",
+      "Ramunap Excavator",
+      "Ravenous Chupacabra",
+      "Reanimate",
+      "Reckless Fireweaver",
+      "Redemption Choir",
+      "Rejoin the Fight",
+      "Replenish",
+      "Restoration Seminar",
+      "Resurrection",
+      "Reya Dawnbringer",
+      "Rise of the Eldrazi",
+      "Ruinous Ultimatum",
+      "Sarkhan, Soul Aflame",
+      "Scrap Mastery",
+      "Sculpting Steel",
+      "Sensei's Divining Top",
+      "Sevinne's Reclamation",
+      "Sharuum the Hegemon",
+      "Sidisi, Brood Tyrant",
+      "Sister Hospitaller",
+      "Skyclave Apparition",
+      "Slobad, Goblin Tinkerer",
+      "Slobad, Iron Goblin",
+      "Smaug the Magnificent",
+      "Sol Ring",
+      "Songs of the Damned",
+      "Soul of New Phyrexia",
+      "Soulfire Eruption",
+      "Sphinx of the Steel Wind",
+      "Stirring Bard",
+      "Stitch Together",
+      "Storm Herd",
+      "Strike It Rich",
+      "Sun Titan",
+      "Sunblast Angel",
+      "Swashbuckler Extraordinaire",
+      "Swords to Plowshares",
+      "Syr Konrad, the Grim",
+      "Teleportation Circle",
+      "Terra, Herald of Hope",
+      "Terror of the Peaks",
+      "Teshar, Ancestor's Apostle",
+      "Teysa Karlov",
+      "The Eldest Reborn",
+      "The Gitrog Monster",
+      "The Mimeoplasm",
+      "The Ur-Dragon",
+      "Thrór's Map",
+      "Timeless Witness",
+      "Tocasia, Dig Site Mentor",
+      "Tormod, the Desecrator",
+      "Toxrill, the Corrosive",
+      "Traumatize",
+      "Unburial Rites",
+      "Ureni of the Unwritten",
+      "Urza's Incubator",
+      "Velomachus Lorehold",
+      "Vicious Shadows",
+      "Victimize",
+      "Warstorm Surge",
+      "Westfold Rider",
+      "Winter, Cynical Opportunist",
+      "Witch Hunter",
+      "Wrathful Red Dragon",
+      "Writ of Return",
+      "Yahenni, Undying Partisan",
+      "Young Necromancer",
+      "Zur, Eternal Schemer"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

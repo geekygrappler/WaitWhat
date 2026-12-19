@@ -1,0 +1,471 @@
+{
+  "model": "gpt-6-astra",
+  "title": "Will Star Wars Break Magic: the Gathering?",
+  "chunks": 3,
+  "mentions": [
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 243.74,
+      "evidence": "Gristlebrand and Sylvan Primordial",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 243.74,
+      "evidence": "Gristlebrand and Sylvan Primordial",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Captain James T. Kirk",
+      "spokenText": "Captain James T. Kirk",
+      "role": "incidental",
+      "startSeconds": 470.78,
+      "evidence": "Captain James T. Kirk the card",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tezzeret, Cruel Captain",
+      "spokenText": "Tezzeret",
+      "role": "incidental",
+      "startSeconds": 710.56,
+      "evidence": "but Tezzeret",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tezzeret, Cruel Captain",
+      "spokenText": "Tezzeret",
+      "role": "incidental",
+      "startSeconds": 717.36,
+      "evidence": "it's just Tezzeret sitting in a chair",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tezzeret, Cruel Captain",
+      "spokenText": "Tezzeret",
+      "role": "incidental",
+      "startSeconds": 733.44,
+      "evidence": "or like Tezzeret",
+      "confidence": 0.89,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tezzeret, Cruel Captain",
+      "spokenText": "Tezzeret's",
+      "role": "incidental",
+      "startSeconds": 938.96,
+      "evidence": "when Tezzeret's sitting around",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the one ring",
+      "role": "incidental",
+      "startSeconds": 1156.88,
+      "evidence": "the one ring was a banger",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mind Stone",
+      "spokenText": "the mind stone",
+      "role": "incidental",
+      "startSeconds": 1158.08,
+      "evidence": "the mind stone and all those are banger headliners",
+      "confidence": 0.78,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Traveling Chocobo",
+      "spokenText": "chocobos",
+      "role": "incidental",
+      "startSeconds": 1232.98,
+      "evidence": "i think of chocobos when i think of final fantasy",
+      "confidence": 0.8,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Traveling Chocobo",
+      "spokenText": "chocobo",
+      "role": "incidental",
+      "startSeconds": 1239.6,
+      "evidence": "multiple colors ... chocobo love and to collect",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Harness Infinity",
+      "spokenText": "harness, the Infinity",
+      "role": "incidental",
+      "startSeconds": 1285.72,
+      "evidence": "you have the harness, the Infinity, right?",
+      "confidence": 0.73,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Traveling Chocobo",
+      "spokenText": "the Chocobo",
+      "role": "incidental",
+      "startSeconds": 1306.32,
+      "evidence": "Lightsabers like the Chocobo would be perfect",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Traveling Chocobo",
+      "spokenText": "The Chocobo",
+      "role": "incidental",
+      "startSeconds": 1310.8,
+      "evidence": "The Chocobo were a huge success",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Long-Bodied Grey Dog",
+      "spokenText": "long-body gray dog",
+      "role": "incidental",
+      "startSeconds": 1642.8,
+      "evidence": "do they make long-body gray dog?",
+      "confidence": 0.99,
+      "modelName": "Long-Body Gray Dog",
+      "catalogueConfidence": 0.919
+    },
+    {
+      "canonicalName": "Badgermole",
+      "spokenText": "Badrimal",
+      "role": "incidental",
+      "startSeconds": 1671.34,
+      "evidence": "Badrimal, Badrimal Cub",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badrimal Cub",
+      "role": "incidental",
+      "startSeconds": 1671.34,
+      "evidence": "Badrimal, Badrimal Cub",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lin Sivvi, Defiant Hero",
+      "spokenText": "Lin Sivvy",
+      "role": "incidental",
+      "startSeconds": 2612.88,
+      "evidence": "is Lin Sivvy",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lin Sivvi, Defiant Hero",
+      "spokenText": "Lin Sivvy",
+      "role": "incidental",
+      "startSeconds": 2614.9,
+      "evidence": "Lin Sivvy was like two bucks, and now it's 50 bucks",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lin Sivvi, Defiant Hero",
+      "spokenText": "Linceviz",
+      "role": "incidental",
+      "startSeconds": 2627.4,
+      "evidence": "the Linceviz speculators get wrecked",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wolverine, Best There Is",
+      "spokenText": "Wolverine",
+      "role": "incidental",
+      "startSeconds": 2660.38,
+      "evidence": "They brought back Regenerate for Wolverine",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wolverine, Best There Is",
+      "spokenText": "Wolverine",
+      "role": "incidental",
+      "startSeconds": 2672.14,
+      "evidence": "because Wolverine, like, no one knows what Regenerate does",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Monstrous Rage",
+      "spokenText": "Monstrous Rays",
+      "role": "incidental",
+      "startSeconds": 3043.22,
+      "evidence": "Monstrous Rays. We were like, yeah, let's remove a fundamental aspect of the game",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Patriarch's Bidding",
+      "spokenText": "PageRach's Bidding",
+      "role": "incidental",
+      "startSeconds": 3183.42,
+      "evidence": "No, PageRach's Bidding",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goblin Piledriver",
+      "spokenText": "Goblin Piledriver",
+      "role": "incidental",
+      "startSeconds": 3210.52,
+      "evidence": "give me Goblin Piledriver, please",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Naked Time",
+      "spokenText": "Naked time",
+      "role": "incidental",
+      "startSeconds": 3282.34,
+      "evidence": "Naked time, tribbles",
+      "confidence": 0.7,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ultimate Price",
+      "spokenText": "ultimate price",
+      "role": "incidental",
+      "startSeconds": 3473.3,
+      "evidence": "ultimate price promo art",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Naked Time",
+      "spokenText": "naked time",
+      "role": "incidental",
+      "startSeconds": 3534.94,
+      "evidence": "You naked time into Jar Jar Binks",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jaws, Relentless Predator",
+      "spokenText": "Jaws",
+      "role": "incidental",
+      "startSeconds": 3572.08,
+      "evidence": "hinted at reprinting Jaws",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jaws, Relentless Predator",
+      "spokenText": "Jaws",
+      "role": "incidental",
+      "startSeconds": 3578.54,
+      "evidence": "not only are they reprinting Jaws",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Spawnsire of Ulamog",
+      "spokenText": "spawn of kaleco",
+      "role": "incidental",
+      "startSeconds": 3583.2,
+      "evidence": "spawn of kaleco in a commander pre-con",
+      "confidence": 0.78,
+      "modelName": "Spawn of Caligo",
+      "catalogueConfidence": 0.877
+    },
+    {
+      "canonicalName": "Spawn of Mayhem",
+      "spokenText": "spawn of kaleco",
+      "role": "incidental",
+      "startSeconds": 3583.2,
+      "evidence": "spawn of kaleco in a commander pre-con",
+      "confidence": 0.5,
+      "modelName": "Spawn of Kaleco",
+      "catalogueConfidence": 0.893
+    },
+    {
+      "canonicalName": "True-Name Nemesis",
+      "spokenText": "true name nemesis",
+      "role": "incidental",
+      "startSeconds": 3590.34,
+      "evidence": "do you remember true name nemesis",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jaws, Relentless Predator",
+      "spokenText": "jaws",
+      "role": "incidental",
+      "startSeconds": 3605.5,
+      "evidence": "the reason jaws is so expensive",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ice Storm",
+      "spokenText": "Ice Storm",
+      "role": "incidental",
+      "startSeconds": 3620.3,
+      "evidence": "wasn't Ice Storm like a million dollar card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ice Storm",
+      "spokenText": "Ice Storm",
+      "role": "incidental",
+      "startSeconds": 3628.34,
+      "evidence": "Like Ice Storm itself",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Stone Rain",
+      "spokenText": "stone rain",
+      "role": "incidental",
+      "startSeconds": 3630.86,
+      "evidence": "an expensive card that was just a stone rain",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jaws, Relentless Predator",
+      "spokenText": "Jaws",
+      "role": "incidental",
+      "startSeconds": 3634.56,
+      "evidence": "Jaws is a very good card",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jaws, Relentless Predator",
+      "spokenText": "Jaws",
+      "role": "incidental",
+      "startSeconds": 3664.18,
+      "evidence": "this Jaws pre-con",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jaws, Relentless Predator",
+      "spokenText": "Jaws",
+      "role": "incidental",
+      "startSeconds": 3669.2,
+      "evidence": "printed like three Jaws pre-cons",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "True-Name Nemesis",
+      "spokenText": "True Name Nemesis",
+      "role": "incidental",
+      "startSeconds": 3698.72,
+      "evidence": "learn from the True Name Nemesis thing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "True-Name Nemesis",
+      "spokenText": "True Name Nemesis",
+      "role": "incidental",
+      "startSeconds": 3702.24,
+      "evidence": "True Name Nemesis is once that became expensive",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "True-Name Nemesis",
+      "spokenText": "True Name Nemesis",
+      "role": "incidental",
+      "startSeconds": 3712.56,
+      "evidence": "orders weighted more towards the True Name Nemesis decks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "True-Name Nemesis",
+      "spokenText": "True Name Episode 6",
+      "role": "incidental",
+      "startSeconds": 3726.86,
+      "evidence": "They couldn't just get more True Name Episode 6 stacks",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Badgermole",
+    "Badgermole Cub",
+    "Captain James T. Kirk",
+    "Goblin Piledriver",
+    "Griselbrand",
+    "Harness Infinity",
+    "Ice Storm",
+    "Jaws, Relentless Predator",
+    "Lin Sivvi, Defiant Hero",
+    "Long-Bodied Grey Dog",
+    "Mind Stone",
+    "Monstrous Rage",
+    "Patriarch's Bidding",
+    "Spawn of Mayhem",
+    "Spawnsire of Ulamog",
+    "Stone Rain",
+    "Sylvan Primordial",
+    "Tezzeret, Cruel Captain",
+    "The Naked Time",
+    "The One Ring",
+    "Traveling Chocobo",
+    "True-Name Nemesis",
+    "Ultimate Price",
+    "Wolverine, Best There Is"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 35616,
+    "correctedMentions": 3,
+    "unresolvedMentions": []
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Badgermole",
+      "Badgermole Cub",
+      "Captain James T. Kirk",
+      "Goblin Piledriver",
+      "Griselbrand",
+      "Harness Infinity",
+      "Ice Storm",
+      "Jaws, Relentless Predator",
+      "Lin Sivvi, Defiant Hero",
+      "Long-Bodied Grey Dog",
+      "Mind Stone",
+      "Monstrous Rage",
+      "Patriarch's Bidding",
+      "Spawn of Mayhem",
+      "Spawnsire of Ulamog",
+      "Stone Rain",
+      "Sylvan Primordial",
+      "Tezzeret, Cruel Captain",
+      "The Naked Time",
+      "The One Ring",
+      "Traveling Chocobo",
+      "True-Name Nemesis",
+      "Ultimate Price",
+      "Wolverine, Best There Is"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

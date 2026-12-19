@@ -1,0 +1,2560 @@
+{
+  "model": "gpt-6-astra",
+  "title": "We React to Griselbrand and Sylvan Primordial Unbannings",
+  "chunks": 3,
+  "mentions": [
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Ristic Study",
+      "role": "incidental",
+      "startSeconds": 56.82,
+      "evidence": "Ristic Study hasn't been banned yet",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sundering Titan",
+      "spokenText": "sundering titan",
+      "role": "incidental",
+      "startSeconds": 108.92,
+      "evidence": "bought this old border foil sundering titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sundering Titan",
+      "spokenText": "Titan",
+      "role": "incidental",
+      "startSeconds": 119.72,
+      "evidence": "Sorry, Titan.",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeweled Lotus",
+      "spokenText": "Jewel Lotus",
+      "role": "incidental",
+      "startSeconds": 131,
+      "evidence": "Jewel Lotus speculation humiliation ritual",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 277.82,
+      "evidence": "We got Grizzlebrand unbanned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 279.78,
+      "evidence": "If you somehow don't know Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 294.3,
+      "evidence": "And then Sylvan Primordial",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 316.94,
+      "evidence": "Grizzlebrand being unbanned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 318.14,
+      "evidence": "What do you guys think of Grizzlebrand being unbanned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 322.92,
+      "evidence": "I had Grizzlebrand in my deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 332.48,
+      "evidence": "If you say you want Grizzlebrand unbanned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 348.16,
+      "evidence": "what do you guys think about Grizzlebrand being unbanned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Entomb",
+      "spokenText": "Entomb",
+      "role": "incidental",
+      "startSeconds": 350.6,
+      "evidence": "they moved Entomb to Game Changer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Entomb",
+      "spokenText": "Entomb",
+      "role": "incidental",
+      "startSeconds": 353.1,
+      "evidence": "So you can't just Entomb it",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 362.48,
+      "evidence": "the dangers of Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 387.64,
+      "evidence": "I do love Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "crystal brand",
+      "role": "incidental",
+      "startSeconds": 462.18,
+      "evidence": "crystal brand more than anything",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sneak Attack",
+      "spokenText": "sneak attack",
+      "role": "incidental",
+      "startSeconds": 499.32,
+      "evidence": "sneak attack exists",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrank",
+      "role": "incidental",
+      "startSeconds": 550.26,
+      "evidence": "Gristlebrank is badass",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Expropriate",
+      "spokenText": "Expropriate",
+      "role": "incidental",
+      "startSeconds": 554.58,
+      "evidence": "Expropriate probably",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grisabren",
+      "role": "incidental",
+      "startSeconds": 565.7,
+      "evidence": "maybe Grisabren comes close",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dark Ritual",
+      "spokenText": "Dark Ritual",
+      "role": "incidental",
+      "startSeconds": 638.9,
+      "evidence": "is Dark Ritual fast mana",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 646.04,
+      "evidence": "a black deck with Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 654.12,
+      "evidence": "win with Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 671.4,
+      "evidence": "throw in a Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 676.78,
+      "evidence": "It's Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristle Brand",
+      "role": "incidental",
+      "startSeconds": 696.66,
+      "evidence": "Gristle Brand, I'm too good for that",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristle Brand",
+      "role": "incidental",
+      "startSeconds": 698.52,
+      "evidence": "Too super Gristle Brand, brother",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "caretaker talent",
+      "role": "incidental",
+      "startSeconds": 699.78,
+      "evidence": "If it's not a caretaker talent, it's not real card draw",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristle Brand",
+      "role": "incidental",
+      "startSeconds": 708.88,
+      "evidence": "Gristle Brand's pretty good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Demonic Tutor",
+      "spokenText": "Demonic Tutor",
+      "role": "incidental",
+      "startSeconds": 737.04,
+      "evidence": "I play Demonic Tutor quite a bit",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Orcish Bowmasters",
+      "role": "incidental",
+      "startSeconds": 739.02,
+      "evidence": "Tainted or Orcish Bowmasters",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tainted Pact",
+      "spokenText": "Tainted",
+      "role": "incidental",
+      "startSeconds": 739.02,
+      "evidence": "Tainted or Orcish Bowmasters",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Opposition Agent",
+      "spokenText": "Opposition Agent",
+      "role": "incidental",
+      "startSeconds": 742.56,
+      "evidence": "or Opposition Agent, maybe I would play",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cabal Coffers",
+      "spokenText": "Cabal Coffers",
+      "role": "incidental",
+      "startSeconds": 749.96,
+      "evidence": "I play Cabal Coffers a lot",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 772.52,
+      "evidence": "grizzlebrand comes down to no ban list games",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 777.4,
+      "evidence": "i had grizzlebrand in my deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 782.16,
+      "evidence": "i got a grizzlebrand into play",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzly Brand",
+      "role": "incidental",
+      "startSeconds": 800.74,
+      "evidence": "gave me my opinion on Grizzly Brand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzly Brand",
+      "role": "incidental",
+      "startSeconds": 822.48,
+      "evidence": "because Grizzly Brand is either just going to",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sneak Attack",
+      "spokenText": "sneak attack",
+      "role": "incidental",
+      "startSeconds": 847,
+      "evidence": "a sneak attack deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 886.64,
+      "evidence": "ask about Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan from Ordeal",
+      "role": "incidental",
+      "startSeconds": 886.64,
+      "evidence": "then we'll get to Sylvan from Ordeal",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 925.78,
+      "evidence": "a good reward for Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 958.16,
+      "evidence": "on the ban list and if Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 1029.36,
+      "evidence": "It's Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Black Lotus",
+      "spokenText": "Black Lotus",
+      "role": "incidental",
+      "startSeconds": 1040.1,
+      "evidence": "it's not like Black Lotus",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Black Lotus",
+      "spokenText": "Black Lotus",
+      "role": "incidental",
+      "startSeconds": 1043.42,
+      "evidence": "If it were Black Lotus",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 1048.74,
+      "evidence": "But Gristlebrand?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 1060.4,
+      "evidence": "Gristlebrand is so sick",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grisabrand",
+      "role": "incidental",
+      "startSeconds": 1112.66,
+      "evidence": "but technically isn't Grisabrand just",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Baneslayer Angel",
+      "spokenText": "bane slayer",
+      "role": "incidental",
+      "startSeconds": 1148.4,
+      "evidence": "It's like a bane slayer",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "grizzle brand",
+      "role": "incidental",
+      "startSeconds": 1222.5,
+      "evidence": "i think you always play grizzle brand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cabal Coffers",
+      "spokenText": "coffers",
+      "role": "incidental",
+      "startSeconds": 1226.76,
+      "evidence": "big mana black decks that can run it too with coffers",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Iona, Shield of Emeria",
+      "spokenText": "Iona",
+      "role": "incidental",
+      "startSeconds": 1247.78,
+      "evidence": "Iona could that ever come off",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Iona, Shield of Emeria",
+      "spokenText": "Iona",
+      "role": "incidental",
+      "startSeconds": 1253.48,
+      "evidence": "I do think Iona",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "gristlebrain",
+      "role": "incidental",
+      "startSeconds": 1260.76,
+      "evidence": "gristlebrain is busted",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 1291.34,
+      "evidence": "our next card, Sylvan Primordial",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 1296.82,
+      "evidence": "Isn't Sylvan Primordial a can't card?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 1308.94,
+      "evidence": "Sylvan Primordial is how I enjoy playing magic",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Primeval Titan",
+      "spokenText": "primeval titan",
+      "role": "incidental",
+      "startSeconds": 1342.86,
+      "evidence": "the argument about primeval titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Primeval Titan",
+      "spokenText": "primeval titan",
+      "role": "incidental",
+      "startSeconds": 1346.72,
+      "evidence": "games that are just all about primeval titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Primeval Titan",
+      "spokenText": "primeval",
+      "role": "incidental",
+      "startSeconds": 1351.22,
+      "evidence": "isn't that exactly what primeval or like",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "sylvan primordial",
+      "role": "incidental",
+      "startSeconds": 1356.04,
+      "evidence": "sylvan primordial does",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "sylvan primordial",
+      "role": "incidental",
+      "startSeconds": 1361.38,
+      "evidence": "what do you think about sylvan primordial being unbanned",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 1442.78,
+      "evidence": "Did anybody play against Sylvan Primordial back when it was legal?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rampant Growth",
+      "spokenText": "rampant growth",
+      "role": "incidental",
+      "startSeconds": 1524.66,
+      "evidence": "turn two rampant growth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Explosive Vegetation",
+      "spokenText": "explosive veggies",
+      "role": "incidental",
+      "startSeconds": 1526.52,
+      "evidence": "turn three explosive veggies",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 1529.56,
+      "evidence": "turn four Sylvan Primordial",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Sol Ring",
+      "role": "incidental",
+      "startSeconds": 1553.76,
+      "evidence": "we don't run Sol Ring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Sol Ring",
+      "role": "incidental",
+      "startSeconds": 1557.62,
+      "evidence": "also has Sol Ring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "someone primordial",
+      "role": "incidental",
+      "startSeconds": 1557.62,
+      "evidence": "someone primordial also has Sol Ring",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "silver primordial",
+      "role": "incidental",
+      "startSeconds": 1561.86,
+      "evidence": "a turn four silver primordial out",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 1566.4,
+      "evidence": "just like Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "so in primordial",
+      "role": "incidental",
+      "startSeconds": 1583.28,
+      "evidence": "what am i ramping into so in primordial",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sundering Titan",
+      "spokenText": "sundering titan",
+      "role": "incidental",
+      "startSeconds": 1608.22,
+      "evidence": "why are you not banning a sundering titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sundering Titan",
+      "spokenText": "sundering titan",
+      "role": "incidental",
+      "startSeconds": 1613.04,
+      "evidence": "sundering titan is actually fairer than this",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Etali, Primal Storm",
+      "spokenText": "Italy Primal Conqueror",
+      "role": "incidental",
+      "startSeconds": 1663.6,
+      "evidence": "which Italy Primal Conqueror",
+      "confidence": 0.99,
+      "modelName": "Etali, Primal Conqueror",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Hullbreaker Horror",
+      "spokenText": "Hullbreaker Horror",
+      "role": "incidental",
+      "startSeconds": 1674.02,
+      "evidence": "Hullbreaker Horror is pretty good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Old Gnawbone",
+      "spokenText": "Old Norborn",
+      "role": "incidental",
+      "startSeconds": 1676.26,
+      "evidence": "Old Norborn does nothing in a vacuum",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nyxbloom Ancient",
+      "spokenText": "Nyxpom Ancient",
+      "role": "incidental",
+      "startSeconds": 1678.72,
+      "evidence": "Nyxpom Ancient only ramps",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Etali, Primal Storm",
+      "spokenText": "Itali",
+      "role": "incidental",
+      "startSeconds": 1684.42,
+      "evidence": "Itali is good",
+      "confidence": 0.99,
+      "modelName": "Etali, Primal Conqueror",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Hullbreaker Horror",
+      "spokenText": "Highbrick horror",
+      "role": "incidental",
+      "startSeconds": 1686.1,
+      "evidence": "Highbrick horror can be oppressive",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 1689.52,
+      "evidence": "Sylvan Primordial does have it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Etali, Primal Storm",
+      "spokenText": "Itali",
+      "role": "incidental",
+      "startSeconds": 1705.74,
+      "evidence": "Do you choose Primordial over Itali?",
+      "confidence": 0.99,
+      "modelName": "Etali, Primal Conqueror",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Primordial",
+      "role": "incidental",
+      "startSeconds": 1705.74,
+      "evidence": "Do you choose Primordial over Itali?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Etali, Primal Storm",
+      "spokenText": "Itali",
+      "role": "incidental",
+      "startSeconds": 1712.04,
+      "evidence": "Okay, Itali, maybe-ish",
+      "confidence": 0.99,
+      "modelName": "Etali, Primal Conqueror",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Sol Ring",
+      "role": "incidental",
+      "startSeconds": 1726.94,
+      "evidence": "maybe a Sol Ring or something",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rampant Growth",
+      "spokenText": "rampant growth",
+      "role": "incidental",
+      "startSeconds": 1737.18,
+      "evidence": "rampant growth is good on turn two",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lotus Cobra",
+      "spokenText": "Lotus Cobra",
+      "role": "incidental",
+      "startSeconds": 1769.68,
+      "evidence": "especially if you have like a Lotus Cobra",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Springheart Nantuko",
+      "spokenText": "Springhut Nantugu",
+      "role": "incidental",
+      "startSeconds": 1769.68,
+      "evidence": "with Springhut Nantugu",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Primeval Titan",
+      "spokenText": "Primeval Titans",
+      "role": "incidental",
+      "startSeconds": 1806.22,
+      "evidence": "fished out, like, I don't know, Primeval Titans",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "the Primordial",
+      "role": "incidental",
+      "startSeconds": 1813.38,
+      "evidence": "I didn't get the Primordial",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristleband",
+      "role": "incidental",
+      "startSeconds": 1822.8,
+      "evidence": "it might be the Gristleband thing",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Necrobloom",
+      "spokenText": "Necrobloom",
+      "role": "incidental",
+      "startSeconds": 1831.18,
+      "evidence": "and then probably Necrobloom",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Creation",
+      "spokenText": "Omnath",
+      "role": "incidental",
+      "startSeconds": 1838.74,
+      "evidence": "That is the Omnath card",
+      "confidence": 0.86,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Creation",
+      "spokenText": "Omnath",
+      "role": "incidental",
+      "startSeconds": 1840.4,
+      "evidence": "That is meant for Omnath",
+      "confidence": 0.86,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gishath, Sun's Avatar",
+      "spokenText": "gishat",
+      "role": "incidental",
+      "startSeconds": 1864.02,
+      "evidence": "a gishat deck of your dinosaurs",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 1899.14,
+      "evidence": "more play than Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 1905.22,
+      "evidence": "out of this card than Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 1909.28,
+      "evidence": "Gristlebrand is a stronger card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 1913.38,
+      "evidence": "power Gristlebrand is stronger",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 1922.16,
+      "evidence": "way more play than Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Springheart Nantuko",
+      "spokenText": "Springhut Nantuko",
+      "role": "incidental",
+      "startSeconds": 1985.06,
+      "evidence": "play my Springhut Nantuko",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Glass Golem",
+      "spokenText": "Glasspool Mimic",
+      "role": "incidental",
+      "startSeconds": 1987.28,
+      "evidence": "my Glasspool Mimic",
+      "confidence": 1,
+      "modelName": "Glasspool Mimic",
+      "catalogueConfidence": 0.85
+    },
+    {
+      "canonicalName": "Springheart Nantuko",
+      "spokenText": "spring hat until",
+      "role": "incidental",
+      "startSeconds": 1998.66,
+      "evidence": "and chant this with a spring hat until",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ral Zarek",
+      "spokenText": "Rouse, Eric",
+      "role": "incidental",
+      "startSeconds": 2033.46,
+      "evidence": "playing a Rouse, Eric, the ultimate can give you a ton of turns",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Time Warp",
+      "spokenText": "Time Warp",
+      "role": "incidental",
+      "startSeconds": 2042.56,
+      "evidence": "if you're playing Time Warp, that's fine",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Time Warp",
+      "spokenText": "Time Warp",
+      "role": "incidental",
+      "startSeconds": 2044.5,
+      "evidence": "If you're playing Time Warp",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Time Warp",
+      "spokenText": "time warp",
+      "role": "incidental",
+      "startSeconds": 2072.48,
+      "evidence": "that time warp example",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Time Warp",
+      "spokenText": "time warp",
+      "role": "incidental",
+      "startSeconds": 2088.66,
+      "evidence": "not to ever loop that time warp",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Time Warp",
+      "spokenText": "time warp",
+      "role": "incidental",
+      "startSeconds": 2096.46,
+      "evidence": "not to abuse that time warp",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Time Warp",
+      "spokenText": "time warp",
+      "role": "incidental",
+      "startSeconds": 2108.54,
+      "evidence": "if I see time warp and opportunity arises",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Time Warp",
+      "spokenText": "time warp",
+      "role": "incidental",
+      "startSeconds": 2111.42,
+      "evidence": "not using that on time warp",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Time Warp",
+      "spokenText": "time warp",
+      "role": "incidental",
+      "startSeconds": 2113.86,
+      "evidence": "not to loop that time warp",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 2121.46,
+      "evidence": "go back to Sylvan Primordial",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Yarok, the Desecrated",
+      "spokenText": "Yarok",
+      "role": "incidental",
+      "startSeconds": 2123.5,
+      "evidence": "What if I'm playing Yarok?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Yarok, the Desecrated",
+      "spokenText": "Yarok",
+      "role": "incidental",
+      "startSeconds": 2125.7,
+      "evidence": "a great Yarok card because I double trigger it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panharmonicon",
+      "spokenText": "Panarmonicon",
+      "role": "incidental",
+      "startSeconds": 2129.48,
+      "evidence": "Yarok and a Panarmonicon in the same game",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Yarok, the Desecrated",
+      "spokenText": "Yarok",
+      "role": "incidental",
+      "startSeconds": 2129.48,
+      "evidence": "draw Yarok and a Panarmonicon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Yarok, the Desecrated",
+      "spokenText": "Yarok",
+      "role": "incidental",
+      "startSeconds": 2136.24,
+      "evidence": "include that into Yarok",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Yarok, the Desecrated",
+      "spokenText": "Yarok",
+      "role": "incidental",
+      "startSeconds": 2141.86,
+      "evidence": "an ETB trigger with Yarok",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 2169.7,
+      "evidence": "target with your Sylvan Primordial",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 2287.56,
+      "evidence": "talking about Sylvan Primordial",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Armageddon",
+      "spokenText": "Armageddon",
+      "role": "incidental",
+      "startSeconds": 2348.1,
+      "evidence": "Examples in this category are Armageddon, Ruination",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ruination",
+      "spokenText": "Ruination",
+      "role": "incidental",
+      "startSeconds": 2348.1,
+      "evidence": "Armageddon, Ruination",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Blood Moon",
+      "spokenText": "Blood Moon",
+      "role": "incidental",
+      "startSeconds": 2350.78,
+      "evidence": "Winter Orb, and Blood Moon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sunder",
+      "spokenText": "Sunder",
+      "role": "incidental",
+      "startSeconds": 2350.78,
+      "evidence": "Sunder, Winter Orb, and Blood Moon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Winter Orb",
+      "spokenText": "Winter Orb",
+      "role": "incidental",
+      "startSeconds": 2350.78,
+      "evidence": "Sunder, Winter Orb, and Blood Moon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Stoneforge Mystic",
+      "spokenText": "Stoneforge Mystic",
+      "role": "incidental",
+      "startSeconds": 2393.58,
+      "evidence": "when they banned the Stoneforge Mystic",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lonis, Cryptozoologist",
+      "spokenText": "Loneist",
+      "role": "incidental",
+      "startSeconds": 2405.9,
+      "evidence": "my Loneist deck",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kogla, the Titan Ape",
+      "spokenText": "Kogler",
+      "role": "incidental",
+      "startSeconds": 2411.86,
+      "evidence": "with a Kogler to bounce",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Venser, Shaper Savant",
+      "spokenText": "Venser",
+      "role": "incidental",
+      "startSeconds": 2413.86,
+      "evidence": "to bounce either Venser",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Agent of Treachery",
+      "spokenText": "Agent of Treachery",
+      "role": "incidental",
+      "startSeconds": 2415.82,
+      "evidence": "or Agent of Treachery",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Primordial",
+      "role": "incidental",
+      "startSeconds": 2423.78,
+      "evidence": "Primordial isn't a human",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kogla, the Titan Ape",
+      "spokenText": "Kogler",
+      "role": "incidental",
+      "startSeconds": 2425.82,
+      "evidence": "it doesn't work with Kogler",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Iona, Shield of Emeria",
+      "spokenText": "Iona's Shield of Emeria",
+      "role": "incidental",
+      "startSeconds": 2466.54,
+      "evidence": "they specifically mentioned. Iona's Shield of Emeria",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sundering Titan",
+      "spokenText": "Sundering Titan",
+      "role": "incidental",
+      "startSeconds": 2474.48,
+      "evidence": "Sundering Titan could theoretically be unbanded",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sundering Titan",
+      "spokenText": "Sundering Titan",
+      "role": "incidental",
+      "startSeconds": 2480.38,
+      "evidence": "feedback on Sundering Titan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jeweled Lotus",
+      "spokenText": "Jeweled Lotus",
+      "role": "incidental",
+      "startSeconds": 2482.38,
+      "evidence": "Jeweled Lotus, stop talking about it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Ristic Study",
+      "role": "incidental",
+      "startSeconds": 2487.26,
+      "evidence": "Ristic Study, stop talking about it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dack Fayden, Helping Hand",
+      "spokenText": "DAC feed in helping hand",
+      "role": "incidental",
+      "startSeconds": 2490.38,
+      "evidence": "DAC feed in helping hand apparently destroying CDH",
+      "confidence": 0.77,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hashaton, Scarab's Fist",
+      "spokenText": "hashaton",
+      "role": "incidental",
+      "startSeconds": 2520.38,
+      "evidence": "in like hashaton or something",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dack Fayden, Helping Hand",
+      "spokenText": "dak faded helping hand",
+      "role": "incidental",
+      "startSeconds": 2541.62,
+      "evidence": "if it dak faded helping hand gets",
+      "confidence": 0.77,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Farseek",
+      "spokenText": "far seek",
+      "role": "incidental",
+      "startSeconds": 2556.8,
+      "evidence": "Like I'm banning far seek",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flash",
+      "spokenText": "Flash",
+      "role": "incidental",
+      "startSeconds": 2610.38,
+      "evidence": "stuff like Flash",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thassa's Oracle",
+      "spokenText": "Thorical",
+      "role": "incidental",
+      "startSeconds": 2613.12,
+      "evidence": "if they ban Thorical for CDH",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dack Fayden, Helping Hand",
+      "spokenText": "Deck Fan",
+      "role": "incidental",
+      "startSeconds": 2617.38,
+      "evidence": "Deck Fan's actually kind of a cool casual card",
+      "confidence": 0.76,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dack Fayden, Helping Hand",
+      "spokenText": "Dak Faden",
+      "role": "incidental",
+      "startSeconds": 2649.76,
+      "evidence": "I was like, whoa, Dak Faden",
+      "confidence": 0.77,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dack Fayden, Helping Hand",
+      "spokenText": "Dak Faden",
+      "role": "incidental",
+      "startSeconds": 2654.36,
+      "evidence": "Dak Faden, what?",
+      "confidence": 0.77,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badgable cub",
+      "role": "incidental",
+      "startSeconds": 2677.44,
+      "evidence": "Badgable cub?",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badgable cub",
+      "role": "incidental",
+      "startSeconds": 2680.46,
+      "evidence": "Badgable cub?",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Displacer Beast",
+      "spokenText": "The splacer bean",
+      "role": "incidental",
+      "startSeconds": 2684.12,
+      "evidence": "The splacer bean?",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Displacer Kitten",
+      "spokenText": "The kitten",
+      "role": "incidental",
+      "startSeconds": 2685.98,
+      "evidence": "The kitten?",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Sol Ring",
+      "role": "incidental",
+      "startSeconds": 2690.78,
+      "evidence": "I saw that Sol Ring was on there",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Sol Ring",
+      "role": "incidental",
+      "startSeconds": 2694.16,
+      "evidence": "a discussion about Sol Ring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Sol Ring",
+      "role": "incidental",
+      "startSeconds": 2728.2,
+      "evidence": "Sol Ring absolutely will be a game changer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Simian Spirit Guide",
+      "spokenText": "Simian's spirit guide",
+      "role": "incidental",
+      "startSeconds": 2869.98,
+      "evidence": "Simian's spirit guide in my random decks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lotus Petal",
+      "spokenText": "lotus petal",
+      "role": "incidental",
+      "startSeconds": 2871.9,
+      "evidence": "and like a lotus petal",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ancient Tomb",
+      "spokenText": "Ancient Tomb",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "We have Ancient Tomb Chrome Mox",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chrome Mox",
+      "spokenText": "Chrome Mox",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Ancient Tomb Chrome Mox",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gaea's Cradle",
+      "spokenText": "Gaius Cradle",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Gaius Cradle, Gemstone Caverns",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gemstone Caverns",
+      "spokenText": "Gemstone Caverns",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Gemstone Caverns, Grim Monolith",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grim Monolith",
+      "spokenText": "Grim Monolith",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Grim Monolith, LED",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lion's Eye Diamond",
+      "spokenText": "LED",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Grim Monolith, LED, Man of All",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mana Vault",
+      "spokenText": "Man of All",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "LED, Man of All, Mishra's Workshop",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mishra's Workshop",
+      "spokenText": "Mishra's Workshop",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Mishra's Workshop, Mox Amber",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mox Amber",
+      "spokenText": "Mox Amber",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Mox Amber, Mox Diamond",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mox Diamond",
+      "spokenText": "Mox Diamond",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Mox Diamond, Mox Opal",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mox Opal",
+      "spokenText": "Mox Opal",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Mox Opal, Sarah's Sanctum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Serra's Sanctum",
+      "spokenText": "Sarah's Sanctum",
+      "role": "incidental",
+      "startSeconds": 3036.12,
+      "evidence": "Mox Opal, Sarah's Sanctum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Creation",
+      "spokenText": "Omnath",
+      "role": "incidental",
+      "startSeconds": 3086.62,
+      "evidence": "for example like Omnath has",
+      "confidence": 0.86,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Displacer Kitten",
+      "spokenText": "Displaced Kitten",
+      "role": "incidental",
+      "startSeconds": 3094.1,
+      "evidence": "previously Displaced Kitten",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flickering Hound",
+      "spokenText": "Flickering Hound",
+      "role": "incidental",
+      "startSeconds": 3094.1,
+      "evidence": "called Flickering Hound, previously Displaced Kitten",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Exploration",
+      "spokenText": "exploration",
+      "role": "incidental",
+      "startSeconds": 3124.76,
+      "evidence": "exploration should probably be a game changer",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Sol Ring",
+      "role": "incidental",
+      "startSeconds": 3143.64,
+      "evidence": "exactly one Sol Ring that determines this",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "soul ring",
+      "role": "incidental",
+      "startSeconds": 3154.1,
+      "evidence": "every reason that soul ring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "all ring",
+      "role": "incidental",
+      "startSeconds": 3165.32,
+      "evidence": "but yeah it's all ring",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "soul ring",
+      "role": "incidental",
+      "startSeconds": 3174.98,
+      "evidence": "oh goodness soul ring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Armageddon",
+      "spokenText": "Armageddon",
+      "role": "incidental",
+      "startSeconds": 3433.96,
+      "evidence": "one casual format where we can Armageddon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strip Mine",
+      "spokenText": "strip mine",
+      "role": "incidental",
+      "startSeconds": 3474.58,
+      "evidence": "running out the strip mine loop",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Icetill Explorer",
+      "spokenText": "Ice Till",
+      "role": "incidental",
+      "startSeconds": 3489.3,
+      "evidence": "an issue with Ice Till",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strip Mine",
+      "spokenText": "strip mine",
+      "role": "incidental",
+      "startSeconds": 3489.3,
+      "evidence": "play your strip mine and your Ice Till",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strip Mine",
+      "spokenText": "Strip Mine",
+      "role": "incidental",
+      "startSeconds": 3494.78,
+      "evidence": "not my intent to Strip Mine lock",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Icetill Explorer",
+      "spokenText": "Ice Still",
+      "role": "incidental",
+      "startSeconds": 3499.74,
+      "evidence": "when I play Ice Still",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strip Mine",
+      "spokenText": "Strip Mine",
+      "role": "incidental",
+      "startSeconds": 3502.02,
+      "evidence": "a deck that has Strip Mine in it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Icetill Explorer",
+      "spokenText": "Ice Still",
+      "role": "incidental",
+      "startSeconds": 3506.8,
+      "evidence": "rarely do this with Ice Still",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strip Mine",
+      "spokenText": "Strip Mine",
+      "role": "incidental",
+      "startSeconds": 3512.24,
+      "evidence": "allowed to play Strip Mine",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Field of the Dead",
+      "spokenText": "Field of the Dead",
+      "role": "incidental",
+      "startSeconds": 3516.9,
+      "evidence": "like Field of the Dead or Glacier Chasm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Glacial Chasm",
+      "spokenText": "Glacier Chasm",
+      "role": "incidental",
+      "startSeconds": 3516.9,
+      "evidence": "Field of the Dead or Glacier Chasm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Springheart Nantuko",
+      "spokenText": "spring helpman took",
+      "role": "incidental",
+      "startSeconds": 3522,
+      "evidence": "spring helpman took this fine to play",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Titania, Protector of Argoth",
+      "spokenText": "titania protector of argoth",
+      "role": "incidental",
+      "startSeconds": 3522,
+      "evidence": "titania protector of argoth is fine to play",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lotus Cobra",
+      "spokenText": "lotus cover",
+      "role": "incidental",
+      "startSeconds": 3529.28,
+      "evidence": "lotus cover is fine to play",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strip Mine",
+      "spokenText": "strip mine",
+      "role": "incidental",
+      "startSeconds": 3553.02,
+      "evidence": "i think strip mine is fine",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Icetill Explorer",
+      "spokenText": "ice tail",
+      "role": "incidental",
+      "startSeconds": 3560.02,
+      "evidence": "if you just go ice tail strip mines",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Strip Mine",
+      "spokenText": "strip mines",
+      "role": "incidental",
+      "startSeconds": 3560.02,
+      "evidence": "if you just go ice tail strip mines",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Entomb",
+      "spokenText": "in Tomb",
+      "role": "incidental",
+      "startSeconds": 3691.22,
+      "evidence": "some game changer changes in Tomb",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 3695.38,
+      "evidence": "unbanned Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Demonic Consultation",
+      "spokenText": "Demonic Consultation",
+      "role": "incidental",
+      "startSeconds": 3699.56,
+      "evidence": "Demonic Consultation Tainted Pact, game changers now",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tainted Pact",
+      "spokenText": "Tainted Pact",
+      "role": "incidental",
+      "startSeconds": 3699.56,
+      "evidence": "Demonic Consultation Tainted Pact, game changers now",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thassa's Oracle",
+      "spokenText": "Thassa's Oracle",
+      "role": "incidental",
+      "startSeconds": 3699.56,
+      "evidence": "they combo with Thassa's Oracle",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Displacer Kitten",
+      "spokenText": "Displacer Canton",
+      "role": "incidental",
+      "startSeconds": 3705.52,
+      "evidence": "Displacer Canton, really powerful",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mana Drain",
+      "spokenText": "Mana Drain",
+      "role": "incidental",
+      "startSeconds": 3707.64,
+      "evidence": "Mana Drain, now a game changer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gemstone Caverns",
+      "spokenText": "Genstone Caverns",
+      "role": "incidental",
+      "startSeconds": 3709.54,
+      "evidence": "Mox Opal, Mox Amber, Genstone Caverns, all added",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mox Amber",
+      "spokenText": "Mox Amber",
+      "role": "incidental",
+      "startSeconds": 3709.54,
+      "evidence": "Mox Opal, Mox Amber, Genstone Caverns, all added",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mox Opal",
+      "spokenText": "Mox Opal",
+      "role": "incidental",
+      "startSeconds": 3709.54,
+      "evidence": "Mox Opal, Mox Amber, Genstone Caverns, all added",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Biorhythm",
+      "spokenText": "Biorhythm",
+      "role": "incidental",
+      "startSeconds": 3715.98,
+      "evidence": "they dropped Biorhythm Coalition Victory",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Coalition Victory",
+      "spokenText": "Coalition Victory",
+      "role": "incidental",
+      "startSeconds": 3715.98,
+      "evidence": "they dropped Biorhythm Coalition Victory",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "Consecrated Sphinx",
+      "role": "incidental",
+      "startSeconds": 3715.98,
+      "evidence": "Consecrated Sphinx, and Panoptic Mirror off the list",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panoptic Mirror",
+      "spokenText": "Panoptic Mirror",
+      "role": "incidental",
+      "startSeconds": 3715.98,
+      "evidence": "Consecrated Sphinx, and Panoptic Mirror off the list",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Panoptic Mirror",
+      "spokenText": "Panoptic Mirror",
+      "role": "incidental",
+      "startSeconds": 3722.18,
+      "evidence": "Panoptic Mirror is covered by the looping",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Biorhythm",
+      "spokenText": "Biorhythm",
+      "role": "incidental",
+      "startSeconds": 3730.92,
+      "evidence": "Coalition Victory, Biorhythm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Coalition Victory",
+      "spokenText": "Coalition Victory",
+      "role": "incidental",
+      "startSeconds": 3730.92,
+      "evidence": "Coalition Victory, Biorhythm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "Consecure to Sphinx",
+      "role": "incidental",
+      "startSeconds": 3738.2,
+      "evidence": "Consecure to Sphinx surprised me, though",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Farseek",
+      "spokenText": "Farseek",
+      "role": "incidental",
+      "startSeconds": 3760.68,
+      "evidence": "This is blue Farseek",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Farseek",
+      "spokenText": "Farseek",
+      "role": "incidental",
+      "startSeconds": 3761.98,
+      "evidence": "This is just blue Farseek, guys",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dark Ritual",
+      "spokenText": "Dark Ritual",
+      "role": "incidental",
+      "startSeconds": 3764.7,
+      "evidence": "Blue Dark Ritual",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mana Drain",
+      "spokenText": "Mana Drain",
+      "role": "incidental",
+      "startSeconds": 3767,
+      "evidence": "I do not like the Mana Drain change",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "Consecrated Sphinx",
+      "role": "incidental",
+      "startSeconds": 3773.76,
+      "evidence": "I do not like the Consecrated Sphinx change",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Entomb",
+      "spokenText": "Entomb",
+      "role": "incidental",
+      "startSeconds": 3789.1,
+      "evidence": "the Entomb stuff, that makes sense",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Entomb",
+      "spokenText": "Entomb",
+      "role": "incidental",
+      "startSeconds": 3790.78,
+      "evidence": "Because Entomb, to me, is like a tutor",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dark Petition",
+      "spokenText": "Dark Petition",
+      "role": "incidental",
+      "startSeconds": 3812.18,
+      "evidence": "was not like Dark Petition",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Demonic Consultation",
+      "spokenText": "demonic consultation",
+      "role": "incidental",
+      "startSeconds": 3842.18,
+      "evidence": "when i first saw demonic consultation tainted pack",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Entomb",
+      "spokenText": "entomb",
+      "role": "incidental",
+      "startSeconds": 3842.18,
+      "evidence": "very fine with like entomb",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tainted Pact",
+      "spokenText": "tainted pack",
+      "role": "incidental",
+      "startSeconds": 3842.18,
+      "evidence": "when i first saw demonic consultation tainted pack",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thassa's Oracle",
+      "spokenText": "thoracos",
+      "role": "incidental",
+      "startSeconds": 3846.02,
+      "evidence": "people don't really play thoracos",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thassa's Oracle",
+      "spokenText": "thoracos",
+      "role": "incidental",
+      "startSeconds": 3859.54,
+      "evidence": "if you want to thoracos people use three of them",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thassa's Oracle",
+      "spokenText": "Thoracoling",
+      "role": "incidental",
+      "startSeconds": 3872.18,
+      "evidence": "you're Thoracoling people with your fast man and stuff",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "consecrated Sphinx",
+      "role": "incidental",
+      "startSeconds": 3880.86,
+      "evidence": "Where did you land on consecrated Sphinx",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "consecrated Sphinx",
+      "role": "incidental",
+      "startSeconds": 3887,
+      "evidence": "where the consecrated Sphinx slander came from",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "Consecrated Sphinx",
+      "role": "incidental",
+      "startSeconds": 3928.74,
+      "evidence": "What do you think of Consecrated Sphinx and Gristlebrand?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 3928.74,
+      "evidence": "What do you think of Consecrated Sphinx and Gristlebrand?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "Consecrated Sphinx",
+      "role": "incidental",
+      "startSeconds": 3932.8,
+      "evidence": "I view Consecrated Sphinx as more problematic than Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 3932.8,
+      "evidence": "I view Consecrated Sphinx as more problematic than Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 3939.94,
+      "evidence": "Gristlebrand comes at a cost at seven life",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "Consecrated Sphinx",
+      "role": "incidental",
+      "startSeconds": 3942.42,
+      "evidence": "Whereas Consecrated Sphinx can just sit there",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "crystal brand",
+      "role": "incidental",
+      "startSeconds": 3957.08,
+      "evidence": "crystal brand is usually going to be stronger",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "consecrated sphinx",
+      "role": "incidental",
+      "startSeconds": 3961.88,
+      "evidence": "the upside of consecrated sphinx is actually stronger",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "consecrated sphinx",
+      "role": "incidental",
+      "startSeconds": 3967.94,
+      "evidence": "although I would say like consecrated sphinx doesn't give",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "grizzle brand",
+      "role": "incidental",
+      "startSeconds": 3972.44,
+      "evidence": "part of my concern with grizzle brand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 3982.36,
+      "evidence": "Drew Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "Consecrated Sphinx",
+      "role": "incidental",
+      "startSeconds": 3983.44,
+      "evidence": "Consecrated Sphinx doesn't really do that",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "Consecrated Sphinx",
+      "role": "incidental",
+      "startSeconds": 3987.94,
+      "evidence": "I actually think that Consecrated Sphinx",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 3990.2,
+      "evidence": "is very close to Grizzlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzlebrand",
+      "role": "incidental",
+      "startSeconds": 3997.46,
+      "evidence": "Grizzlebrand always has that really nice aspect",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "gristlebrown",
+      "role": "incidental",
+      "startSeconds": 4012.36,
+      "evidence": "get gristlebrown out draw seven",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "consecrated sphinx",
+      "role": "incidental",
+      "startSeconds": 4018.54,
+      "evidence": "consecrated sphinx even at like a",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swords to Plowshares",
+      "spokenText": "source of plaster",
+      "role": "incidental",
+      "startSeconds": 4023.26,
+      "evidence": "will still have a source of plaster so it's gonna get taken",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "consecrated sphinx",
+      "role": "incidental",
+      "startSeconds": 4028.12,
+      "evidence": "i think consecrated sphinx should have stayed on",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 4038.52,
+      "evidence": "maybe even better than Gristlebrand in some situations",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Gristlebrand",
+      "role": "incidental",
+      "startSeconds": 4042.42,
+      "evidence": "at a higher power one, I will always choose Gristlebrand",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Consecrated Sphinx",
+      "spokenText": "Consequent Swings",
+      "role": "incidental",
+      "startSeconds": 4059.68,
+      "evidence": "a little too easy with Consequent Swings",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Defense of the Heart",
+      "spokenText": "defense of the heart",
+      "role": "incidental",
+      "startSeconds": 4077.36,
+      "evidence": "defense of the heart",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 4107.6,
+      "evidence": "you're going to get locked by a Sylvan Primordial",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Griselbrand",
+      "spokenText": "Grizzled Brown",
+      "role": "incidental",
+      "startSeconds": 4110.7,
+      "evidence": "Grizzled Brown is going to win out of nowhere",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Primordial",
+      "role": "incidental",
+      "startSeconds": 4139.5,
+      "evidence": "plays a Primordial? That's gotta",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Nadu, Winged Wisdom",
+      "spokenText": "Nadu",
+      "role": "incidental",
+      "startSeconds": 4156.7,
+      "evidence": "Nadu was one that was like an emergency ban",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hullbreacher",
+      "spokenText": "Hole Breacher",
+      "role": "incidental",
+      "startSeconds": 4161.32,
+      "evidence": "They banned Hole Breacher",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Primordia",
+      "role": "incidental",
+      "startSeconds": 4225.88,
+      "evidence": "on the point of rebanning Primordia",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Coalition Victory",
+      "spokenText": "Coalition Victory",
+      "role": "incidental",
+      "startSeconds": 4277.1,
+      "evidence": "like Coalition Victory and all that stuff, it's been perfectly fine",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 4289.22,
+      "evidence": "if you played Sylvan Primordial in your playgroup a few times",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sylvan Primordial",
+      "spokenText": "Sylvan Primordial",
+      "role": "incidental",
+      "startSeconds": 4296.26,
+      "evidence": "You can always just not play Sylvan Primordial anymore",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Agent of Treachery",
+    "Ancient Tomb",
+    "Armageddon",
+    "Badgermole Cub",
+    "Baneslayer Angel",
+    "Biorhythm",
+    "Black Lotus",
+    "Blood Moon",
+    "Cabal Coffers",
+    "Caretaker's Talent",
+    "Chrome Mox",
+    "Coalition Victory",
+    "Consecrated Sphinx",
+    "Dack Fayden, Helping Hand",
+    "Dark Petition",
+    "Dark Ritual",
+    "Defense of the Heart",
+    "Demonic Consultation",
+    "Demonic Tutor",
+    "Displacer Beast",
+    "Displacer Kitten",
+    "Entomb",
+    "Etali, Primal Storm",
+    "Exploration",
+    "Explosive Vegetation",
+    "Expropriate",
+    "Farseek",
+    "Field of the Dead",
+    "Flash",
+    "Flickering Hound",
+    "Gaea's Cradle",
+    "Gemstone Caverns",
+    "Gishath, Sun's Avatar",
+    "Glacial Chasm",
+    "Glass Golem",
+    "Grim Monolith",
+    "Griselbrand",
+    "Hashaton, Scarab's Fist",
+    "Hullbreacher",
+    "Hullbreaker Horror",
+    "Icetill Explorer",
+    "Iona, Shield of Emeria",
+    "Jeweled Lotus",
+    "Kogla, the Titan Ape",
+    "Lion's Eye Diamond",
+    "Lonis, Cryptozoologist",
+    "Lotus Cobra",
+    "Lotus Petal",
+    "Mana Drain",
+    "Mana Vault",
+    "Mishra's Workshop",
+    "Mox Amber",
+    "Mox Diamond",
+    "Mox Opal",
+    "Nadu, Winged Wisdom",
+    "Nyxbloom Ancient",
+    "Old Gnawbone",
+    "Omnath, Locus of Creation",
+    "Opposition Agent",
+    "Orcish Bowmasters",
+    "Panharmonicon",
+    "Panoptic Mirror",
+    "Primeval Titan",
+    "Ral Zarek",
+    "Rampant Growth",
+    "Rhystic Study",
+    "Ruination",
+    "Serra's Sanctum",
+    "Simian Spirit Guide",
+    "Sneak Attack",
+    "Sol Ring",
+    "Springheart Nantuko",
+    "Stoneforge Mystic",
+    "Strip Mine",
+    "Sunder",
+    "Sundering Titan",
+    "Swords to Plowshares",
+    "Sylvan Primordial",
+    "Tainted Pact",
+    "Thassa's Oracle",
+    "The Necrobloom",
+    "Time Warp",
+    "Titania, Protector of Argoth",
+    "Venser, Shaper Savant",
+    "Winter Orb",
+    "Yarok, the Desecrated"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 35616,
+    "correctedMentions": 5,
+    "unresolvedMentions": []
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Agent of Treachery",
+      "Ancient Tomb",
+      "Armageddon",
+      "Badgermole Cub",
+      "Baneslayer Angel",
+      "Biorhythm",
+      "Black Lotus",
+      "Blood Moon",
+      "Cabal Coffers",
+      "Caretaker's Talent",
+      "Chrome Mox",
+      "Coalition Victory",
+      "Consecrated Sphinx",
+      "Dack Fayden, Helping Hand",
+      "Dark Petition",
+      "Dark Ritual",
+      "Defense of the Heart",
+      "Demonic Consultation",
+      "Demonic Tutor",
+      "Displacer Beast",
+      "Displacer Kitten",
+      "Entomb",
+      "Etali, Primal Storm",
+      "Exploration",
+      "Explosive Vegetation",
+      "Expropriate",
+      "Farseek",
+      "Field of the Dead",
+      "Flash",
+      "Flickering Hound",
+      "Gaea's Cradle",
+      "Gemstone Caverns",
+      "Gishath, Sun's Avatar",
+      "Glacial Chasm",
+      "Glass Golem",
+      "Grim Monolith",
+      "Griselbrand",
+      "Hashaton, Scarab's Fist",
+      "Hullbreacher",
+      "Hullbreaker Horror",
+      "Icetill Explorer",
+      "Iona, Shield of Emeria",
+      "Jeweled Lotus",
+      "Kogla, the Titan Ape",
+      "Lion's Eye Diamond",
+      "Lonis, Cryptozoologist",
+      "Lotus Cobra",
+      "Lotus Petal",
+      "Mana Drain",
+      "Mana Vault",
+      "Mishra's Workshop",
+      "Mox Amber",
+      "Mox Diamond",
+      "Mox Opal",
+      "Nadu, Winged Wisdom",
+      "Nyxbloom Ancient",
+      "Old Gnawbone",
+      "Omnath, Locus of Creation",
+      "Opposition Agent",
+      "Orcish Bowmasters",
+      "Panharmonicon",
+      "Panoptic Mirror",
+      "Primeval Titan",
+      "Ral Zarek",
+      "Rhystic Study",
+      "Ruination",
+      "Serra's Sanctum",
+      "Simian Spirit Guide",
+      "Sneak Attack",
+      "Sol Ring",
+      "Springheart Nantuko",
+      "Stoneforge Mystic",
+      "Strip Mine",
+      "Sunder",
+      "Sundering Titan",
+      "Swords to Plowshares",
+      "Sylvan Primordial",
+      "Tainted Pact",
+      "Thassa's Oracle",
+      "The Necrobloom",
+      "Time Warp",
+      "Titania, Protector of Argoth",
+      "Venser, Shaper Savant",
+      "Winter Orb",
+      "Yarok, the Desecrated"
+    ],
+    "unmatchedIncidentalCards": [
+      "Rampant Growth"
+    ]
+  }
+}
