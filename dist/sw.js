@@ -1,9 +1,9 @@
-const CACHE = "wait-what-shell-v26";
+const CACHE = "wait-what-shell-v27";
 const SHELL = [
   "./",
   "./index.html",
   "./styles.css?v=21",
-  "./app.js?v=23",
+  "./app.js?v=24",
   "./core.js?v=18",
   "./manifest.webmanifest",
   "./icon.svg",

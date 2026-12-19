@@ -7,7 +7,7 @@ const playButton = $("play");
 const playIcon = $("play-icon");
 const PLAYBACK_STORAGE_KEY = "wait-what-playback-v1";
 const POSITION_SAVE_INTERVAL = 2000;
-const state = { shows: [], show: null, episodes: [], episode: null, cues: [], mainCues: [], mentionCues: [], timelineTrack: "main", activeCueId: null, activeCue: null, focusedCue: null, focusedFromPlaybackCueKey: null, focusedMentionId: null, mentionedCards: [], mentionSignature: "", cardOptionIndex: 0, recentSignature: "", upcomingSignature: "", scrubbing: false, toastTimer: null, restoringEpisodeId: null, lastPositionWriteAt: 0, lastPositionWritten: null };
+const state = { shows: [], show: null, episodes: [], episode: null, cues: [], mainCues: [], mentionCues: [], timelineTrack: "main", activeCueId: null, activeCue: null, focusedCue: null, focusOrigin: null, focusedFromPlaybackCueKey: null, focusedMentionId: null, mentionedCards: [], mentionSignature: "", cardOptionIndex: 0, recentSignature: "", upcomingSignature: "", scrubbing: false, toastTimer: null, restoringEpisodeId: null, lastPositionWriteAt: 0, lastPositionWritten: null };
 
 async function init() {
   state.shows = await fetch("./data/shows.json", { cache: "no-store" }).then(checkResponse).then((response) => response.json());
@@ -99,6 +99,7 @@ async function loadEpisode(episode) {
   state.activeCueId = null;
   state.activeCue = null;
   state.focusedCue = null;
+  state.focusOrigin = null;
   state.focusedFromPlaybackCueKey = null;
   state.focusedMentionId = null;
   state.mentionedCards = [];
@@ -283,7 +284,8 @@ function renderAtTime(time) {
   const cue = cueAtTime(state.mainCues, time);
   const mentionedCards = mentionedCardsAtTime(state.cues, time);
   const mentionSignature = mentionedCards.map((option) => `${option.cardId}:${option.mentionedAt}`).join("|");
-  const focusedMentionExpired = state.focusedMentionId && !mentionedCards.some((option) => option.cardId === state.focusedMentionId);
+  // A timeline preview may intentionally point outside the current 30-second mention window.
+  const focusedMentionExpired = state.focusOrigin === "mention-offer" && !mentionedCards.some((option) => option.cardId === state.focusedMentionId);
   state.mentionedCards = mentionedCards;
   if (mentionSignature !== state.mentionSignature) {
     state.mentionSignature = mentionSignature;
@@ -346,6 +348,7 @@ function renderMentionOffer() {
 function focusMention(option) {
   const currentCue = cueAtTime(state.mainCues, Number(audio.currentTime) || 0);
   state.focusedCue = { track: "mentioned", start: option.mentionedAt, cardId: option.cardId, cardName: option.cardName, card: option.card };
+  state.focusOrigin = "mention-offer";
   state.focusedFromPlaybackCueKey = playbackCueKey(currentCue);
   state.focusedMentionId = option.cardId;
   state.activeCueId = `mentioned-${option.cardId}-${option.mentionedAt}`;
@@ -409,6 +412,7 @@ function renderCueList(listId, cues) {
 
 function focusCue(cue) {
   state.focusedCue = cue;
+  state.focusOrigin = "timeline";
   state.focusedFromPlaybackCueKey = playbackCueKey(cueAtTime(state.mainCues, Number(audio.currentTime) || 0));
   state.focusedMentionId = cue.track === "mentioned" ? cue.cardId : null;
   renderMentionOffer();
@@ -428,6 +432,7 @@ function returnToCurrentCue() {
 
 function clearFocusedCue() {
   state.focusedCue = null;
+  state.focusOrigin = null;
   state.focusedFromPlaybackCueKey = null;
   state.focusedMentionId = null;
   renderMentionOffer();
