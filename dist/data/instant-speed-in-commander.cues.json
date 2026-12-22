@@ -1,0 +1,2200 @@
+[
+  {
+    "track": "mentioned",
+    "start": 259.9,
+    "end": 289.9,
+    "cardId": "28c1a4a0-f58c-4d07-a918-51ff8a74f050",
+    "cardName": "High Fae Trickster",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "High Fae Trickster",
+      "manaCost": "{3}{U}",
+      "typeLine": "Creature — Faerie Wizard",
+      "oracleText": "Flash (You may cast this spell any time you could cast an instant.)\nFlying\nYou may cast spells as though they had flash.",
+      "image": "https://api.scryfall.com/cards/named?exact=High%20Fae%20Trickster&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 345.08,
+    "end": 375.08,
+    "cardId": "8f968470-ce00-43a3-95f5-2e3fe987be19",
+    "cardName": "Fell",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Fell",
+      "manaCost": "{1}{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Destroy target creature.",
+      "image": "https://api.scryfall.com/cards/named?exact=Fell&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 457.26,
+    "end": 487.26,
+    "cardId": "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+    "cardName": "Kalitas, Traitor of Ghet",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Kalitas, Traitor of Ghet",
+      "manaCost": "{2}{B}{B}",
+      "typeLine": "Legendary Creature — Vampire Warrior",
+      "oracleText": "Lifelink\nIf a nontoken creature an opponent controls would die, instead exile that card and create a 2/2 black Zombie creature token.\n{2}{B}, Sacrifice another Vampire or Zombie: Put two +1/+1 counters on Kalitas.",
+      "image": "https://api.scryfall.com/cards/named?exact=Kalitas%2C%20Traitor%20of%20Ghet&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 465.56,
+    "end": 495.56,
+    "cardId": "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+    "cardName": "Kalitas, Traitor of Ghet",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Kalitas, Traitor of Ghet",
+      "manaCost": "{2}{B}{B}",
+      "typeLine": "Legendary Creature — Vampire Warrior",
+      "oracleText": "Lifelink\nIf a nontoken creature an opponent controls would die, instead exile that card and create a 2/2 black Zombie creature token.\n{2}{B}, Sacrifice another Vampire or Zombie: Put two +1/+1 counters on Kalitas.",
+      "image": "https://api.scryfall.com/cards/named?exact=Kalitas%2C%20Traitor%20of%20Ghet&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 509.12,
+    "end": 539.12,
+    "cardId": "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+    "cardName": "Kalitas, Traitor of Ghet",
+    "confidence": 0.94,
+    "needsReview": false,
+    "card": {
+      "name": "Kalitas, Traitor of Ghet",
+      "manaCost": "{2}{B}{B}",
+      "typeLine": "Legendary Creature — Vampire Warrior",
+      "oracleText": "Lifelink\nIf a nontoken creature an opponent controls would die, instead exile that card and create a 2/2 black Zombie creature token.\n{2}{B}, Sacrifice another Vampire or Zombie: Put two +1/+1 counters on Kalitas.",
+      "image": "https://api.scryfall.com/cards/named?exact=Kalitas%2C%20Traitor%20of%20Ghet&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 577.76,
+    "end": 607.76,
+    "cardId": "ae7604bb-4818-45a3-960c-cf3d83f15964",
+    "cardName": "Teferi, Time Raveler",
+    "confidence": 0.9,
+    "needsReview": true,
+    "card": {
+      "name": "Teferi, Time Raveler",
+      "manaCost": "{1}{W}{U}",
+      "typeLine": "Legendary Planeswalker — Teferi",
+      "oracleText": "Each opponent can cast spells only any time they could cast a sorcery.\n[+1]: Until your next turn, you may cast sorcery spells as though they had flash.\n[−3]: Return up to one target artifact, creature, or enchantment to its owner's hand. Draw a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Teferi%2C%20Time%20Raveler&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 683.76,
+    "end": 713.76,
+    "cardId": "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+    "cardName": "Farewell",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Farewell",
+      "manaCost": "{4}{W}{W}",
+      "typeLine": "Sorcery",
+      "oracleText": "Choose one or more —\n• Exile all artifacts.\n• Exile all creatures.\n• Exile all enchantments.\n• Exile all graveyards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Farewell&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 699.82,
+    "end": 729.82,
+    "cardId": "0540eaca-0e03-4831-955a-192ae2b87d35",
+    "cardName": "Lich's Relic",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Lich's Relic",
+      "manaCost": "{B}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "When this Equipment enters, you may pay {2}. When you do, for each opponent, destroy up to one target creature or planeswalker that player controls.\nEquipped creature gets +2/+1.\nEquip {2}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lich's%20Relic&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 722.2,
+    "end": 752.2,
+    "cardId": "0540eaca-0e03-4831-955a-192ae2b87d35",
+    "cardName": "Lich's Relic",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Lich's Relic",
+      "manaCost": "{B}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "When this Equipment enters, you may pay {2}. When you do, for each opponent, destroy up to one target creature or planeswalker that player controls.\nEquipped creature gets +2/+1.\nEquip {2}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lich's%20Relic&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 733.4,
+    "end": 763.4,
+    "cardId": "615927c2-3fb0-4e64-a1a7-55fb56de1423",
+    "cardName": "Soul Shatter",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Soul Shatter",
+      "manaCost": "{2}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Each opponent sacrifices a creature or planeswalker with the greatest mana value among creatures and planeswalkers they control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Soul%20Shatter&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 781.4,
+    "end": 811.4,
+    "cardId": "b1544f21-7e98-461b-aed5-e748b0168c52",
+    "cardName": "Swords to Plowshares",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Swords to Plowshares",
+      "manaCost": "{W}",
+      "typeLine": "Instant",
+      "oracleText": "Exile target creature. Its controller gains life equal to its power.",
+      "image": "https://api.scryfall.com/cards/named?exact=Swords%20to%20Plowshares&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 873.18,
+    "end": 903.18,
+    "cardId": "34f34409-326d-4994-a0ea-1a69aa278f03",
+    "cardName": "Sheoldred, the Apocalypse",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Sheoldred, the Apocalypse",
+      "manaCost": "{2}{B}{B}",
+      "typeLine": "Legendary Creature — Phyrexian Praetor",
+      "oracleText": "Deathtouch\nWhenever you draw a card, you gain 2 life.\nWhenever an opponent draws a card, they lose 2 life.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sheoldred%2C%20the%20Apocalypse&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 946.42,
+    "end": 976.42,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1022.78,
+    "end": 1052.78,
+    "cardId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3",
+    "cardName": "Orcish Bowmasters",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "typeLine": "Creature — Orc Archer",
+      "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+      "image": "https://api.scryfall.com/cards/named?exact=Orcish%20Bowmasters&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1039.58,
+    "end": 1069.58,
+    "cardId": "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+    "cardName": "Faithless Looting",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Faithless Looting",
+      "manaCost": "{R}",
+      "typeLine": "Sorcery",
+      "oracleText": "Draw two cards, then discard two cards.\nFlashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Faithless%20Looting&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1093.72,
+    "end": 1123.72,
+    "cardId": "4d99e786-585d-4026-9253-19741fb357de",
+    "cardName": "Dimir Charm",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Dimir Charm",
+      "manaCost": "{U}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one —\n• Counter target sorcery spell.\n• Destroy target creature with power 2 or less.\n• Look at the top three cards of target player's library. Put one back and the rest into that player's graveyard.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dimir%20Charm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1097.18,
+    "end": 1127.18,
+    "cardId": "d40ea3d9-8c48-4846-b1f4-99018d4fd789",
+    "cardName": "Esper Charm",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Esper Charm",
+      "manaCost": "{W}{U}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one —\n• Destroy target enchantment.\n• Draw two cards.\n• Target player discards two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Esper%20Charm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1100.2,
+    "end": 1130.2,
+    "cardId": "d40ea3d9-8c48-4846-b1f4-99018d4fd789",
+    "cardName": "Esper Charm",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Esper Charm",
+      "manaCost": "{W}{U}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one —\n• Destroy target enchantment.\n• Draw two cards.\n• Target player discards two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Esper%20Charm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1111.48,
+    "end": 1141.48,
+    "cardId": "d40ea3d9-8c48-4846-b1f4-99018d4fd789",
+    "cardName": "Esper Charm",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Esper Charm",
+      "manaCost": "{W}{U}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one —\n• Destroy target enchantment.\n• Draw two cards.\n• Target player discards two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Esper%20Charm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1126.34,
+    "end": 1156.34,
+    "cardId": "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
+    "cardName": "Bojuka Bog",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Bojuka Bog",
+      "typeLine": "Land",
+      "oracleText": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Bojuka%20Bog&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1151.78,
+    "end": 1181.78,
+    "cardId": "d40ea3d9-8c48-4846-b1f4-99018d4fd789",
+    "cardName": "Esper Charm",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Esper Charm",
+      "manaCost": "{W}{U}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one —\n• Destroy target enchantment.\n• Draw two cards.\n• Target player discards two cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Esper%20Charm&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1245.36,
+    "end": 1275.36,
+    "cardId": "a8b93d4d-bb67-4063-ac6d-7775be1b1f10",
+    "cardName": "Captain's Maneuver",
+    "confidence": 0.8,
+    "needsReview": true,
+    "card": {
+      "name": "Captain's Maneuver",
+      "manaCost": "{X}{R}{W}",
+      "typeLine": "Instant",
+      "oracleText": "The next X damage that would be dealt to target creature, planeswalker, or player this turn is dealt to another target creature, planeswalker, or player instead.",
+      "image": "https://api.scryfall.com/cards/named?exact=Captain's%20Maneuver&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1255.68,
+    "end": 1285.68,
+    "cardId": "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+    "cardName": "Settle the Wreckage",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Settle the Wreckage",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Exile all attacking creatures target player controls. That player may search their library for that many basic land cards, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Settle%20the%20Wreckage&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1288.9,
+    "end": 1318.9,
+    "cardId": "b23c28ec-dc4d-4072-8fd8-6640a104335a",
+    "cardName": "Smirking Spelljacker",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Smirking Spelljacker",
+      "manaCost": "{4}{U}",
+      "typeLine": "Creature — Djinn Wizard Rogue",
+      "oracleText": "Flash\nFlying\nWhen this creature enters, exile target spell an opponent controls.\nWhenever this creature attacks, if a card is exiled with it, you may cast the exiled card without paying its mana cost.",
+      "image": "https://api.scryfall.com/cards/named?exact=Smirking%20Spelljacker&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1291.82,
+    "end": 1321.82,
+    "cardId": "b23c28ec-dc4d-4072-8fd8-6640a104335a",
+    "cardName": "Smirking Spelljacker",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Smirking Spelljacker",
+      "manaCost": "{4}{U}",
+      "typeLine": "Creature — Djinn Wizard Rogue",
+      "oracleText": "Flash\nFlying\nWhen this creature enters, exile target spell an opponent controls.\nWhenever this creature attacks, if a card is exiled with it, you may cast the exiled card without paying its mana cost.",
+      "image": "https://api.scryfall.com/cards/named?exact=Smirking%20Spelljacker&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1373.1,
+    "end": 1403.1,
+    "cardId": "9d2460c3-8eeb-4f35-b6f6-748c478664c7",
+    "cardName": "Enduring Curiosity",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Enduring Curiosity",
+      "manaCost": "{2}{U}{U}",
+      "typeLine": "Enchantment Creature — Cat Glimmer",
+      "oracleText": "Flash\nWhenever a creature you control deals combat damage to a player, draw a card.\nWhen Enduring Curiosity dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment. (It's not a creature.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Enduring%20Curiosity&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1378.9,
+    "end": 1408.9,
+    "cardId": "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
+    "cardName": "Hullbreaker Horror",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Hullbreaker Horror",
+      "manaCost": "{5}{U}{U}",
+      "typeLine": "Creature — Kraken Horror",
+      "oracleText": "Flash\nThis spell can't be countered.\nWhenever you cast a spell, choose up to one —\n• Return target spell you don't control to its owner's hand.\n• Return target nonland permanent to its owner's hand.",
+      "image": "https://api.scryfall.com/cards/named?exact=Hullbreaker%20Horror&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1380.32,
+    "end": 1410.32,
+    "cardId": "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
+    "cardName": "Hullbreaker Horror",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Hullbreaker Horror",
+      "manaCost": "{5}{U}{U}",
+      "typeLine": "Creature — Kraken Horror",
+      "oracleText": "Flash\nThis spell can't be countered.\nWhenever you cast a spell, choose up to one —\n• Return target spell you don't control to its owner's hand.\n• Return target nonland permanent to its owner's hand.",
+      "image": "https://api.scryfall.com/cards/named?exact=Hullbreaker%20Horror&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1390.76,
+    "end": 1420.76,
+    "cardId": "9dc65ffe-17fc-4280-b4bd-78073ac7e12b",
+    "cardName": "Leyline of Anticipation",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Leyline of Anticipation",
+      "manaCost": "{2}{U}{U}",
+      "typeLine": "Enchantment",
+      "oracleText": "If this card is in your opening hand, you may begin the game with it on the battlefield.\nYou may cast spells as though they had flash.",
+      "image": "https://api.scryfall.com/cards/named?exact=Leyline%20of%20Anticipation&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1393.24,
+    "end": 1423.24,
+    "cardId": "60d640a4-032b-4279-ac75-8f200ca776fb",
+    "cardName": "Vedalken Orrery",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Vedalken Orrery",
+      "manaCost": "{4}",
+      "typeLine": "Artifact",
+      "oracleText": "You may cast spells as though they had flash.",
+      "image": "https://api.scryfall.com/cards/named?exact=Vedalken%20Orrery&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1395.36,
+    "end": 1425.36,
+    "cardId": "e828b189-0e8f-43b8-b909-4c23e742e028",
+    "cardName": "Ghostly Prison",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Ghostly Prison",
+      "manaCost": "{2}{W}",
+      "typeLine": "Enchantment",
+      "oracleText": "Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking you.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ghostly%20Prison&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1400.28,
+    "end": 1430.28,
+    "cardId": "60d640a4-032b-4279-ac75-8f200ca776fb",
+    "cardName": "Vedalken Orrery",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Vedalken Orrery",
+      "manaCost": "{4}",
+      "typeLine": "Artifact",
+      "oracleText": "You may cast spells as though they had flash.",
+      "image": "https://api.scryfall.com/cards/named?exact=Vedalken%20Orrery&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1411.08,
+    "end": 1441.08,
+    "cardId": "28c1a4a0-f58c-4d07-a918-51ff8a74f050",
+    "cardName": "High Fae Trickster",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "High Fae Trickster",
+      "manaCost": "{3}{U}",
+      "typeLine": "Creature — Faerie Wizard",
+      "oracleText": "Flash (You may cast this spell any time you could cast an instant.)\nFlying\nYou may cast spells as though they had flash.",
+      "image": "https://api.scryfall.com/cards/named?exact=High%20Fae%20Trickster&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1416.48,
+    "end": 1446.48,
+    "cardId": "28c1a4a0-f58c-4d07-a918-51ff8a74f050",
+    "cardName": "High Fae Trickster",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "High Fae Trickster",
+      "manaCost": "{3}{U}",
+      "typeLine": "Creature — Faerie Wizard",
+      "oracleText": "Flash (You may cast this spell any time you could cast an instant.)\nFlying\nYou may cast spells as though they had flash.",
+      "image": "https://api.scryfall.com/cards/named?exact=High%20Fae%20Trickster&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1431.06,
+    "end": 1461.06,
+    "cardId": "60d640a4-032b-4279-ac75-8f200ca776fb",
+    "cardName": "Vedalken Orrery",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Vedalken Orrery",
+      "manaCost": "{4}",
+      "typeLine": "Artifact",
+      "oracleText": "You may cast spells as though they had flash.",
+      "image": "https://api.scryfall.com/cards/named?exact=Vedalken%20Orrery&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1442.06,
+    "end": 1472.06,
+    "cardId": "28c1a4a0-f58c-4d07-a918-51ff8a74f050",
+    "cardName": "High Fae Trickster",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "High Fae Trickster",
+      "manaCost": "{3}{U}",
+      "typeLine": "Creature — Faerie Wizard",
+      "oracleText": "Flash (You may cast this spell any time you could cast an instant.)\nFlying\nYou may cast spells as though they had flash.",
+      "image": "https://api.scryfall.com/cards/named?exact=High%20Fae%20Trickster&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1464.76,
+    "end": 1494.76,
+    "cardId": "a8b93d4d-bb67-4063-ac6d-7775be1b1f10",
+    "cardName": "Captain's Maneuver",
+    "confidence": 0.8,
+    "needsReview": true,
+    "card": {
+      "name": "Captain's Maneuver",
+      "manaCost": "{X}{R}{W}",
+      "typeLine": "Instant",
+      "oracleText": "The next X damage that would be dealt to target creature, planeswalker, or player this turn is dealt to another target creature, planeswalker, or player instead.",
+      "image": "https://api.scryfall.com/cards/named?exact=Captain's%20Maneuver&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1469.24,
+    "end": 1499.24,
+    "cardId": "ccc4f21f-cf8c-40bb-a6d6-1f624320c5b2",
+    "cardName": "Slitherwisp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Slitherwisp",
+      "manaCost": "{U}{B}{B}",
+      "typeLine": "Creature — Elemental Nightmare",
+      "oracleText": "Flash\nWhenever you cast another spell that has flash, you draw a card and each opponent loses 1 life.",
+      "image": "https://api.scryfall.com/cards/named?exact=Slitherwisp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1472.56,
+    "end": 1502.56,
+    "cardId": "58d8ff36-4a4d-40e0-b812-3d23b2c7606a",
+    "cardName": "Chromium, the Mutable",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Chromium, the Mutable",
+      "manaCost": "{4}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Elder Dragon",
+      "oracleText": "Flash\nThis spell can't be countered.\nFlying\nDiscard a card: Until end of turn, Chromium becomes a Human with base power and toughness 1/1, loses all abilities, and gains hexproof. It can't be blocked this turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Chromium%2C%20the%20Mutable&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1482.84,
+    "end": 1512.84,
+    "cardId": "ccc4f21f-cf8c-40bb-a6d6-1f624320c5b2",
+    "cardName": "Slitherwisp",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Slitherwisp",
+      "manaCost": "{U}{B}{B}",
+      "typeLine": "Creature — Elemental Nightmare",
+      "oracleText": "Flash\nWhenever you cast another spell that has flash, you draw a card and each opponent loses 1 life.",
+      "image": "https://api.scryfall.com/cards/named?exact=Slitherwisp&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1512.6,
+    "end": 1542.6,
+    "cardId": "c85d824b-c190-4d04-ab99-918ad0e6516c",
+    "cardName": "Endurance",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Endurance",
+      "manaCost": "{1}{G}{G}",
+      "typeLine": "Creature — Elemental Incarnation",
+      "oracleText": "Flash\nReach\nWhen this creature enters, up to one target player puts all the cards from their graveyard on the bottom of their library in a random order.\nEvoke—Exile a green card from your hand.",
+      "image": "https://api.scryfall.com/cards/named?exact=Endurance&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1548.68,
+    "end": 1578.68,
+    "cardId": "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
+    "cardName": "Bojuka Bog",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Bojuka Bog",
+      "typeLine": "Land",
+      "oracleText": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Bojuka%20Bog&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1562.5,
+    "end": 1592.5,
+    "cardId": "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
+    "cardName": "Bojuka Bog",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Bojuka Bog",
+      "typeLine": "Land",
+      "oracleText": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Bojuka%20Bog&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1568.96,
+    "end": 1598.96,
+    "cardId": "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
+    "cardName": "Bojuka Bog",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Bojuka Bog",
+      "typeLine": "Land",
+      "oracleText": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Bojuka%20Bog&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1587.34,
+    "end": 1617.34,
+    "cardId": "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+    "cardName": "Ghost Vacuum",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ghost Vacuum",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Exile target card from a graveyard.\n{6}, {T}, Sacrifice this artifact: Put each creature card exiled with this artifact onto the battlefield under your control with a flying counter on it. Each of them is a 1/1 Spirit in addition to its other types. Activate only as a sorcery.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ghost%20Vacuum&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1589.68,
+    "end": 1619.68,
+    "cardId": "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+    "cardName": "Ghost Vacuum",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ghost Vacuum",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Exile target card from a graveyard.\n{6}, {T}, Sacrifice this artifact: Put each creature card exiled with this artifact onto the battlefield under your control with a flying counter on it. Each of them is a 1/1 Spirit in addition to its other types. Activate only as a sorcery.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ghost%20Vacuum&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1592,
+    "end": 1622,
+    "cardId": "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+    "cardName": "Ghost Vacuum",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ghost Vacuum",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Exile target card from a graveyard.\n{6}, {T}, Sacrifice this artifact: Put each creature card exiled with this artifact onto the battlefield under your control with a flying counter on it. Each of them is a 1/1 Spirit in addition to its other types. Activate only as a sorcery.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ghost%20Vacuum&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+        "cardName": "Ghost Vacuum",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Ghost Vacuum",
+          "manaCost": "{1}",
+          "typeLine": "Artifact",
+          "oracleText": "{T}: Exile target card from a graveyard.\n{6}, {T}, Sacrifice this artifact: Put each creature card exiled with this artifact onto the battlefield under your control with a flying counter on it. Each of them is a 1/1 Spirit in addition to its other types. Activate only as a sorcery.",
+          "image": "https://api.scryfall.com/cards/named?exact=Ghost%20Vacuum&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+        "cardName": "Scavenging Ooze",
+        "confidence": 0.95,
+        "needsReview": false,
+        "card": {
+          "name": "Scavenging Ooze",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Ooze",
+          "oracleText": "{G}: Exile target card from a graveyard. If it was a creature card, put a +1/+1 counter on this creature and you gain 1 life.",
+          "image": "https://api.scryfall.com/cards/named?exact=Scavenging%20Ooze&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1597.62,
+    "end": 1627.62,
+    "cardId": "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+    "cardName": "Scavenging Ooze",
+    "confidence": 0.95,
+    "needsReview": false,
+    "card": {
+      "name": "Scavenging Ooze",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Ooze",
+      "oracleText": "{G}: Exile target card from a graveyard. If it was a creature card, put a +1/+1 counter on this creature and you gain 1 life.",
+      "image": "https://api.scryfall.com/cards/named?exact=Scavenging%20Ooze&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1599.6,
+    "end": 1629.6,
+    "cardId": "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+    "cardName": "Ghost Vacuum",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ghost Vacuum",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Exile target card from a graveyard.\n{6}, {T}, Sacrifice this artifact: Put each creature card exiled with this artifact onto the battlefield under your control with a flying counter on it. Each of them is a 1/1 Spirit in addition to its other types. Activate only as a sorcery.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ghost%20Vacuum&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1610.88,
+    "end": 1640.88,
+    "cardId": "d06a8026-1657-4404-8dff-64e44f1a14f8",
+    "cardName": "Abstergo Entertainment",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Abstergo Entertainment",
+      "typeLine": "Legendary Land",
+      "oracleText": "{T}: Add {C}.\n{1}, {T}: Add one mana of any color.\n{3}, {T}, Exile Abstergo Entertainment: Return up to one target historic card from your graveyard to your hand, then exile all graveyards. (Artifacts, legendaries, and Sagas are historic.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Abstergo%20Entertainment&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1661.1,
+    "end": 1691.1,
+    "cardId": "e9b6a394-691c-425a-9307-76d8edc7375e",
+    "cardName": "Otawara, Soaring City",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Otawara, Soaring City",
+      "typeLine": "Legendary Land",
+      "oracleText": "{T}: Add {U}.\nChannel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner's hand. This ability costs {1} less to activate for each legendary creature you control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Otawara%2C%20Soaring%20City&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1666.48,
+    "end": 1696.48,
+    "cardId": "8c45bf9d-a017-43bf-9e32-67810a8a217b",
+    "cardName": "Talon Gates of Madara",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Talon Gates of Madara",
+      "typeLine": "Land — Gate",
+      "oracleText": "When this land enters, up to one target creature phases out.\n{T}: Add {C}.\n{1}, {T}: Add one mana of any color.\n{4}: Put this card from your hand onto the battlefield.",
+      "image": "https://api.scryfall.com/cards/named?exact=Talon%20Gates%20of%20Madara&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1681.02,
+    "end": 1711.02,
+    "cardId": "b395925b-2456-454e-9262-3b55c9f2799a",
+    "cardName": "Biomechan Engineer",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Biomechan Engineer",
+      "manaCost": "{G}{U}",
+      "typeLine": "Creature — Insect Artificer",
+      "oracleText": "When this creature enters, create a Lander token. (It's an artifact with \"{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.\")\n{8}: Draw two cards and create a 2/2 colorless Robot artifact creature token.",
+      "image": "https://api.scryfall.com/cards/named?exact=Biomechan%20Engineer&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1685.78,
+    "end": 1715.78,
+    "cardId": "d07dbd41-b2c1-4ed0-a781-74dde481518b",
+    "cardName": "Rampant, Growth",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Rampant, Growth",
+      "manaCost": "{1}{G}",
+      "typeLine": "Sorcery",
+      "oracleText": "Spell commander (This card can be your commander. In Limited, it can partner like other monocolored legends.)\nSearch your library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Rampant%2C%20Growth&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1922.34,
+    "end": 1952.34,
+    "cardId": "2f4360f6-9ac7-499f-b0a5-769550ea15ba",
+    "cardName": "Vision, Synthezoid Avenger",
+    "confidence": 0.88,
+    "needsReview": true,
+    "card": {
+      "name": "Vision, Synthezoid Avenger",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact Creature — Robot Hero",
+      "oracleText": "Flying\nWhenever a player casts a spell, if it isn't that player's turn, choose one —\n• Put a +1/+1 counter on Vision.\n• Vision phases out. (Treat him and anything attached to him as though they don't exist until your next turn.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Vision%2C%20Synthezoid%20Avenger&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1955.54,
+    "end": 1985.54,
+    "cardId": "c97957a2-8310-4cff-8aad-871b7901d124",
+    "cardName": "Caretaker's Talent",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Caretaker's Talent",
+      "manaCost": "{2}{W}",
+      "typeLine": "Enchantment — Class",
+      "oracleText": "(Gain the next level as a sorcery to add its ability.)\nWhenever one or more tokens you control enter, draw a card. This ability triggers only once each turn.\n{W}: Level 2\nWhen this Class becomes level 2, create a token that's a copy of target token you control.\n{3}{W}: Level 3\nCreature tokens you control get +2/+2.",
+      "image": "https://api.scryfall.com/cards/named?exact=Caretaker's%20Talent&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2008.98,
+    "end": 2038.98,
+    "cardId": "da93264e-4e04-401a-9809-e4e1056cf604",
+    "cardName": "Inkshield",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Inkshield",
+      "manaCost": "{3}{W}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.",
+      "image": "https://api.scryfall.com/cards/named?exact=Inkshield&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2075.12,
+    "end": 2105.12,
+    "cardId": "9d2460c3-8eeb-4f35-b6f6-748c478664c7",
+    "cardName": "Enduring Curiosity",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Enduring Curiosity",
+      "manaCost": "{2}{U}{U}",
+      "typeLine": "Enchantment Creature — Cat Glimmer",
+      "oracleText": "Flash\nWhenever a creature you control deals combat damage to a player, draw a card.\nWhen Enduring Curiosity dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment. (It's not a creature.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Enduring%20Curiosity&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2104.78,
+    "end": 2134.78,
+    "cardId": "da93264e-4e04-401a-9809-e4e1056cf604",
+    "cardName": "Inkshield",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Inkshield",
+      "manaCost": "{3}{W}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.",
+      "image": "https://api.scryfall.com/cards/named?exact=Inkshield&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2156.32,
+    "end": 2186.32,
+    "cardId": "41e2790d-49f5-4e98-b8d9-04179f47f13a",
+    "cardName": "Edgar Markov",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Edgar Markov",
+      "manaCost": "{3}{R}{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Knight",
+      "oracleText": "Eminence — Whenever you cast another Vampire spell, if Edgar is in the command zone or on the battlefield, create a 1/1 black Vampire creature token.\nFirst strike, haste\nWhenever Edgar attacks, put a +1/+1 counter on each Vampire you control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Edgar%20Markov&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2176.46,
+    "end": 2206.46,
+    "cardId": "41e2790d-49f5-4e98-b8d9-04179f47f13a",
+    "cardName": "Edgar Markov",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Edgar Markov",
+      "manaCost": "{3}{R}{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Knight",
+      "oracleText": "Eminence — Whenever you cast another Vampire spell, if Edgar is in the command zone or on the battlefield, create a 1/1 black Vampire creature token.\nFirst strike, haste\nWhenever Edgar attacks, put a +1/+1 counter on each Vampire you control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Edgar%20Markov&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2205.54,
+    "end": 2235.54,
+    "cardId": "42bb7ea9-f6e4-4551-8d93-3b1eae84b865",
+    "cardName": "Clever Concealment",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Clever Concealment",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nAny number of target nonland permanents you control phase out. (Treat them and anything attached to them as though they don't exist until your next turn.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Clever%20Concealment&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2211.42,
+    "end": 2241.42,
+    "cardId": "37c06f89-db36-4937-9404-2b07cd22e1a6",
+    "cardName": "Dawn's Truce",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Dawn's Truce",
+      "manaCost": "{1}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Gift a card (You may promise an opponent a gift as you cast this spell. If you do, they draw a card before its other effects.)\nYou and permanents you control gain hexproof until end of turn. If the gift was promised, permanents you control also gain indestructible until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dawn's%20Truce&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2226.72,
+    "end": 2256.72,
+    "cardId": "aa959340-c869-4caa-92c7-572bd8d23eef",
+    "cardName": "Field of the Dead",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Field of the Dead",
+      "typeLine": "Land",
+      "oracleText": "This land enters tapped.\n{T}: Add {C}.\nWhenever this land or another land you control enters, if you control seven or more lands with different names, create a 2/2 black Zombie creature token.",
+      "image": "https://api.scryfall.com/cards/named?exact=Field%20of%20the%20Dead&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2265.8,
+    "end": 2295.8,
+    "cardId": "28c1a4a0-f58c-4d07-a918-51ff8a74f050",
+    "cardName": "High Fae Trickster",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "High Fae Trickster",
+      "manaCost": "{3}{U}",
+      "typeLine": "Creature — Faerie Wizard",
+      "oracleText": "Flash (You may cast this spell any time you could cast an instant.)\nFlying\nYou may cast spells as though they had flash.",
+      "image": "https://api.scryfall.com/cards/named?exact=High%20Fae%20Trickster&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2322.18,
+    "end": 2352.18,
+    "cardId": "08b13e1f-27ca-40a8-b5ed-88ac933d24bf",
+    "cardName": "Archivist of Oghma",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Archivist of Oghma",
+      "manaCost": "{1}{W}",
+      "typeLine": "Creature — Halfling Cleric",
+      "oracleText": "Flash\nWhenever an opponent searches their library, you gain 1 life and draw a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Archivist%20of%20Oghma&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2326.54,
+    "end": 2356.54,
+    "cardId": "d4e3440d-4e34-40d7-8a42-c673225c0332",
+    "cardName": "Deep Gnome Terramancer",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Deep Gnome Terramancer",
+      "manaCost": "{1}{W}",
+      "typeLine": "Creature — Gnome Wizard",
+      "oracleText": "Flash\nMold Earth — Whenever one or more lands enter under an opponent's control without being played, you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle. Do this only once each turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Deep%20Gnome%20Terramancer&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2382.2,
+    "end": 2412.2,
+    "cardId": "42bb7ea9-f6e4-4551-8d93-3b1eae84b865",
+    "cardName": "Clever Concealment",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Clever Concealment",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nAny number of target nonland permanents you control phase out. (Treat them and anything attached to them as though they don't exist until your next turn.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Clever%20Concealment&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2419.44,
+    "end": 2449.44,
+    "cardId": "b828ba28-e98d-498b-9ab4-d4aa7143e407",
+    "cardName": "Pantlaza, Sun-Favored",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Pantlaza, Sun-Favored",
+      "manaCost": "{2}{R}{G}{W}",
+      "typeLine": "Legendary Creature — Dinosaur",
+      "oracleText": "Whenever Pantlaza or another Dinosaur you control enters, you may discover X, where X is that creature's toughness. Do this only once each turn. (Exile cards from the top of your library until you exile a nonland card with that mana value or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Pantlaza%2C%20Sun-Favored&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2476.3,
+    "end": 2506.3,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2483.32,
+    "end": 2513.32,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2512.52,
+    "end": 2542.52,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2548.26,
+    "end": 2578.26,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2553.86,
+    "end": 2583.86,
+    "cardId": "c20a96f7-aa5a-4c15-b8b1-806685c99b27",
+    "cardName": "Bolt Bend",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Bolt Bend",
+      "manaCost": "{3}{R}",
+      "typeLine": "Instant",
+      "oracleText": "This spell costs {3} less to cast if you control a creature with power 4 or greater.\nChange the target of target spell or ability with a single target.",
+      "image": "https://api.scryfall.com/cards/named?exact=Bolt%20Bend&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2555.66,
+    "end": 2585.66,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2558.32,
+    "end": 2588.32,
+    "cardId": "3dc364f3-3094-4660-80ca-9418588c7fde",
+    "cardName": "Mithril Coat",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Mithril Coat",
+      "manaCost": "{3}",
+      "typeLine": "Legendary Artifact — Equipment",
+      "oracleText": "Flash\nIndestructible\nWhen Mithril Coat enters, attach it to target legendary creature you control.\nEquipped creature has indestructible.\nEquip {3}",
+      "image": "https://api.scryfall.com/cards/named?exact=Mithril%20Coat&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2601.88,
+    "end": 2631.88,
+    "cardId": "216cb26e-8da9-478b-bfbc-8030f7adee72",
+    "cardName": "Avacyn, Angel of Hope",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Avacyn, Angel of Hope",
+      "manaCost": "{5}{W}{W}{W}",
+      "typeLine": "Legendary Creature — Angel",
+      "oracleText": "Flying, vigilance, indestructible\nOther permanents you control have indestructible.",
+      "image": "https://api.scryfall.com/cards/named?exact=Avacyn%2C%20Angel%20of%20Hope&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2637.72,
+    "end": 2667.72,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2651.38,
+    "end": 2681.38,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2667.72,
+    "end": 2697.72,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2673.2,
+    "end": 2703.2,
+    "cardId": "3dc364f3-3094-4660-80ca-9418588c7fde",
+    "cardName": "Mithril Coat",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Mithril Coat",
+      "manaCost": "{3}",
+      "typeLine": "Legendary Artifact — Equipment",
+      "oracleText": "Flash\nIndestructible\nWhen Mithril Coat enters, attach it to target legendary creature you control.\nEquipped creature has indestructible.\nEquip {3}",
+      "image": "https://api.scryfall.com/cards/named?exact=Mithril%20Coat&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2678.48,
+    "end": 2708.48,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+        "cardName": "Lightning Greaves",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Lightning Greaves",
+          "manaCost": "{2}",
+          "typeLine": "Artifact — Equipment",
+          "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+          "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "3dc364f3-3094-4660-80ca-9418588c7fde",
+        "cardName": "Mithril Coat",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Mithril Coat",
+          "manaCost": "{3}",
+          "typeLine": "Legendary Artifact — Equipment",
+          "oracleText": "Flash\nIndestructible\nWhen Mithril Coat enters, attach it to target legendary creature you control.\nEquipped creature has indestructible.\nEquip {3}",
+          "image": "https://api.scryfall.com/cards/named?exact=Mithril%20Coat&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2694.22,
+    "end": 2724.22,
+    "cardId": "f6479f7e-01f4-49f1-a444-04bf38934f6b",
+    "cardName": "Marneus Calgar",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Marneus Calgar",
+      "manaCost": "{2}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Astartes Warrior",
+      "oracleText": "Double strike\nMaster Tactician — Whenever one or more tokens you control enter, draw a card.\nChapter Master — {6}: Create two 2/2 white Astartes Warrior creature tokens with vigilance.",
+      "image": "https://api.scryfall.com/cards/named?exact=Marneus%20Calgar&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2696.94,
+    "end": 2726.94,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2699.38,
+    "end": 2729.38,
+    "cardId": "f6479f7e-01f4-49f1-a444-04bf38934f6b",
+    "cardName": "Marneus Calgar",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Marneus Calgar",
+      "manaCost": "{2}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Astartes Warrior",
+      "oracleText": "Double strike\nMaster Tactician — Whenever one or more tokens you control enter, draw a card.\nChapter Master — {6}: Create two 2/2 white Astartes Warrior creature tokens with vigilance.",
+      "image": "https://api.scryfall.com/cards/named?exact=Marneus%20Calgar&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2703.96,
+    "end": 2733.96,
+    "cardId": "f6479f7e-01f4-49f1-a444-04bf38934f6b",
+    "cardName": "Marneus Calgar",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Marneus Calgar",
+      "manaCost": "{2}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Astartes Warrior",
+      "oracleText": "Double strike\nMaster Tactician — Whenever one or more tokens you control enter, draw a card.\nChapter Master — {6}: Create two 2/2 white Astartes Warrior creature tokens with vigilance.",
+      "image": "https://api.scryfall.com/cards/named?exact=Marneus%20Calgar&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2716.78,
+    "end": 2746.78,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2728.34,
+    "end": 2758.34,
+    "cardId": "dc600c06-8239-409e-b53d-20f813a3f5e7",
+    "cardName": "Grand Crescendo",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Grand Crescendo",
+      "manaCost": "{X}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Create X 1/1 green and white Citizen creature tokens. Creatures you control gain indestructible until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Grand%20Crescendo&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2729.7,
+    "end": 2759.7,
+    "cardId": "4e183439-17d2-47ff-9d99-5e22821d91e3",
+    "cardName": "Flawless Maneuver",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Flawless Maneuver",
+      "manaCost": "{2}{W}",
+      "typeLine": "Instant",
+      "oracleText": "If you control a commander, you may cast this spell without paying its mana cost.\nCreatures you control gain indestructible until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Flawless%20Maneuver&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2732.18,
+    "end": 2762.18,
+    "cardId": "42bb7ea9-f6e4-4551-8d93-3b1eae84b865",
+    "cardName": "Clever Concealment",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Clever Concealment",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nAny number of target nonland permanents you control phase out. (Treat them and anything attached to them as though they don't exist until your next turn.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Clever%20Concealment&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2738.9,
+    "end": 2768.9,
+    "cardId": "870e199e-1d54-44ec-8e24-f24af93ae9c5",
+    "cardName": "Malakir Bloodwitch",
+    "confidence": 0.893,
+    "needsReview": true,
+    "card": {
+      "name": "Malakir Bloodwitch",
+      "manaCost": "{3}{B}{B}",
+      "typeLine": "Creature — Vampire Shaman",
+      "oracleText": "Flying, protection from white\nWhen this creature enters, each opponent loses life equal to the number of Vampires you control. You gain life equal to the life lost this way.",
+      "image": "https://api.scryfall.com/cards/named?exact=Malakir%20Bloodwitch&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2746.36,
+    "end": 2776.36,
+    "cardId": "295fe873-ecb5-4d5e-a73c-3af6c478afc5",
+    "cardName": "Perch Protection",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Perch Protection",
+      "manaCost": "{4}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Gift an extra turn (You may promise an opponent a gift as you cast this spell. If you do, they take an extra turn after this one.)\nCreate four 2/2 blue Bird creature tokens with flying. If the gift was promised, all permanents you control phase out, and until your next turn, your life total can't change and you gain protection from everything.\nExile Perch Protection.",
+      "image": "https://api.scryfall.com/cards/named?exact=Perch%20Protection&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2756.16,
+    "end": 2786.16,
+    "cardId": "295fe873-ecb5-4d5e-a73c-3af6c478afc5",
+    "cardName": "Perch Protection",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Perch Protection",
+      "manaCost": "{4}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Gift an extra turn (You may promise an opponent a gift as you cast this spell. If you do, they take an extra turn after this one.)\nCreate four 2/2 blue Bird creature tokens with flying. If the gift was promised, all permanents you control phase out, and until your next turn, your life total can't change and you gain protection from everything.\nExile Perch Protection.",
+      "image": "https://api.scryfall.com/cards/named?exact=Perch%20Protection&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2759.82,
+    "end": 2789.82,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2763.46,
+    "end": 2793.46,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2768.42,
+    "end": 2798.42,
+    "cardId": "ddbe0d17-5cac-417c-afc0-e4aebae83205",
+    "cardName": "Restoration Magic",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Restoration Magic",
+      "manaCost": "{W}",
+      "typeLine": "Instant",
+      "oracleText": "Tiered (Choose one additional cost.)\n• Cure — {0} — Target permanent gains hexproof and indestructible until end of turn.\n• Cura — {1} — Target permanent gains hexproof and indestructible until end of turn. You gain 3 life.\n• Curaga — {3}{W} — Permanents you control gain hexproof and indestructible until end of turn. You gain 6 life.",
+      "image": "https://api.scryfall.com/cards/named?exact=Restoration%20Magic&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2774.4,
+    "end": 2804.4,
+    "cardId": "870e199e-1d54-44ec-8e24-f24af93ae9c5",
+    "cardName": "Malakir Bloodwitch",
+    "confidence": 0.893,
+    "needsReview": true,
+    "card": {
+      "name": "Malakir Bloodwitch",
+      "manaCost": "{3}{B}{B}",
+      "typeLine": "Creature — Vampire Shaman",
+      "oracleText": "Flying, protection from white\nWhen this creature enters, each opponent loses life equal to the number of Vampires you control. You gain life equal to the life lost this way.",
+      "image": "https://api.scryfall.com/cards/named?exact=Malakir%20Bloodwitch&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2783.24,
+    "end": 2813.24,
+    "cardId": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "cardName": "Lightning Greaves",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Lightning Greaves",
+      "manaCost": "{2}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+      "image": "https://api.scryfall.com/cards/named?exact=Lightning%20Greaves&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2787.54,
+    "end": 2817.54,
+    "cardId": "f6479f7e-01f4-49f1-a444-04bf38934f6b",
+    "cardName": "Marneus Calgar",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Marneus Calgar",
+      "manaCost": "{2}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Astartes Warrior",
+      "oracleText": "Double strike\nMaster Tactician — Whenever one or more tokens you control enter, draw a card.\nChapter Master — {6}: Create two 2/2 white Astartes Warrior creature tokens with vigilance.",
+      "image": "https://api.scryfall.com/cards/named?exact=Marneus%20Calgar&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2806.44,
+    "end": 2836.44,
+    "cardId": "406f1982-5d0c-4dba-9010-28b1c6a3602c",
+    "cardName": "Dora Milaje Elite",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Dora Milaje Elite",
+      "manaCost": "{1}{W}",
+      "typeLine": "Creature — Human Warrior",
+      "oracleText": "First strike\nWhen this creature enters, if an opponent controls more lands than you, create a tapped Vibranium token. (It's an artifact with indestructible and \"{T}: Add {C}. This mana can't be spent to cast a nonartifact spell.\")\nSacrifice this creature: Legendary permanents you control gain indestructible until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dora%20Milaje%20Elite&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2808.62,
+    "end": 2838.62,
+    "cardId": "406f1982-5d0c-4dba-9010-28b1c6a3602c",
+    "cardName": "Dora Milaje Elite",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Dora Milaje Elite",
+      "manaCost": "{1}{W}",
+      "typeLine": "Creature — Human Warrior",
+      "oracleText": "First strike\nWhen this creature enters, if an opponent controls more lands than you, create a tapped Vibranium token. (It's an artifact with indestructible and \"{T}: Add {C}. This mana can't be spent to cast a nonartifact spell.\")\nSacrifice this creature: Legendary permanents you control gain indestructible until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Dora%20Milaje%20Elite&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3106.74,
+    "end": 3136.74,
+    "cardId": "38a12bd7-4394-44a8-91a0-6a4ff7fa4f71",
+    "cardName": "Maze of Ith",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Maze of Ith",
+      "typeLine": "Land",
+      "oracleText": "{T}: Untap target attacking creature. Prevent all combat damage that would be dealt to and dealt by that creature this turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Maze%20of%20Ith&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3110.92,
+    "end": 3140.92,
+    "cardId": "38a12bd7-4394-44a8-91a0-6a4ff7fa4f71",
+    "cardName": "Maze of Ith",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Maze of Ith",
+      "typeLine": "Land",
+      "oracleText": "{T}: Untap target attacking creature. Prevent all combat damage that would be dealt to and dealt by that creature this turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Maze%20of%20Ith&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3200.62,
+    "end": 3230.62,
+    "cardId": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+    "cardName": "Rhystic Study",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Rhystic Study",
+      "manaCost": "{2}{U}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Rhystic%20Study&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3202.14,
+    "end": 3232.14,
+    "cardId": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+    "cardName": "Rhystic Study",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Rhystic Study",
+      "manaCost": "{2}{U}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Rhystic%20Study&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3398.46,
+    "end": 3428.46,
+    "cardId": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+    "cardName": "Rhystic Study",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Rhystic Study",
+      "manaCost": "{2}{U}",
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Rhystic%20Study&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3407.7,
+    "end": 3437.7,
+    "cardId": "8a52f3c0-2552-4425-b2e3-5496eb2232a7",
+    "cardName": "Mystic Remora",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Mystic Remora",
+      "manaCost": "{U}",
+      "typeLine": "Enchantment",
+      "oracleText": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Mystic%20Remora&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "8a52f3c0-2552-4425-b2e3-5496eb2232a7",
+        "cardName": "Mystic Remora",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mystic Remora",
+          "manaCost": "{U}",
+          "typeLine": "Enchantment",
+          "oracleText": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.",
+          "image": "https://api.scryfall.com/cards/named?exact=Mystic%20Remora&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+        "cardName": "Rhystic Study",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Rhystic Study",
+          "manaCost": "{2}{U}",
+          "typeLine": "Enchantment",
+          "oracleText": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+          "image": "https://api.scryfall.com/cards/named?exact=Rhystic%20Study&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3504.2,
+    "end": 3534.2,
+    "cardId": "30377bd5-99ab-4888-9ea7-e5a069b527e8",
+    "cardName": "Return the Favor",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Return the Favor",
+      "manaCost": "{R}{R}",
+      "typeLine": "Instant",
+      "oracleText": "Spree (Choose one or more additional costs.)\n+ {1} — Copy target instant spell, sorcery spell, activated ability, or triggered ability. You may choose new targets for the copy.\n+ {1} — Change the target of target spell or ability with a single target.",
+      "image": "https://api.scryfall.com/cards/named?exact=Return%20the%20Favor&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3523.34,
+    "end": 3553.34,
+    "cardId": "2c49d24a-98a4-43c2-bb59-1ef13d4214c2",
+    "cardName": "Untimely Malfunction",
+    "confidence": 0.94,
+    "needsReview": false,
+    "card": {
+      "name": "Untimely Malfunction",
+      "manaCost": "{1}{R}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one —\n• Destroy target artifact.\n• Change the target of target spell or ability with a single target.\n• One or two target creatures can't block this turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Untimely%20Malfunction&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3529.92,
+    "end": 3559.92,
+    "cardId": "2c49d24a-98a4-43c2-bb59-1ef13d4214c2",
+    "cardName": "Untimely Malfunction",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Untimely Malfunction",
+      "manaCost": "{1}{R}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one —\n• Destroy target artifact.\n• Change the target of target spell or ability with a single target.\n• One or two target creatures can't block this turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Untimely%20Malfunction&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3543.24,
+    "end": 3573.24,
+    "cardId": "30377bd5-99ab-4888-9ea7-e5a069b527e8",
+    "cardName": "Return the Favor",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Return the Favor",
+      "manaCost": "{R}{R}",
+      "typeLine": "Instant",
+      "oracleText": "Spree (Choose one or more additional costs.)\n+ {1} — Copy target instant spell, sorcery spell, activated ability, or triggered ability. You may choose new targets for the copy.\n+ {1} — Change the target of target spell or ability with a single target.",
+      "image": "https://api.scryfall.com/cards/named?exact=Return%20the%20Favor&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3554,
+    "end": 3584,
+    "cardId": "30377bd5-99ab-4888-9ea7-e5a069b527e8",
+    "cardName": "Return the Favor",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Return the Favor",
+      "manaCost": "{R}{R}",
+      "typeLine": "Instant",
+      "oracleText": "Spree (Choose one or more additional costs.)\n+ {1} — Copy target instant spell, sorcery spell, activated ability, or triggered ability. You may choose new targets for the copy.\n+ {1} — Change the target of target spell or ability with a single target.",
+      "image": "https://api.scryfall.com/cards/named?exact=Return%20the%20Favor&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3569.38,
+    "end": 3599.38,
+    "cardId": "2c49d24a-98a4-43c2-bb59-1ef13d4214c2",
+    "cardName": "Untimely Malfunction",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Untimely Malfunction",
+      "manaCost": "{1}{R}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one —\n• Destroy target artifact.\n• Change the target of target spell or ability with a single target.\n• One or two target creatures can't block this turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Untimely%20Malfunction&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3625.36,
+    "end": 3655.36,
+    "cardId": "d75b9c82-1b49-4c3e-a1b5-aeef57d6644b",
+    "cardName": "Cyclonic Rift",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Cyclonic Rift",
+      "manaCost": "{1}{U}",
+      "typeLine": "Instant",
+      "oracleText": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+      "image": "https://api.scryfall.com/cards/named?exact=Cyclonic%20Rift&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "d75b9c82-1b49-4c3e-a1b5-aeef57d6644b",
+        "cardName": "Cyclonic Rift",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Cyclonic Rift",
+          "manaCost": "{1}{U}",
+          "typeLine": "Instant",
+          "oracleText": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+          "image": "https://api.scryfall.com/cards/named?exact=Cyclonic%20Rift&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "7e7ec3d6-a84f-4cc3-93f4-4d181d41e126",
+        "cardName": "Final Showdown",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Final Showdown",
+          "manaCost": "{W}",
+          "typeLine": "Instant",
+          "oracleText": "Spree (Choose one or more additional costs.)\n+ {1} — All creatures lose all abilities until end of turn.\n+ {1} — Choose a creature you control. It gains indestructible until end of turn.\n+ {3}{W}{W} — Destroy all creatures.",
+          "image": "https://api.scryfall.com/cards/named?exact=Final%20Showdown&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3672,
+    "end": 3702,
+    "cardId": "41e2790d-49f5-4e98-b8d9-04179f47f13a",
+    "cardName": "Edgar Markov",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Edgar Markov",
+      "manaCost": "{3}{R}{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Knight",
+      "oracleText": "Eminence — Whenever you cast another Vampire spell, if Edgar is in the command zone or on the battlefield, create a 1/1 black Vampire creature token.\nFirst strike, haste\nWhenever Edgar attacks, put a +1/+1 counter on each Vampire you control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Edgar%20Markov&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3684.42,
+    "end": 3714.42,
+    "cardId": "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+    "cardName": "Settle the Wreckage",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Settle the Wreckage",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Exile all attacking creatures target player controls. That player may search their library for that many basic land cards, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Settle%20the%20Wreckage&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3692.28,
+    "end": 3722.28,
+    "cardId": "7c779721-cd1b-4696-9ae9-68ccc284ed2a",
+    "cardName": "Aetherize",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Aetherize",
+      "manaCost": "{3}{U}",
+      "typeLine": "Instant",
+      "oracleText": "Return all attacking creatures to their owner's hand.",
+      "image": "https://api.scryfall.com/cards/named?exact=Aetherize&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3694.62,
+    "end": 3724.62,
+    "cardId": "7c779721-cd1b-4696-9ae9-68ccc284ed2a",
+    "cardName": "Aetherize",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Aetherize",
+      "manaCost": "{3}{U}",
+      "typeLine": "Instant",
+      "oracleText": "Return all attacking creatures to their owner's hand.",
+      "image": "https://api.scryfall.com/cards/named?exact=Aetherize&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3714.9,
+    "end": 3744.9,
+    "cardId": "da93264e-4e04-401a-9809-e4e1056cf604",
+    "cardName": "Inkshield",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Inkshield",
+      "manaCost": "{3}{W}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.",
+      "image": "https://api.scryfall.com/cards/named?exact=Inkshield&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3720.08,
+    "end": 3750.08,
+    "cardId": "da93264e-4e04-401a-9809-e4e1056cf604",
+    "cardName": "Inkshield",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Inkshield",
+      "manaCost": "{3}{W}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.",
+      "image": "https://api.scryfall.com/cards/named?exact=Inkshield&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3724.8,
+    "end": 3754.8,
+    "cardId": "da93264e-4e04-401a-9809-e4e1056cf604",
+    "cardName": "Inkshield",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Inkshield",
+      "manaCost": "{3}{W}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.",
+      "image": "https://api.scryfall.com/cards/named?exact=Inkshield&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3728.76,
+    "end": 3758.76,
+    "cardId": "da93264e-4e04-401a-9809-e4e1056cf604",
+    "cardName": "Inkshield",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Inkshield",
+      "manaCost": "{3}{W}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.",
+      "image": "https://api.scryfall.com/cards/named?exact=Inkshield&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3750.58,
+    "end": 3780.58,
+    "cardId": "75af4154-d873-45d0-9ff2-c977169012a3",
+    "cardName": "Collective Override",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Collective Override",
+      "manaCost": "{2}{W}{U}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Create a 1/1 colorless Borg artifact creature token for each attacking creature.\n• Draw a card for each attacking creature.",
+      "image": "https://api.scryfall.com/cards/named?exact=Collective%20Override&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3751.8,
+    "end": 3781.8,
+    "cardId": "da93264e-4e04-401a-9809-e4e1056cf604",
+    "cardName": "Inkshield",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Inkshield",
+      "manaCost": "{3}{W}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.",
+      "image": "https://api.scryfall.com/cards/named?exact=Inkshield&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3775.38,
+    "end": 3805.38,
+    "cardId": "c97957a2-8310-4cff-8aad-871b7901d124",
+    "cardName": "Caretaker's Talent",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Caretaker's Talent",
+      "manaCost": "{2}{W}",
+      "typeLine": "Enchantment — Class",
+      "oracleText": "(Gain the next level as a sorcery to add its ability.)\nWhenever one or more tokens you control enter, draw a card. This ability triggers only once each turn.\n{W}: Level 2\nWhen this Class becomes level 2, create a token that's a copy of target token you control.\n{3}{W}: Level 3\nCreature tokens you control get +2/+2.",
+      "image": "https://api.scryfall.com/cards/named?exact=Caretaker's%20Talent&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3776.5,
+    "end": 3806.5,
+    "cardId": "c97957a2-8310-4cff-8aad-871b7901d124",
+    "cardName": "Caretaker's Talent",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Caretaker's Talent",
+      "manaCost": "{2}{W}",
+      "typeLine": "Enchantment — Class",
+      "oracleText": "(Gain the next level as a sorcery to add its ability.)\nWhenever one or more tokens you control enter, draw a card. This ability triggers only once each turn.\n{W}: Level 2\nWhen this Class becomes level 2, create a token that's a copy of target token you control.\n{3}{W}: Level 3\nCreature tokens you control get +2/+2.",
+      "image": "https://api.scryfall.com/cards/named?exact=Caretaker's%20Talent&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3784,
+    "end": 3814,
+    "cardId": "da93264e-4e04-401a-9809-e4e1056cf604",
+    "cardName": "Inkshield",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Inkshield",
+      "manaCost": "{3}{W}{B}",
+      "typeLine": "Instant",
+      "oracleText": "Prevent all combat damage that would be dealt to you this turn. For each 1 damage prevented this way, create a 2/1 white and black Inkling creature token with flying.",
+      "image": "https://api.scryfall.com/cards/named?exact=Inkshield&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3790.58,
+    "end": 3820.58,
+    "cardId": "75af4154-d873-45d0-9ff2-c977169012a3",
+    "cardName": "Collective Override",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Collective Override",
+      "manaCost": "{2}{W}{U}",
+      "typeLine": "Instant",
+      "oracleText": "Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Create a 1/1 colorless Borg artifact creature token for each attacking creature.\n• Draw a card for each attacking creature.",
+      "image": "https://api.scryfall.com/cards/named?exact=Collective%20Override&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3820.58,
+    "end": 3850.58,
+    "cardId": "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+    "cardName": "Settle the Wreckage",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Settle the Wreckage",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Exile all attacking creatures target player controls. That player may search their library for that many basic land cards, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Settle%20the%20Wreckage&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3832.62,
+    "end": 3862.62,
+    "cardId": "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+    "cardName": "Adeline, Resplendent Cathar",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Adeline, Resplendent Cathar",
+      "manaCost": "{1}{W}{W}",
+      "typeLine": "Legendary Creature — Human Knight",
+      "oracleText": "Vigilance\nAdeline's power is equal to the number of creatures you control.\nWhenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Adeline%2C%20Resplendent%20Cathar&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3836.32,
+    "end": 3866.32,
+    "cardId": "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+    "cardName": "Settle the Wreckage",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Settle the Wreckage",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Instant",
+      "oracleText": "Exile all attacking creatures target player controls. That player may search their library for that many basic land cards, put those cards onto the battlefield tapped, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Settle%20the%20Wreckage&format=image&version=normal"
+    }
+  }
+]

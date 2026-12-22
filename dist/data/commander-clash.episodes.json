@@ -1,5 +1,17 @@
 [
   {
+    "id": "instant-speed-in-commander",
+    "title": "Instant Speed in Commander",
+    "published": "2026-12-22T16:00:04.000Z",
+    "duration": 3871,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/fc6a2bfe-51ab-4a63-8233-b483535d56f3/Commander_Clash_Podcast_282_Instant Speed in Commander.mp3",
+    "episodeUrl": "https://www.mtggoldfish.com",
+    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "processed": true,
+    "source": "MTGGoldfish Commander Clash Podcast RSS",
+    "cueSheet": "./data/instant-speed-in-commander.cues.json"
+  },
+  {
     "id": "we-react-to-griselbrand-and-sylvan-primordial-unbannings",
     "title": "We React to Griselbrand and Sylvan Primordial Unbannings",
     "published": "2026-12-15T06:24:00.000Z",
@@ -7,9 +19,9 @@
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/062902e5-8163-4031-9bce-eebd65230827/Commander_Clash_Podcast_282_Commander Banned and Restricted Update December 2026.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "cueSheet": "./data/we-react-to-griselbrand-and-sylvan-primordial-unbannings.cues.json",
     "processed": true,
-    "source": "MTGGoldfish Commander Clash Podcast RSS",
-    "cueSheet": "./data/we-react-to-griselbrand-and-sylvan-primordial-unbannings.cues.json"
+    "source": "MTGGoldfish Commander Clash Podcast RSS"
   },
   {
     "id": "we-rank-popular-commanders-by-how-much-it-sucks-to-play-against-them",
@@ -19,9 +31,9 @@
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/d06a4b0d-1d6c-4baf-8540-564ed5e092ab/Commander_Clash_Podcast_281_Popular_Commanders.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
+    "cueSheet": "./data/we-rank-popular-commanders-by-how-much-it-sucks-to-play-against-them.cues.json",
     "processed": true,
-    "source": "MTGGoldfish Commander Clash Podcast RSS",
-    "cueSheet": "./data/we-rank-popular-commanders-by-how-much-it-sucks-to-play-against-them.cues.json"
+    "source": "MTGGoldfish Commander Clash Podcast RSS"
   },
   {
     "id": "every-universes-beyond-set",
@@ -219,17 +231,6 @@
     "published": "2026-08-11T15:00:12.000Z",
     "duration": 4048,
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/c7d8b717-84bb-4a43-b50b-a4b9e31ef72c/commander_clash_podcast_264_so_powerful.mp3",
-    "episodeUrl": "https://www.mtggoldfish.com",
-    "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
-    "processed": false,
-    "source": "MTGGoldfish Commander Clash Podcast RSS"
-  },
-  {
-    "id": "the-hobbit-cards-you-need-for-commander",
-    "title": "The Hobbit Cards You Need for Commander",
-    "published": "2026-08-04T15:00:11.000Z",
-    "duration": 5270,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast-commander-clash.mtggoldfish.com/ad70bf64-1c03-493a-b18f-6bfdcd1b0edf/commander_clash_podcast_263_the_hobbit.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/418c349b-db06-4058-bfc7-206763ad9186/commander%20clash%20podcast%20logo.png",
     "processed": false,

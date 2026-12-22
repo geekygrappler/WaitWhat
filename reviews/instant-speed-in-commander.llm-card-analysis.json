@@ -1,0 +1,1370 @@
+{
+  "model": "gpt-6-astra",
+  "title": "Instant Speed in Commander",
+  "chunks": 3,
+  "mentions": [
+    {
+      "canonicalName": "High Fae Trickster",
+      "spokenText": "high fate trickster",
+      "role": "incidental",
+      "startSeconds": 259.9,
+      "evidence": "high fate trickster that gives everything instant speed",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fell",
+      "spokenText": "fell",
+      "role": "incidental",
+      "startSeconds": 345.08,
+      "evidence": "when they spoiled fell ... two mana kill something",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kalitas, Traitor of Ghet",
+      "spokenText": "Kalidus",
+      "role": "incidental",
+      "startSeconds": 457.26,
+      "evidence": "Tomer plays something like Kalidus",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kalitas, Traitor of Ghet",
+      "spokenText": "Kalidus",
+      "role": "incidental",
+      "startSeconds": 465.56,
+      "evidence": "benefit off of Tomer's like Kalidus trigger",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kalitas, Traitor of Ghet",
+      "spokenText": "kill it is",
+      "role": "incidental",
+      "startSeconds": 509.12,
+      "evidence": "Krim was alluding to ... the kill it is",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teferi, Time Raveler",
+      "spokenText": "Teferi",
+      "role": "incidental",
+      "startSeconds": 577.76,
+      "evidence": "somebody has a Teferi and Instant Speed is shut off",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Farewell",
+      "spokenText": "farewell",
+      "role": "incidental",
+      "startSeconds": 683.76,
+      "evidence": "sorceries outside of like farewell",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lich's Relic",
+      "spokenText": "Lich's Relic",
+      "role": "incidental",
+      "startSeconds": 699.82,
+      "evidence": "from Reality Fracture, Lich's Relic",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lich's Relic",
+      "spokenText": "Lich's Relic",
+      "role": "incidental",
+      "startSeconds": 722.2,
+      "evidence": "more interested in the Lich's Relic over ... another instant speed removal spell",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Soul Shatter",
+      "spokenText": "soul shatter",
+      "role": "incidental",
+      "startSeconds": 733.4,
+      "evidence": "competing for like a soul shatter",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Swords to Plowshares",
+      "spokenText": "swords",
+      "role": "incidental",
+      "startSeconds": 781.4,
+      "evidence": "a single swords in a deck where everything else is sorcery speed",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sheoldred, the Apocalypse",
+      "spokenText": "shield red",
+      "role": "incidental",
+      "startSeconds": 873.18,
+      "evidence": "a shield red ... I need to remove it or I die",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "lightning greaves",
+      "role": "incidental",
+      "startSeconds": 946.42,
+      "evidence": "go to equip a lightning greaves",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Orcish Bowmasters",
+      "spokenText": "Ballmasters",
+      "role": "incidental",
+      "startSeconds": 1022.78,
+      "evidence": "Ballmasters ... there's clearly better times to cast it",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Faithless Looting",
+      "spokenText": "Faithless Looting",
+      "role": "incidental",
+      "startSeconds": 1039.58,
+      "evidence": "if you hit a Faithless Looting ... with this",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dimir Charm",
+      "spokenText": "Dimir charm",
+      "role": "incidental",
+      "startSeconds": 1093.72,
+      "evidence": "Oh, Dimir charm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Esper Charm",
+      "spokenText": "Esper charm",
+      "role": "incidental",
+      "startSeconds": 1097.18,
+      "evidence": "It's Esper charm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Esper Charm",
+      "spokenText": "Esper charm",
+      "role": "incidental",
+      "startSeconds": 1100.2,
+      "evidence": "Esper charm has three modes",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Esper Charm",
+      "spokenText": "Esper Charm",
+      "role": "incidental",
+      "startSeconds": 1111.48,
+      "evidence": "then he fired off Esper Charm",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bojuka Bog",
+      "spokenText": "bajuca bogged",
+      "role": "incidental",
+      "startSeconds": 1126.34,
+      "evidence": "And then he bajuca bogged me",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Esper Charm",
+      "spokenText": "esper charmed",
+      "role": "incidental",
+      "startSeconds": 1151.78,
+      "evidence": "I've esper charmed so many people ... with their draw step",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Captain's Maneuver",
+      "spokenText": "Captain Marvel",
+      "role": "incidental",
+      "startSeconds": 1245.36,
+      "evidence": "If I flash in some angel or Captain Marvel",
+      "confidence": 0.8,
+      "modelName": "Captain Marvel",
+      "catalogueConfidence": 0.915
+    },
+    {
+      "canonicalName": "Settle the Wreckage",
+      "spokenText": "Settle the Wreckage",
+      "role": "incidental",
+      "startSeconds": 1255.68,
+      "evidence": "swinging into Settle the Wreckage",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smirking Spelljacker",
+      "spokenText": "smirking",
+      "role": "incidental",
+      "startSeconds": 1288.9,
+      "evidence": "that's why I love smirking",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smirking Spelljacker",
+      "spokenText": "smirking spelljacker",
+      "role": "incidental",
+      "startSeconds": 1291.82,
+      "evidence": "This is not a smirking spelljacker video",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Enduring Curiosity",
+      "spokenText": "Enduring Curiosity",
+      "role": "incidental",
+      "startSeconds": 1373.1,
+      "evidence": "like an Enduring Curiosity",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hullbreaker Horror",
+      "spokenText": "Hallbreaker Horror",
+      "role": "incidental",
+      "startSeconds": 1378.9,
+      "evidence": "Hallbreaker Horror",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Hullbreaker Horror",
+      "spokenText": "Hallbreaker Horror",
+      "role": "incidental",
+      "startSeconds": 1380.32,
+      "evidence": "Hallbreaker Horror",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Leyline of Anticipation",
+      "spokenText": "Ley Line of Anticipations",
+      "role": "incidental",
+      "startSeconds": 1390.76,
+      "evidence": "a lot of Ley Line of Anticipations",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vedalken Orrery",
+      "spokenText": "Vidal Canories",
+      "role": "incidental",
+      "startSeconds": 1393.24,
+      "evidence": "and Vidal Canories",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ghostly Prison",
+      "spokenText": "ghost in prison",
+      "role": "incidental",
+      "startSeconds": 1395.36,
+      "evidence": "like a ghost in prison",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vedalken Orrery",
+      "spokenText": "the dog and worry",
+      "role": "incidental",
+      "startSeconds": 1400.28,
+      "evidence": "how the dog and worry was the best thing ever",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "High Fae Trickster",
+      "spokenText": "High Faith Trickster",
+      "role": "incidental",
+      "startSeconds": 1411.08,
+      "evidence": "High Faith Trickster",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "High Fae Trickster",
+      "spokenText": "High Faith Trickster",
+      "role": "incidental",
+      "startSeconds": 1416.48,
+      "evidence": "High Faith Trickster ... I'm going to usually make space for this card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vedalken Orrery",
+      "spokenText": "Vidalcan Orrery",
+      "role": "incidental",
+      "startSeconds": 1431.06,
+      "evidence": "a Vidalcan Orrery ... it's sorcerer speed",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "High Fae Trickster",
+      "spokenText": "High Fatrix",
+      "role": "incidental",
+      "startSeconds": 1442.06,
+      "evidence": "I really like High Fatrix through a whole bunch",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Captain's Maneuver",
+      "spokenText": "Captain Marvel",
+      "role": "incidental",
+      "startSeconds": 1464.76,
+      "evidence": "you have Captain Marvel",
+      "confidence": 0.8,
+      "modelName": "Captain Marvel",
+      "catalogueConfidence": 0.915
+    },
+    {
+      "canonicalName": "Slitherwisp",
+      "spokenText": "Slitherwisp",
+      "role": "incidental",
+      "startSeconds": 1469.24,
+      "evidence": "like obviously you have Slitherwisp",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Chromium, the Mutable",
+      "spokenText": "Chromium",
+      "role": "incidental",
+      "startSeconds": 1472.56,
+      "evidence": "Chromium if you've got Esper",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Slitherwisp",
+      "spokenText": "Slitherwisp",
+      "role": "incidental",
+      "startSeconds": 1482.84,
+      "evidence": "Slitherwisp isn't this blue black black thing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Endurance",
+      "spokenText": "Endurance",
+      "role": "incidental",
+      "startSeconds": 1512.6,
+      "evidence": "Endurance is just really, really good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bojuka Bog",
+      "spokenText": "bajookabog",
+      "role": "incidental",
+      "startSeconds": 1548.68,
+      "evidence": "bajookabog somebody early who's like a graveyard deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bojuka Bog",
+      "spokenText": "bajookabog",
+      "role": "incidental",
+      "startSeconds": 1562.5,
+      "evidence": "even though i'll still run bajookabog",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bojuka Bog",
+      "spokenText": "bajookabog",
+      "role": "incidental",
+      "startSeconds": 1568.96,
+      "evidence": "still running bajookabog in my blacklist",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ghost Vacuum",
+      "spokenText": "ghost vacuum",
+      "role": "incidental",
+      "startSeconds": 1587.34,
+      "evidence": "A ghost vacuum?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ghost Vacuum",
+      "spokenText": "ghost vacuum",
+      "role": "incidental",
+      "startSeconds": 1589.68,
+      "evidence": "I like a ghost vacuum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ghost Vacuum",
+      "spokenText": "ghost vacuum",
+      "role": "incidental",
+      "startSeconds": 1592,
+      "evidence": "Dude, ghost vacuum and the ooze",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Scavenging Ooze",
+      "spokenText": "the ooze",
+      "role": "incidental",
+      "startSeconds": 1592,
+      "evidence": "ghost vacuum and the ooze",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Scavenging Ooze",
+      "spokenText": "the ooze",
+      "role": "incidental",
+      "startSeconds": 1597.62,
+      "evidence": "I am loving the ooze",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ghost Vacuum",
+      "spokenText": "ghost vacuum",
+      "role": "incidental",
+      "startSeconds": 1599.6,
+      "evidence": "And ghost vacuum",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Abstergo Entertainment",
+      "spokenText": "abstergo entertainment",
+      "role": "incidental",
+      "startSeconds": 1610.88,
+      "evidence": "on abstergo entertainment",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Otawara, Soaring City",
+      "spokenText": "otavara",
+      "role": "incidental",
+      "startSeconds": 1661.1,
+      "evidence": "channel lands like otavara",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Talon Gates of Madara",
+      "spokenText": "talon gates",
+      "role": "incidental",
+      "startSeconds": 1666.48,
+      "evidence": "like talon gates ... for four mana you interact with something",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Biomechan Engineer",
+      "spokenText": "biomechan engineer",
+      "role": "incidental",
+      "startSeconds": 1681.02,
+      "evidence": "a lander token from like biomechan engineer",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rampant Growth",
+      "spokenText": "rampant growth",
+      "role": "incidental",
+      "startSeconds": 1685.78,
+      "evidence": "it's an instant speed rampant growth",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vision, Synthezoid Avenger",
+      "spokenText": "the vision",
+      "role": "incidental",
+      "startSeconds": 1922.34,
+      "evidence": "cards like the vision that rewards me",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "Caretaker's talents",
+      "role": "incidental",
+      "startSeconds": 1955.54,
+      "evidence": "trigger Caretaker's talents on the opponent's turn",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkshield",
+      "spokenText": "ink shield",
+      "role": "incidental",
+      "startSeconds": 2008.98,
+      "evidence": "ink shield might be the best example",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Enduring Curiosity",
+      "spokenText": "Enduring Curiosity",
+      "role": "incidental",
+      "startSeconds": 2075.12,
+      "evidence": "connect and draw off like Enduring Curiosity",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkshield",
+      "spokenText": "ink shield",
+      "role": "incidental",
+      "startSeconds": 2104.78,
+      "evidence": "let's say I hold up ink shield",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "incidental",
+      "startSeconds": 2156.32,
+      "evidence": "somebody's playing Edgar Markov",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar",
+      "role": "incidental",
+      "startSeconds": 2176.46,
+      "evidence": "like an Edgar deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Clever Concealment",
+      "spokenText": "clever concealment",
+      "role": "incidental",
+      "startSeconds": 2205.54,
+      "evidence": "clever concealment up so they can phase out",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dawn's Truce",
+      "spokenText": "Dawn's Shrews",
+      "role": "incidental",
+      "startSeconds": 2211.42,
+      "evidence": "Dawn's Shrews for Indestructible and Hexproof",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Field of the Dead",
+      "spokenText": "Field of the Dead",
+      "role": "incidental",
+      "startSeconds": 2226.72,
+      "evidence": "you get a board like Field of the Dead",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "High Fae Trickster",
+      "spokenText": "high-fade trickster",
+      "role": "incidental",
+      "startSeconds": 2265.8,
+      "evidence": "a high-fade trickster or something",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Archivist of Oghma",
+      "spokenText": "Archivist of Ogma",
+      "role": "incidental",
+      "startSeconds": 2322.18,
+      "evidence": "Archivist of Ogma is whenever an opponent searches their library",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Deep Gnome Terramancer",
+      "spokenText": "Deep Known Terramancer",
+      "role": "incidental",
+      "startSeconds": 2326.54,
+      "evidence": "And Deep Known Terramancer",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Clever Concealment",
+      "spokenText": "clever concealment",
+      "role": "incidental",
+      "startSeconds": 2382.2,
+      "evidence": "it's better if you have clever concealment",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Pantlaza, Sun-Favored",
+      "spokenText": "Penlaza",
+      "role": "incidental",
+      "startSeconds": 2419.44,
+      "evidence": "like, I don't know, Penlaza, like some dinosaur deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "Lightning Greaves",
+      "role": "incidental",
+      "startSeconds": 2476.3,
+      "evidence": "running a card specifically like a Lightning Greaves",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "Lightning Greaves",
+      "role": "incidental",
+      "startSeconds": 2483.32,
+      "evidence": "running Lightning Greaves to protect your creature",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "lightning greaves",
+      "role": "incidental",
+      "startSeconds": 2512.52,
+      "evidence": "gives constant protection, like a lightning greaves",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "lightning greaves",
+      "role": "incidental",
+      "startSeconds": 2548.26,
+      "evidence": "protection piece number five is lightning greaves",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bolt Bend",
+      "spokenText": "bolt bend",
+      "role": "incidental",
+      "startSeconds": 2553.86,
+      "evidence": "Like a bolt bend, I don't know",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "lightning greaves",
+      "role": "incidental",
+      "startSeconds": 2555.66,
+      "evidence": "instead of lightning greaves",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mithril Coat",
+      "spokenText": "mithril coating",
+      "role": "incidental",
+      "startSeconds": 2558.32,
+      "evidence": "I said mithril coating?",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Avacyn, Angel of Hope",
+      "spokenText": "Avacyn",
+      "role": "incidental",
+      "startSeconds": 2601.88,
+      "evidence": "like an Avacyn ... everything's indestructible",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "lightning greaves",
+      "role": "incidental",
+      "startSeconds": 2637.72,
+      "evidence": "situations where you want the lightning greaves",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "greaves",
+      "role": "incidental",
+      "startSeconds": 2651.38,
+      "evidence": "unless you do like greaves",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "griefs",
+      "role": "incidental",
+      "startSeconds": 2667.72,
+      "evidence": "griefs in there ... maybe you should just run both",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mithril Coat",
+      "spokenText": "myth recording",
+      "role": "incidental",
+      "startSeconds": 2673.2,
+      "evidence": "mentioning myth recording is kind of like upgrading",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "griefs",
+      "role": "incidental",
+      "startSeconds": 2678.48,
+      "evidence": "i'd play griefs and not myth recording",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mithril Coat",
+      "spokenText": "myth recording",
+      "role": "incidental",
+      "startSeconds": 2678.48,
+      "evidence": "i'd play griefs and not myth recording",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Marneus Calgar",
+      "spokenText": "Marnius Calgar",
+      "role": "incidental",
+      "startSeconds": 2694.22,
+      "evidence": "Marnius Calgar, how do you protect",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "Grease",
+      "role": "incidental",
+      "startSeconds": 2696.94,
+      "evidence": "That's the deck where I play the Grease",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Marneus Calgar",
+      "spokenText": "Marnius Calgar",
+      "role": "incidental",
+      "startSeconds": 2699.38,
+      "evidence": "Marnius Calgar is like whatever you make a token",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Marneus Calgar",
+      "spokenText": "Marnius Calgar",
+      "role": "incidental",
+      "startSeconds": 2703.96,
+      "evidence": "How do you protect Marnius Calgar?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "Lightning Greaves",
+      "role": "incidental",
+      "startSeconds": 2716.78,
+      "evidence": "I do run Lightning Greaves and for zero equip it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grand Crescendo",
+      "spokenText": "grand crescendo",
+      "role": "incidental",
+      "startSeconds": 2728.34,
+      "evidence": "grand crescendo",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flawless Maneuver",
+      "spokenText": "flawless maneuver",
+      "role": "incidental",
+      "startSeconds": 2729.7,
+      "evidence": "flawless maneuver",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Clever Concealment",
+      "spokenText": "clever concealment",
+      "role": "incidental",
+      "startSeconds": 2732.18,
+      "evidence": "clever concealment",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malakir Bloodwitch",
+      "spokenText": "malachia rebirth",
+      "role": "incidental",
+      "startSeconds": 2738.9,
+      "evidence": "also malachia rebirth",
+      "confidence": 0.99,
+      "modelName": "Malakir Rebirth",
+      "catalogueConfidence": 0.893
+    },
+    {
+      "canonicalName": "Perch Protection",
+      "spokenText": "perch protection",
+      "role": "incidental",
+      "startSeconds": 2746.36,
+      "evidence": "I really like perch protection",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Perch Protection",
+      "spokenText": "purge protection",
+      "role": "incidental",
+      "startSeconds": 2756.16,
+      "evidence": "six mana open for the purge protection",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "Greaves",
+      "role": "incidental",
+      "startSeconds": 2759.82,
+      "evidence": "Wait, is Greaves even in there, Phil?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "Greaves",
+      "role": "incidental",
+      "startSeconds": 2763.46,
+      "evidence": "Greaves is in there, no",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Restoration Magic",
+      "spokenText": "restoration magic",
+      "role": "incidental",
+      "startSeconds": 2768.42,
+      "evidence": "No targeted protection, so no restoration magic",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Malakir Bloodwitch",
+      "spokenText": "Malachia Rebirth",
+      "role": "incidental",
+      "startSeconds": 2774.4,
+      "evidence": "Malachia Rebirth is actually targeted",
+      "confidence": 0.99,
+      "modelName": "Malakir Rebirth",
+      "catalogueConfidence": 0.893
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "Lightning Grease",
+      "role": "incidental",
+      "startSeconds": 2783.24,
+      "evidence": "Lightning Grease",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Marneus Calgar",
+      "spokenText": "Kalgar",
+      "role": "incidental",
+      "startSeconds": 2787.54,
+      "evidence": "mostly for Kalgar",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dora Milaje Elite",
+      "spokenText": "Dora Milaje Elite",
+      "role": "incidental",
+      "startSeconds": 2806.44,
+      "evidence": "Dora Milaje Elite",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dora Milaje Elite",
+      "spokenText": "Dora Milaje",
+      "role": "incidental",
+      "startSeconds": 2808.62,
+      "evidence": "Dora Milaje",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Maze of Ith",
+      "spokenText": "maze of it",
+      "role": "incidental",
+      "startSeconds": 3106.74,
+      "evidence": "activate a maze of it to stop attack on someone",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Maze of Ith",
+      "spokenText": "maze of it",
+      "role": "incidental",
+      "startSeconds": 3110.92,
+      "evidence": "not the person with the maze of it",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 3200.62,
+      "evidence": "which are triggering Rhystic Study",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 3202.14,
+      "evidence": "As much as I hate Rhystic Study",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 3398.46,
+      "evidence": "we house band Rhystic Study and stuff",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mystic Remora",
+      "spokenText": "Mystic Remora",
+      "role": "incidental",
+      "startSeconds": 3407.7,
+      "evidence": "Rhystic Study, Mystic Remora and all that stuff",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 3407.7,
+      "evidence": "combos and Rhystic Study, Mystic Remora",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Return the Favor",
+      "spokenText": "Return the favor",
+      "role": "incidental",
+      "startSeconds": 3504.2,
+      "evidence": "Return the favor, which is like a spree",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Untimely Malfunction",
+      "spokenText": "unstable something something",
+      "role": "incidental",
+      "startSeconds": 3523.34,
+      "evidence": "unstable something something ... two mana it can redirect or blow up an artifact",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Untimely Malfunction",
+      "spokenText": "untimely",
+      "role": "incidental",
+      "startSeconds": 3529.92,
+      "evidence": "yeah untimely or remove blockers",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Return the Favor",
+      "spokenText": "return the favor",
+      "role": "incidental",
+      "startSeconds": 3543.24,
+      "evidence": "return the favor if somebody cracks a fetch line",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Return the Favor",
+      "spokenText": "return the favor",
+      "role": "incidental",
+      "startSeconds": 3554,
+      "evidence": "i hold them when i return the favor",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Untimely Malfunction",
+      "spokenText": "untimely malfunctions",
+      "role": "incidental",
+      "startSeconds": 3569.38,
+      "evidence": "with like you know untimely malfunctions",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cyclonic Rift",
+      "spokenText": "cyclotic rift",
+      "role": "incidental",
+      "startSeconds": 3625.36,
+      "evidence": "oh my cyclotic rift is crazy",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Final Showdown",
+      "spokenText": "final showdown",
+      "role": "incidental",
+      "startSeconds": 3625.36,
+      "evidence": "i do like um it's the final showdown",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Edgar Markov",
+      "spokenText": "Edgar Markov",
+      "role": "incidental",
+      "startSeconds": 3672,
+      "evidence": "if you're up against an Edgar Markov",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Settle the Wreckage",
+      "spokenText": "Settle the wreckage",
+      "role": "incidental",
+      "startSeconds": 3684.42,
+      "evidence": "Settle the wreckage also, my love, my beloved",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Aetherize",
+      "spokenText": "aetherize",
+      "role": "incidental",
+      "startSeconds": 3692.28,
+      "evidence": "I'm still an aetherize believer too",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Aetherize",
+      "spokenText": "Aetherize",
+      "role": "incidental",
+      "startSeconds": 3694.62,
+      "evidence": "Aetherize is good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkshield",
+      "spokenText": "Ink Shield",
+      "role": "incidental",
+      "startSeconds": 3714.9,
+      "evidence": "Ink Shield, too",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkshield",
+      "spokenText": "Ink Shield",
+      "role": "incidental",
+      "startSeconds": 3720.08,
+      "evidence": "Ink Shield is right",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkshield",
+      "spokenText": "Ink Shield",
+      "role": "incidental",
+      "startSeconds": 3724.8,
+      "evidence": "Ink Shield is amazing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkshield",
+      "spokenText": "Ink Shield",
+      "role": "incidental",
+      "startSeconds": 3728.76,
+      "evidence": "The opportunity of getting Seth with Ink Shield",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Collective Override",
+      "spokenText": "Collective Override",
+      "role": "incidental",
+      "startSeconds": 3750.58,
+      "evidence": "Collective Override",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkshield",
+      "spokenText": "Ink Shield",
+      "role": "incidental",
+      "startSeconds": 3751.8,
+      "evidence": "This one I like more than Ink Shield",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "Caretaker's talent",
+      "role": "incidental",
+      "startSeconds": 3775.38,
+      "evidence": "Triggers Caretaker's talent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "Caretaker's talent",
+      "role": "incidental",
+      "startSeconds": 3776.5,
+      "evidence": "Triggers Caretaker's talent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Inkshield",
+      "spokenText": "Inkshi",
+      "role": "incidental",
+      "startSeconds": 3784,
+      "evidence": "And it's cheaper than Inkshi",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Collective Override",
+      "spokenText": "collective override",
+      "role": "incidental",
+      "startSeconds": 3790.58,
+      "evidence": "you drop down a collective override",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Settle the Wreckage",
+      "spokenText": "Settle the Wreckage",
+      "role": "incidental",
+      "startSeconds": 3820.58,
+      "evidence": "last thing, but like, Settle the Wreckage",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Adeline, Resplendent Cathar",
+      "spokenText": "Adeline",
+      "role": "incidental",
+      "startSeconds": 3832.62,
+      "evidence": "You Adeline, you attack with like three tokens",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Settle the Wreckage",
+      "spokenText": "Settle the Wreckage",
+      "role": "incidental",
+      "startSeconds": 3836.32,
+      "evidence": "and then you Settle the Wreckage",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Abstergo Entertainment",
+    "Adeline, Resplendent Cathar",
+    "Aetherize",
+    "Archivist of Oghma",
+    "Avacyn, Angel of Hope",
+    "Biomechan Engineer",
+    "Bojuka Bog",
+    "Bolt Bend",
+    "Captain's Maneuver",
+    "Caretaker's Talent",
+    "Chromium, the Mutable",
+    "Clever Concealment",
+    "Collective Override",
+    "Cyclonic Rift",
+    "Dawn's Truce",
+    "Deep Gnome Terramancer",
+    "Dimir Charm",
+    "Dora Milaje Elite",
+    "Edgar Markov",
+    "Endurance",
+    "Enduring Curiosity",
+    "Esper Charm",
+    "Faithless Looting",
+    "Farewell",
+    "Fell",
+    "Field of the Dead",
+    "Final Showdown",
+    "Flawless Maneuver",
+    "Ghost Vacuum",
+    "Ghostly Prison",
+    "Grand Crescendo",
+    "High Fae Trickster",
+    "Hullbreaker Horror",
+    "Inkshield",
+    "Kalitas, Traitor of Ghet",
+    "Leyline of Anticipation",
+    "Lich's Relic",
+    "Lightning Greaves",
+    "Malakir Bloodwitch",
+    "Marneus Calgar",
+    "Maze of Ith",
+    "Mithril Coat",
+    "Mystic Remora",
+    "Orcish Bowmasters",
+    "Otawara, Soaring City",
+    "Pantlaza, Sun-Favored",
+    "Perch Protection",
+    "Rampant Growth",
+    "Restoration Magic",
+    "Return the Favor",
+    "Rhystic Study",
+    "Scavenging Ooze",
+    "Settle the Wreckage",
+    "Sheoldred, the Apocalypse",
+    "Slitherwisp",
+    "Smirking Spelljacker",
+    "Soul Shatter",
+    "Swords to Plowshares",
+    "Talon Gates of Madara",
+    "Teferi, Time Raveler",
+    "Untimely Malfunction",
+    "Vedalken Orrery",
+    "Vision, Synthezoid Avenger"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 35616,
+    "correctedMentions": 4,
+    "unresolvedMentions": []
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Abstergo Entertainment",
+      "Adeline, Resplendent Cathar",
+      "Aetherize",
+      "Archivist of Oghma",
+      "Avacyn, Angel of Hope",
+      "Biomechan Engineer",
+      "Bojuka Bog",
+      "Bolt Bend",
+      "Captain's Maneuver",
+      "Caretaker's Talent",
+      "Chromium, the Mutable",
+      "Clever Concealment",
+      "Collective Override",
+      "Cyclonic Rift",
+      "Dawn's Truce",
+      "Deep Gnome Terramancer",
+      "Dimir Charm",
+      "Dora Milaje Elite",
+      "Edgar Markov",
+      "Endurance",
+      "Enduring Curiosity",
+      "Esper Charm",
+      "Faithless Looting",
+      "Farewell",
+      "Fell",
+      "Field of the Dead",
+      "Final Showdown",
+      "Flawless Maneuver",
+      "Ghost Vacuum",
+      "Ghostly Prison",
+      "Grand Crescendo",
+      "High Fae Trickster",
+      "Hullbreaker Horror",
+      "Inkshield",
+      "Kalitas, Traitor of Ghet",
+      "Leyline of Anticipation",
+      "Lich's Relic",
+      "Lightning Greaves",
+      "Malakir Bloodwitch",
+      "Marneus Calgar",
+      "Maze of Ith",
+      "Mithril Coat",
+      "Mystic Remora",
+      "Orcish Bowmasters",
+      "Otawara, Soaring City",
+      "Pantlaza, Sun-Favored",
+      "Perch Protection",
+      "Restoration Magic",
+      "Return the Favor",
+      "Rhystic Study",
+      "Scavenging Ooze",
+      "Settle the Wreckage",
+      "Sheoldred, the Apocalypse",
+      "Slitherwisp",
+      "Smirking Spelljacker",
+      "Soul Shatter",
+      "Swords to Plowshares",
+      "Talon Gates of Madara",
+      "Teferi, Time Raveler",
+      "Untimely Malfunction",
+      "Vedalken Orrery",
+      "Vision, Synthezoid Avenger"
+    ],
+    "unmatchedIncidentalCards": [
+      "Rampant Growth"
+    ]
+  }
+}

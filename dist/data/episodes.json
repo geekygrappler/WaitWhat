@@ -7,9 +7,9 @@
     "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/364-Reanimator_mixdown.mp3?dest-id=534396",
     "episodeUrl": "https://legendarycreaturepocast.libsyn.com/reanimation-graveyard-series",
     "artwork": "https://static.libsyn.com/p/assets/4/6/7/2/467246a1a94e3990e55e3c100dce7605/364-Thumbnail_2000x2000.png",
+    "cueSheet": "./data/reanimation-graveyard-series.cues.json",
     "processed": true,
-    "source": "Legendary Creature Podcast RSS",
-    "cueSheet": "./data/reanimation-graveyard-series.cues.json"
+    "source": "Legendary Creature Podcast RSS"
   },
   {
     "id": "what-did-we-do-with-edh-in-2026",
@@ -19,9 +19,9 @@
     "audioUrl": "https://traffic.libsyn.com/secure/legendarycreaturepocast/363-Magic_Reflections_of_2026_mixdown.mp3?dest-id=534396",
     "episodeUrl": "https://legendarycreaturepocast.libsyn.com/what-did-we-do-with-edh-in-2026",
     "artwork": "https://static.libsyn.com/p/assets/a/e/b/b/aebbe239e29faf8fe55e3c100dce7605/363-Thumbnail_2000x2000.png",
+    "cueSheet": "./data/what-did-we-do-with-edh-in-2026.cues.json",
     "processed": true,
-    "source": "Legendary Creature Podcast RSS",
-    "cueSheet": "./data/what-did-we-do-with-edh-in-2026.cues.json"
+    "source": "Legendary Creature Podcast RSS"
   },
   {
     "id": "card-adoption-retrospective",
