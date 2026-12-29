@@ -1,0 +1,770 @@
+{
+  "model": "gpt-6-astra",
+  "title": "Grading Magic in 2026",
+  "chunks": 4,
+  "mentions": [
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Moe Cub",
+      "role": "incidental",
+      "startSeconds": 437.94,
+      "evidence": "Badger Moe Cub was last year",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "vv",
+      "role": "incidental",
+      "startSeconds": 525.26,
+      "evidence": "it's not like a vv situation",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cavern of Souls",
+      "spokenText": "Cavern of Souls",
+      "role": "incidental",
+      "startSeconds": 532.18,
+      "evidence": "where Cavern of Souls exists",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cavern of Souls",
+      "spokenText": "Cavern",
+      "role": "incidental",
+      "startSeconds": 533.86,
+      "evidence": "In a world where Cavern exists",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Demolition Field",
+      "spokenText": "demolition fields",
+      "role": "incidental",
+      "startSeconds": 538.04,
+      "evidence": "How many demolition fields do you run?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rest in Peace",
+      "spokenText": "ripped",
+      "role": "incidental",
+      "startSeconds": 551.6,
+      "evidence": "because what if I get ripped",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ghost Vacuum",
+      "spokenText": "Ghost Vacuum",
+      "role": "incidental",
+      "startSeconds": 559.28,
+      "evidence": "Whether it's Ghost Vacuum, The Ooze",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Scavenging Ooze",
+      "spokenText": "The Ooze",
+      "role": "incidental",
+      "startSeconds": 559.28,
+      "evidence": "Whether it's Ghost Vacuum, The Ooze",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Q, Stacking the Deck",
+      "spokenText": "q stacking the deck",
+      "role": "incidental",
+      "startSeconds": 625.9,
+      "evidence": "some of just the sweetest like q stacking the deck",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Q, Stacking the Deck",
+      "spokenText": "q",
+      "role": "incidental",
+      "startSeconds": 676.66,
+      "evidence": "q i think is a great example ... great design",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Q, Stacking the Deck",
+      "spokenText": "q's",
+      "role": "incidental",
+      "startSeconds": 695.56,
+      "evidence": "q's seen enough play",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ancestral Recall",
+      "spokenText": "essential recall",
+      "role": "incidental",
+      "startSeconds": 819.34,
+      "evidence": "Emeritus, the essential recall one",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Emeritus of Abundance // Regrowth",
+      "spokenText": "Emeritus",
+      "role": "incidental",
+      "startSeconds": 819.34,
+      "evidence": "Emeritus, the essential recall one",
+      "confidence": 0.88,
+      "modelName": "Emeritus of Ideation",
+      "catalogueConfidence": 0.872
+    },
+    {
+      "canonicalName": "Steam Vents",
+      "spokenText": "steam vents",
+      "role": "incidental",
+      "startSeconds": 1163.98,
+      "evidence": "open this surge foil steam vents",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Mole Cub",
+      "role": "incidental",
+      "startSeconds": 1444.62,
+      "evidence": "it was Badger Mole Cub heyday",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Mole",
+      "role": "incidental",
+      "startSeconds": 1452.46,
+      "evidence": "If you don't kill the Badger Mole",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger mocha",
+      "role": "incidental",
+      "startSeconds": 1458.12,
+      "evidence": "since the badger mocha banning",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger mocha",
+      "role": "incidental",
+      "startSeconds": 1467.18,
+      "evidence": "when badger mocha was in the format",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger bull cub",
+      "role": "incidental",
+      "startSeconds": 1523.08,
+      "evidence": "after badger bull cub",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Q, Stacking the Deck",
+      "spokenText": "Q, Stacking Deck",
+      "role": "incidental",
+      "startSeconds": 1568.2,
+      "evidence": "because Q, Stacking Deck",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Q, Stacking the Deck",
+      "spokenText": "Q",
+      "role": "incidental",
+      "startSeconds": 1569.38,
+      "evidence": "we just talked about Q",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Q, Stacking the Deck",
+      "spokenText": "Q",
+      "role": "incidental",
+      "startSeconds": 1574.76,
+      "evidence": "Lizards with Q as top end",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mind Twist",
+      "spokenText": "mind twisting",
+      "role": "incidental",
+      "startSeconds": 1698.94,
+      "evidence": "turn one like mind twisting them",
+      "confidence": 0.86,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Q, Stacking the Deck",
+      "spokenText": "Q",
+      "role": "incidental",
+      "startSeconds": 1745.5,
+      "evidence": "I swear, guys, there's a Q",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Abhorrent Oculus",
+      "spokenText": "Oculus",
+      "role": "incidental",
+      "startSeconds": 1823.96,
+      "evidence": "the Oculus decks",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Mole",
+      "role": "incidental",
+      "startSeconds": 1843.86,
+      "evidence": "since Badger Mole was there",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Momo, Friendly Flier",
+      "spokenText": "Momo",
+      "role": "incidental",
+      "startSeconds": 1849.52,
+      "evidence": "Momo's a card",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Slickshot Show-Off",
+      "spokenText": "Slickshot Showoff",
+      "role": "incidental",
+      "startSeconds": 1856.42,
+      "evidence": "Slickshot Showoff is one of those one-shot kind of cards",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger MoCup",
+      "role": "incidental",
+      "startSeconds": 1881.9,
+      "evidence": "since the Badger MoCup banning happened",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Slickshot Show-Off",
+      "spokenText": "Slickshot",
+      "role": "incidental",
+      "startSeconds": 1962.3,
+      "evidence": "Is it just Slickshot?",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Molecub",
+      "role": "incidental",
+      "startSeconds": 1966.7,
+      "evidence": "is Badger Molecub, right?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Mole",
+      "role": "incidental",
+      "startSeconds": 1968.8,
+      "evidence": "It was Badger Mole.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Momo, Friendly Flier",
+      "spokenText": "Momo",
+      "role": "incidental",
+      "startSeconds": 1970.46,
+      "evidence": "I guess, Momo",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ragavan, Nimble Pilferer",
+      "spokenText": "Raghavan",
+      "role": "incidental",
+      "startSeconds": 1975.72,
+      "evidence": "the Boogeyman, Monkey, Raghavan",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ragavan, Nimble Pilferer",
+      "spokenText": "Raghavan",
+      "role": "incidental",
+      "startSeconds": 1985.64,
+      "evidence": "Raghavan is definitely a busted card",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Mole Cub",
+      "role": "incidental",
+      "startSeconds": 1988.32,
+      "evidence": "And so was Badger Mole Cub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Mole Cub",
+      "role": "incidental",
+      "startSeconds": 1990.4,
+      "evidence": "post-banning of Badger Mole Cub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Oko, Thief of Crowns",
+      "spokenText": "Oko",
+      "role": "incidental",
+      "startSeconds": 2003.18,
+      "evidence": "the first time we got Oko",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Uro, Titan of Nature's Wrath",
+      "spokenText": "Uro",
+      "role": "incidental",
+      "startSeconds": 2005.58,
+      "evidence": "Then we got, like, an Uro",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Creation",
+      "spokenText": "Omnath",
+      "role": "incidental",
+      "startSeconds": 2007.62,
+      "evidence": "Then, like, Omnath, oh, they'll do better",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Oko, Thief of Crowns",
+      "spokenText": "Oko",
+      "role": "incidental",
+      "startSeconds": 2021.86,
+      "evidence": "I hated Oko just as much",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Molecub",
+      "role": "incidental",
+      "startSeconds": 2036.14,
+      "evidence": "since the banning of Badger Molecub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Stifle",
+      "spokenText": "stifle",
+      "role": "incidental",
+      "startSeconds": 2058.66,
+      "evidence": "stifle your land drop",
+      "confidence": 0.76,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger mole cub",
+      "role": "incidental",
+      "startSeconds": 2082.24,
+      "evidence": "some ridiculous vb or badger mole cub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "vb",
+      "role": "incidental",
+      "startSeconds": 2082.24,
+      "evidence": "some ridiculous vb or badger mole cub",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badger mole cubs",
+      "role": "incidental",
+      "startSeconds": 2097.72,
+      "evidence": "printing badger mole cubs and vbs",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "vbs",
+      "role": "incidental",
+      "startSeconds": 2097.72,
+      "evidence": "printing badger mole cubs and vbs",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fantastic Bounce",
+      "spokenText": "Fantastic Car",
+      "role": "incidental",
+      "startSeconds": 2208.96,
+      "evidence": "I just assumed C, but then Fantastic Car",
+      "confidence": 0.98,
+      "modelName": "Fantasticar",
+      "catalogueConfidence": 0.876
+    },
+    {
+      "canonicalName": "Fantastic Bounce",
+      "spokenText": "Fantastikar",
+      "role": "incidental",
+      "startSeconds": 2269.52,
+      "evidence": "Fantastikar.",
+      "confidence": 0.99,
+      "modelName": "Fantasticar",
+      "catalogueConfidence": 0.876
+    },
+    {
+      "canonicalName": "Fantastic Bounce",
+      "spokenText": "Fantastikar",
+      "role": "incidental",
+      "startSeconds": 2271.3,
+      "evidence": "Fantastikar.",
+      "confidence": 0.99,
+      "modelName": "Fantasticar",
+      "catalogueConfidence": 0.876
+    },
+    {
+      "canonicalName": "Mind Twist",
+      "spokenText": "Mind Twist",
+      "role": "incidental",
+      "startSeconds": 2492.82,
+      "evidence": "Mind Twist, Splinter Twin",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Splinter Twin",
+      "spokenText": "Splinter Twin",
+      "role": "incidental",
+      "startSeconds": 2492.82,
+      "evidence": "Mind Twist, Splinter Twin",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jace, the Mind Sculptor",
+      "spokenText": "Jace the Mind Sculptor",
+      "role": "incidental",
+      "startSeconds": 3280.62,
+      "evidence": "Jace the Mind Sculptor and Jace Prince Prodigies",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jace, Arcane Strategist",
+      "spokenText": "Jace Prince Prodigies",
+      "role": "incidental",
+      "startSeconds": 3280.62,
+      "evidence": "Jace the Mind Sculptor and Jace Prince Prodigies",
+      "confidence": 0.99,
+      "modelName": "Jace, Vryn's Prodigy",
+      "catalogueConfidence": 0.819
+    },
+    {
+      "canonicalName": "Jace's Archivist",
+      "spokenText": "Jace Theorist",
+      "role": "incidental",
+      "startSeconds": 3284.22,
+      "evidence": "We do have Jace Theorist to buy though",
+      "confidence": 0.46,
+      "modelName": "Jace Theorist",
+      "catalogueConfidence": 0.849
+    },
+    {
+      "canonicalName": "The Naked Time",
+      "spokenText": "naked time",
+      "role": "incidental",
+      "startSeconds": 3315.54,
+      "evidence": "naked time showed up at the world",
+      "confidence": 0.55,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Captain (Rank)",
+      "spokenText": "captain kirk",
+      "role": "incidental",
+      "startSeconds": 3321.92,
+      "evidence": "captain kirk is 50 bucks",
+      "confidence": 0.65,
+      "modelName": "Captain Kirk",
+      "catalogueConfidence": 0.913
+    },
+    {
+      "canonicalName": "Sheoldred, the Apocalypse",
+      "spokenText": "shieldred",
+      "role": "incidental",
+      "startSeconds": 3378.78,
+      "evidence": "where like shieldred was pricey",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Momo, Friendly Flier",
+      "spokenText": "momo",
+      "role": "incidental",
+      "startSeconds": 3388.76,
+      "evidence": "azorius momo",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Quantum Riddler",
+      "spokenText": "quantum riddler",
+      "role": "incidental",
+      "startSeconds": 3388.76,
+      "evidence": "all of it's in like quantum riddler",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "badgerable",
+      "role": "incidental",
+      "startSeconds": 3395.9,
+      "evidence": "oh badgerable banning",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cavern of Souls",
+      "spokenText": "cavern of souls",
+      "role": "incidental",
+      "startSeconds": 3415.92,
+      "evidence": "got cavern of souls mostly",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jace's Archivist",
+      "spokenText": "jace",
+      "role": "incidental",
+      "startSeconds": 3420.88,
+      "evidence": "but like you know jace",
+      "confidence": 0.43,
+      "modelName": "Jace Theorist",
+      "catalogueConfidence": 0.849
+    },
+    {
+      "canonicalName": "Cavern of Souls",
+      "spokenText": "cavern",
+      "role": "incidental",
+      "startSeconds": 3425.86,
+      "evidence": "cavern those are expensive",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "VV",
+      "role": "incidental",
+      "startSeconds": 3448.22,
+      "evidence": "when VV was in the format",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Mole",
+      "role": "incidental",
+      "startSeconds": 3451.9,
+      "evidence": "Even Badger Mole in the format",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Batterskull",
+      "spokenText": "Batterskull",
+      "role": "incidental",
+      "startSeconds": 4619.06,
+      "evidence": "Batterskull, Stoneforge, Trap.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Stoneforge Mystic",
+      "spokenText": "Stoneforge",
+      "role": "incidental",
+      "startSeconds": 4619.06,
+      "evidence": "Batterskull, Stoneforge, Trap.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Molecub",
+      "role": "incidental",
+      "startSeconds": 4864.44,
+      "evidence": "they actually banned Badger Molecub",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Badgermole Cub",
+      "spokenText": "Badger Molecub",
+      "role": "incidental",
+      "startSeconds": 4870.86,
+      "evidence": "They just banned Badger Molecub without announcing the announcement.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "incidental",
+      "startSeconds": 4933.66,
+      "evidence": "want Vivi. Pull that up.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Pinnacle Starcage",
+      "spokenText": "pinnacle star cages",
+      "role": "incidental",
+      "startSeconds": 5294.24,
+      "evidence": "they're getting like pinnacle star cages",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Pinnacle Starcage",
+      "spokenText": "pinnacle star cage",
+      "role": "incidental",
+      "startSeconds": 5307.28,
+      "evidence": "take a pinnacle star cage to the dome",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [],
+  "incidentalCards": [
+    "Abhorrent Oculus",
+    "Ancestral Recall",
+    "Badgermole Cub",
+    "Batterskull",
+    "Captain (Rank)",
+    "Cavern of Souls",
+    "Demolition Field",
+    "Emeritus of Abundance // Regrowth",
+    "Fantastic Bounce",
+    "Ghost Vacuum",
+    "Jace, Arcane Strategist",
+    "Jace, the Mind Sculptor",
+    "Jace's Archivist",
+    "Mind Twist",
+    "Momo, Friendly Flier",
+    "Oko, Thief of Crowns",
+    "Omnath, Locus of Creation",
+    "Pinnacle Starcage",
+    "Q, Stacking the Deck",
+    "Quantum Riddler",
+    "Ragavan, Nimble Pilferer",
+    "Rest in Peace",
+    "Scavenging Ooze",
+    "Sheoldred, the Apocalypse",
+    "Slickshot Show-Off",
+    "Splinter Twin",
+    "Steam Vents",
+    "Stifle",
+    "Stoneforge Mystic",
+    "The Naked Time",
+    "Uro, Titan of Nature's Wrath",
+    "Vivi Ornitier"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 35616,
+    "correctedMentions": 8,
+    "unresolvedMentions": [
+      {
+        "canonicalName": "Ajani",
+        "spokenText": "Johnny",
+        "role": "incidental",
+        "startSeconds": 2483.3,
+        "evidence": "before Johnny comes down",
+        "confidence": 0.58
+      },
+      {
+        "canonicalName": "Ajani",
+        "spokenText": "Johnny",
+        "role": "incidental",
+        "startSeconds": 2490.34,
+        "evidence": "Johnny, the one-sided sweeper",
+        "confidence": 0.58
+      }
+    ]
+  },
+  "validation": {
+    "matchedMainCards": [],
+    "unmatchedMainCards": [],
+    "matchedIncidentalCards": [
+      "Abhorrent Oculus",
+      "Ancestral Recall",
+      "Badgermole Cub",
+      "Batterskull",
+      "Captain (Rank)",
+      "Cavern of Souls",
+      "Demolition Field",
+      "Emeritus of Abundance // Regrowth",
+      "Fantastic Bounce",
+      "Ghost Vacuum",
+      "Jace, Arcane Strategist",
+      "Jace, the Mind Sculptor",
+      "Jace's Archivist",
+      "Mind Twist",
+      "Momo, Friendly Flier",
+      "Oko, Thief of Crowns",
+      "Omnath, Locus of Creation",
+      "Pinnacle Starcage",
+      "Q, Stacking the Deck",
+      "Quantum Riddler",
+      "Ragavan, Nimble Pilferer",
+      "Rest in Peace",
+      "Scavenging Ooze",
+      "Sheoldred, the Apocalypse",
+      "Slickshot Show-Off",
+      "Splinter Twin",
+      "Steam Vents",
+      "Stifle",
+      "Stoneforge Mystic",
+      "The Naked Time",
+      "Uro, Titan of Nature's Wrath",
+      "Vivi Ornitier"
+    ],
+    "unmatchedIncidentalCards": []
+  }
+}

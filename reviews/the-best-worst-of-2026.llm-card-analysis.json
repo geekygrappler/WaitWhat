@@ -1,0 +1,3361 @@
+{
+  "model": "gpt-6-astra",
+  "title": "The Best & Worst of 2026",
+  "chunks": 4,
+  "mentions": [
+    {
+      "canonicalName": "Secret Rendezvous",
+      "spokenText": "secret rendezvous",
+      "role": "incidental",
+      "startSeconds": 186.74,
+      "evidence": "Remember the secret rendezvous tier list?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Teferi's Protection",
+      "spokenText": "purge protection",
+      "role": "incidental",
+      "startSeconds": 214.86,
+      "evidence": "like purge protection or something",
+      "confidence": 0.7,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Temple of the False God",
+      "spokenText": "Temple of the False God",
+      "role": "incidental",
+      "startSeconds": 238.42,
+      "evidence": "Temple of the False God Award",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterbloom Bearer",
+      "spokenText": "bitter bloom bear",
+      "role": "main",
+      "startSeconds": 257.96,
+      "evidence": "most overrated card of the year rather bitter bloom bear",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fateful Discovery",
+      "spokenText": "fateful discovery",
+      "role": "main",
+      "startSeconds": 265.08,
+      "evidence": "with fateful discovery molecule man",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gleaming Splendor",
+      "spokenText": "gleaming splendor",
+      "role": "main",
+      "startSeconds": 265.08,
+      "evidence": "crim has gleaming splendor",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Molecule Man",
+      "spokenText": "molecule man",
+      "role": "main",
+      "startSeconds": 265.08,
+      "evidence": "fateful discovery molecule man",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Gleaming Splendor",
+      "spokenText": "gleaming splendor",
+      "role": "main",
+      "startSeconds": 272.18,
+      "evidence": "i thought about putting down gleaming splendor",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "Smothering Time",
+      "role": "incidental",
+      "startSeconds": 382.18,
+      "evidence": "Is this the new Smothering Time?",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "Smothering Time",
+      "role": "incidental",
+      "startSeconds": 384,
+      "evidence": "Is this better than Smothering Time?",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering tide",
+      "role": "incidental",
+      "startSeconds": 408.9,
+      "evidence": "definitely not smothering tide at lower brackets",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering tide",
+      "role": "incidental",
+      "startSeconds": 411.1,
+      "evidence": "that is not a smothering tide",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering tide",
+      "role": "incidental",
+      "startSeconds": 417.04,
+      "evidence": "and smothering tide",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterbloom Bearer",
+      "spokenText": "Bitterbloombear",
+      "role": "main",
+      "startSeconds": 433.8,
+      "evidence": "I went with Bitterbloombear",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterbloom Bearer",
+      "spokenText": "Bitterbloombear",
+      "role": "main",
+      "startSeconds": 445.86,
+      "evidence": "thank you for turning me on to Bitterbloombear",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterbloom Bearer",
+      "spokenText": "Bitter Bloom Bear",
+      "role": "main",
+      "startSeconds": 458.44,
+      "evidence": "anything nice about Bitter Bloom Bear",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterbloom Bearer",
+      "spokenText": "Bitter Bloom Bear",
+      "role": "main",
+      "startSeconds": 461.34,
+      "evidence": "your guys' Bitter Bloom Bear experience?",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterblossom",
+      "spokenText": "Bitter Blossom",
+      "role": "incidental",
+      "startSeconds": 468.44,
+      "evidence": "The Flying Bitter Blossom?",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterblossom",
+      "spokenText": "Bitter Blossom",
+      "role": "incidental",
+      "startSeconds": 470.28,
+      "evidence": "The Flying Bitter Blossom",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jadar, Ghoulcaller of Nephalia",
+      "spokenText": "Jadda",
+      "role": "incidental",
+      "startSeconds": 481.32,
+      "evidence": "I think Jadda",
+      "confidence": 0.68,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jadar, Ghoulcaller of Nephalia",
+      "spokenText": "Jadda",
+      "role": "incidental",
+      "startSeconds": 483.42,
+      "evidence": "it's for sure in Jadda",
+      "confidence": 0.68,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterblossom",
+      "spokenText": "Bitter Blossom",
+      "role": "incidental",
+      "startSeconds": 510.28,
+      "evidence": "any deck that I would play Bitter Blossom",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterblossom",
+      "spokenText": "bitter bloom",
+      "role": "incidental",
+      "startSeconds": 520.78,
+      "evidence": "A bitter bloom that dies to wraths",
+      "confidence": 0.82,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterblossom",
+      "spokenText": "bitter blossom",
+      "role": "incidental",
+      "startSeconds": 527,
+      "evidence": "nowhere near the level of bitter blossom",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bitterbloom Bearer",
+      "spokenText": "Bitter Bloom Bear",
+      "role": "main",
+      "startSeconds": 558.1,
+      "evidence": "increasing the Bitter Bloom Bear play rate",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fateful Discovery",
+      "spokenText": "Faithful Discovery",
+      "role": "main",
+      "startSeconds": 568.54,
+      "evidence": "Faithful Discovery and Molecule Man",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Molecule Man",
+      "spokenText": "Molecule Man",
+      "role": "main",
+      "startSeconds": 568.54,
+      "evidence": "Faithful Discovery and Molecule Man",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Molecule Man",
+      "spokenText": "Molecule Man",
+      "role": "main",
+      "startSeconds": 570.42,
+      "evidence": "Tomer, you had Molecule Man",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fateful Discovery",
+      "spokenText": "Faithful Discovery",
+      "role": "main",
+      "startSeconds": 571.9,
+      "evidence": "tell us about Faithful Discovery",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Molecule Man",
+      "spokenText": "Molecule Man",
+      "role": "main",
+      "startSeconds": 573.96,
+      "evidence": "why Molecule Man is so overrated",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fateful Discovery",
+      "spokenText": "Faithful Discovery",
+      "role": "main",
+      "startSeconds": 578.44,
+      "evidence": "Faithful Discovery is the classic enchantment in an artifact deck",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sophia, Dogged Detective",
+      "spokenText": "Sophia Dog Detective",
+      "role": "incidental",
+      "startSeconds": 599.86,
+      "evidence": "my girlfriend is building Sophia Dog Detective",
+      "confidence": 0.9,
+      "modelName": "Sophia, Dog Detective",
+      "catalogueConfidence": 0.929
+    },
+    {
+      "canonicalName": "Fateful Discovery",
+      "spokenText": "Faithful Discovery",
+      "role": "main",
+      "startSeconds": 604,
+      "evidence": "dig out my Faithful Discovery",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fateful Discovery",
+      "spokenText": "Faithful Discovery",
+      "role": "main",
+      "startSeconds": 611.72,
+      "evidence": "two triggers with Faithful Discovery",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jhoira, Weatherlight Captain",
+      "spokenText": "Joira",
+      "role": "incidental",
+      "startSeconds": 638.82,
+      "evidence": "Joira",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Pizza Parlor",
+      "spokenText": "Pizza Orvin",
+      "role": "incidental",
+      "startSeconds": 640.42,
+      "evidence": "The Pizza Orvin",
+      "confidence": 0.74,
+      "modelName": "Pizza Oven",
+      "catalogueConfidence": 0.857
+    },
+    {
+      "canonicalName": "Lore Broker",
+      "spokenText": "lore hold",
+      "role": "incidental",
+      "startSeconds": 685.54,
+      "evidence": "lore hold from sears of streaks",
+      "confidence": 0.55,
+      "modelName": "Lorehold",
+      "catalogueConfidence": 0.816
+    },
+    {
+      "canonicalName": "Molecule Man",
+      "spokenText": "molecule man",
+      "role": "main",
+      "startSeconds": 685.54,
+      "evidence": "molecule man is this just like a miracle thing",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Molecule Man",
+      "spokenText": "Molecule Man",
+      "role": "main",
+      "startSeconds": 701.04,
+      "evidence": "What about this Molecule Man card, Tomer?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Molecule Man",
+      "spokenText": "Molecule Man",
+      "role": "main",
+      "startSeconds": 799.24,
+      "evidence": "What was your take on Molecule Man?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rhystic Study",
+      "spokenText": "Rhystic Study",
+      "role": "incidental",
+      "startSeconds": 825.9,
+      "evidence": "on like a Rhystic Study",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lore Broker",
+      "spokenText": "lower hold",
+      "role": "incidental",
+      "startSeconds": 858.48,
+      "evidence": "unless you're playing lower hold",
+      "confidence": 0.55,
+      "modelName": "Lorehold",
+      "catalogueConfidence": 0.816
+    },
+    {
+      "canonicalName": "Necropotence",
+      "spokenText": "Necro",
+      "role": "incidental",
+      "startSeconds": 886.2,
+      "evidence": "Necro gets a one star award",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mirrorform",
+      "spokenText": "Mirror Form",
+      "role": "main",
+      "startSeconds": 901.68,
+      "evidence": "nominees are from Tomer, Mirror Form",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Primal Witchstalker",
+      "spokenText": "Primal Witchstalker",
+      "role": "main",
+      "startSeconds": 901.68,
+      "evidence": "from Seth, Primal Witchstalker",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Vision",
+      "spokenText": "The Vision",
+      "role": "main",
+      "startSeconds": 901.68,
+      "evidence": "from Krim, The Vision",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Verdant Kraken",
+      "spokenText": "Verdant Kraken",
+      "role": "main",
+      "startSeconds": 901.68,
+      "evidence": "from Phil, Verdant Kraken",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Perilous Snare",
+      "spokenText": "Ferdot Core",
+      "role": "main",
+      "startSeconds": 914.34,
+      "evidence": "I also put down Ferdot Core",
+      "confidence": 0.61,
+      "modelName": "Peridot Core",
+      "catalogueConfidence": 0.848
+    },
+    {
+      "canonicalName": "Primal Witchstalker",
+      "spokenText": "Primal Witchstalker",
+      "role": "main",
+      "startSeconds": 917.24,
+      "evidence": "Primal Witchstalker, that card is so good",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erinis, Gloom Stalker",
+      "spokenText": "Rinnis",
+      "role": "incidental",
+      "startSeconds": 965.36,
+      "evidence": "I have my Rinnis",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Scion of Halaster",
+      "spokenText": "Sign of Halaster",
+      "role": "incidental",
+      "startSeconds": 967.08,
+      "evidence": "Sign of Halaster deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wood Elves",
+      "spokenText": "wood elves",
+      "role": "incidental",
+      "startSeconds": 998.82,
+      "evidence": "the wood elves and it's more consistent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Evolutionary Leap",
+      "spokenText": "evolutionary leap",
+      "role": "incidental",
+      "startSeconds": 1005.7,
+      "evidence": "you can like evolutionary leap it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unearth",
+      "spokenText": "Unearthed",
+      "role": "incidental",
+      "startSeconds": 1016.68,
+      "evidence": "Unearthed",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Elvish Rejuvenator",
+      "spokenText": "Evesh Rejuvenator",
+      "role": "incidental",
+      "startSeconds": 1023.14,
+      "evidence": "Same with Evesh Rejuvenator",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Satyr Wayfinder",
+      "spokenText": "Seder Wayfinder",
+      "role": "incidental",
+      "startSeconds": 1054.16,
+      "evidence": "It reminds me of Seder Wayfinder",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Satyr Wayfinder",
+      "spokenText": "Seder Wayfinder",
+      "role": "incidental",
+      "startSeconds": 1056.34,
+      "evidence": "I love Seder Wayfinder",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Satyr Wayfinder",
+      "spokenText": "Seder Wayfinder",
+      "role": "incidental",
+      "startSeconds": 1058.04,
+      "evidence": "It's like a Seder Wayfinder",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Satyr Wayfinder",
+      "spokenText": "Seder Wayfinder",
+      "role": "incidental",
+      "startSeconds": 1060.6,
+      "evidence": "Seder Wayfinder whiffed so many times",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Vision",
+      "spokenText": "the Vision",
+      "role": "main",
+      "startSeconds": 1092.18,
+      "evidence": "the Vision as your underrated card of the year",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Vision",
+      "spokenText": "the Vision",
+      "role": "main",
+      "startSeconds": 1098.1,
+      "evidence": "Tell us about the Vision",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "Caretaker's Talent",
+      "role": "incidental",
+      "startSeconds": 1191.4,
+      "evidence": "Caretaker's Talent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Verdant Kraken",
+      "spokenText": "Verdant Kraken",
+      "role": "main",
+      "startSeconds": 1194.22,
+      "evidence": "What is Verdant Kraken",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Necrobloom",
+      "spokenText": "Necrobloom",
+      "role": "incidental",
+      "startSeconds": 1197.5,
+      "evidence": "Necrobloom",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Creation",
+      "spokenText": "Ondaarth",
+      "role": "incidental",
+      "startSeconds": 1198.02,
+      "evidence": "and Ondaarth",
+      "confidence": 0.62,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Verdant Kraken",
+      "spokenText": "Verdant Kraken",
+      "role": "main",
+      "startSeconds": 1209.18,
+      "evidence": "It is Verdant Kraken",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tendershoot Dryad",
+      "spokenText": "Tendisher Dryad",
+      "role": "incidental",
+      "startSeconds": 1226.6,
+      "evidence": "Tendisher Dryad",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tendershoot Dryad",
+      "spokenText": "Tendisher Dryad",
+      "role": "incidental",
+      "startSeconds": 1229.36,
+      "evidence": "Tendisher Dryad, yeah, yeah",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Primal Witchstalker",
+      "spokenText": "Witchstalker",
+      "role": "incidental",
+      "startSeconds": 1242.46,
+      "evidence": "the Witchstalker is probably a better call",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Verdant Kraken",
+      "spokenText": "Verdant Kraken",
+      "role": "main",
+      "startSeconds": 1249.56,
+      "evidence": "do I love the Verdant Kraken",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "caretaker's talent",
+      "role": "incidental",
+      "startSeconds": 1260.3,
+      "evidence": "my one four turn caretaker's talent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tireless Tracker",
+      "spokenText": "tireless tracker",
+      "role": "incidental",
+      "startSeconds": 1268.2,
+      "evidence": "a little clue from a tireless tracker",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Springheart Nantuko",
+      "spokenText": "spring out Nantuko",
+      "role": "incidental",
+      "startSeconds": 1288.2,
+      "evidence": "spring out Nantuko this one",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Springheart Nantuko",
+      "spokenText": "spring heart Nantuko",
+      "role": "incidental",
+      "startSeconds": 1298.28,
+      "evidence": "best spring heart Nantuko",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mirrorform",
+      "spokenText": "Mirrorform",
+      "role": "main",
+      "startSeconds": 1321.4,
+      "evidence": "It's Mirrorform",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Princess Yue",
+      "spokenText": "princess yui",
+      "role": "incidental",
+      "startSeconds": 1361.14,
+      "evidence": "i have this in my princess yui deck",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Princess Yue",
+      "spokenText": "princess yui",
+      "role": "incidental",
+      "startSeconds": 1373.22,
+      "evidence": "princess yui turn them to the moods",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Terror of the Peaks",
+      "spokenText": "terror of the peaks",
+      "role": "incidental",
+      "startSeconds": 1379.54,
+      "evidence": "turned this into a terror of the peaks",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Twinflame Tyrant",
+      "spokenText": "twin flame tyrant",
+      "role": "incidental",
+      "startSeconds": 1390.2,
+      "evidence": "twin flame tyrant it was a damage doubler",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wilhelt, the Rotcleaver",
+      "spokenText": "will help",
+      "role": "incidental",
+      "startSeconds": 1407.92,
+      "evidence": "will help and he was like super dead",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Craterhoof Behemoth",
+      "spokenText": "crater hoof",
+      "role": "incidental",
+      "startSeconds": 1415.22,
+      "evidence": "a crater hoof for life gain decks",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Blossoming Bogbeast",
+      "spokenText": "Blossoming Bogbeast",
+      "role": "incidental",
+      "startSeconds": 1428.38,
+      "evidence": "into Blossoming Bogbeast",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Timesifter",
+      "spokenText": "time sifters",
+      "role": "incidental",
+      "startSeconds": 1513.02,
+      "evidence": "like time sifters with",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doppelgang",
+      "spokenText": "doppelganger",
+      "role": "incidental",
+      "startSeconds": 1526.46,
+      "evidence": "It is like doppelganger, but way easier to resolve",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lonis, Cryptozoologist",
+      "spokenText": "Lowness",
+      "role": "incidental",
+      "startSeconds": 1538.42,
+      "evidence": "I should play this in Lowness",
+      "confidence": 0.76,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ancient Silver Dragon",
+      "spokenText": "ancient blue dragons",
+      "role": "incidental",
+      "startSeconds": 1561.08,
+      "evidence": "ancient blue dragons or whatever and then you drop a jillion cards",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Academy Manufactor",
+      "spokenText": "academy manufacturer",
+      "role": "incidental",
+      "startSeconds": 1568.02,
+      "evidence": "turn all your tokens into academy manufacturer",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mirrorform",
+      "spokenText": "mirror for them",
+      "role": "main",
+      "startSeconds": 1572.72,
+      "evidence": "get back the mirror for them",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Spock, Voice of Reason",
+      "spokenText": "spock voice of reason",
+      "role": "main",
+      "startSeconds": 1586.42,
+      "evidence": "the entire scene box with spock voice of reason",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Thanos-Copter",
+      "spokenText": "thanos copter",
+      "role": "main",
+      "startSeconds": 1597.06,
+      "evidence": "from phil the thanos copter",
+      "confidence": 0.99,
+      "modelName": "Thanos Copter",
+      "catalogueConfidence": 0.845
+    },
+    {
+      "canonicalName": "The Thanos-Copter",
+      "spokenText": "thanos copper",
+      "role": "main",
+      "startSeconds": 1612.5,
+      "evidence": "phil has the thanos copper",
+      "confidence": 0.99,
+      "modelName": "Thanos Copter",
+      "catalogueConfidence": 0.845
+    },
+    {
+      "canonicalName": "The Naked Time",
+      "spokenText": "naked time",
+      "role": "main",
+      "startSeconds": 1612.5,
+      "evidence": "the thanos copper in naked time",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Patriot, Shield Wielder",
+      "spokenText": "patriotic shield",
+      "role": "main",
+      "startSeconds": 1619.36,
+      "evidence": "friggin patriotic shield",
+      "confidence": 0.97,
+      "modelName": "Patriotic Shield",
+      "catalogueConfidence": 0.871
+    },
+    {
+      "canonicalName": "Sword of Fire and Ice",
+      "spokenText": "sort of fire and ice",
+      "role": "incidental",
+      "startSeconds": 1619.36,
+      "evidence": "it's a sort of fire and ice",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sword of Kaldra",
+      "spokenText": "Sword of Cauldre",
+      "role": "incidental",
+      "startSeconds": 1642.5,
+      "evidence": "It was like the Sword of Cauldre",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sword of War and Peace",
+      "spokenText": "Shield of War and Peace",
+      "role": "incidental",
+      "startSeconds": 1645.12,
+      "evidence": "the Shield of War and Peace",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sword of War and Peace",
+      "spokenText": "Shield of War and Peace",
+      "role": "incidental",
+      "startSeconds": 1648.7,
+      "evidence": "The Shield of War and Peace",
+      "confidence": 0.87,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Naked Time",
+      "spokenText": "Naked Time",
+      "role": "main",
+      "startSeconds": 1719.1,
+      "evidence": "Phil you got Naked Time",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Thanos-Copter",
+      "spokenText": "Thanos copter",
+      "role": "main",
+      "startSeconds": 1721.28,
+      "evidence": "and the Thanos copter",
+      "confidence": 0.99,
+      "modelName": "Thanos Copter",
+      "catalogueConfidence": 0.845
+    },
+    {
+      "canonicalName": "The Thanos-Copter",
+      "spokenText": "thanos copter",
+      "role": "main",
+      "startSeconds": 1729.5,
+      "evidence": "thanos copter is just",
+      "confidence": 0.99,
+      "modelName": "Thanos Copter",
+      "catalogueConfidence": 0.845
+    },
+    {
+      "canonicalName": "The Thanos-Copter",
+      "spokenText": "Thanos card",
+      "role": "main",
+      "startSeconds": 1759.5,
+      "evidence": "You got to run the Thanos card",
+      "confidence": 0.88,
+      "modelName": "Thanos Copter",
+      "catalogueConfidence": 0.845
+    },
+    {
+      "canonicalName": "The Naked Time",
+      "spokenText": "Naked Time",
+      "role": "main",
+      "startSeconds": 1763.28,
+      "evidence": "then Naked Time is kind of the card",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Naked Time",
+      "spokenText": "Naked Time",
+      "role": "main",
+      "startSeconds": 1788.42,
+      "evidence": "Naked Time, at least",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Naked Time",
+      "spokenText": "Naked Time",
+      "role": "main",
+      "startSeconds": 1805.7,
+      "evidence": "oh Naked Time",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "Jace",
+      "role": "incidental",
+      "startSeconds": 1902.58,
+      "evidence": "Some good cards, like in Jace",
+      "confidence": 0.78,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "Chase",
+      "role": "incidental",
+      "startSeconds": 1904.28,
+      "evidence": "Chase, Chase, Chase.",
+      "confidence": 0.73,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "Thirst",
+      "spokenText": "Thor",
+      "role": "incidental",
+      "startSeconds": 1927.32,
+      "evidence": "Thor is really strong.",
+      "confidence": 0.68,
+      "modelName": "Thor",
+      "catalogueConfidence": 0.8
+    },
+    {
+      "canonicalName": "Vivi Ornitier",
+      "spokenText": "Vivi",
+      "role": "incidental",
+      "startSeconds": 1929.46,
+      "evidence": "nothing is like a Vivi",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "the theorist",
+      "role": "incidental",
+      "startSeconds": 2141.18,
+      "evidence": "obviously we go with the theorist",
+      "confidence": 0.93,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "Jace's Machinations",
+      "spokenText": "Jace, Hexhaven invigorator",
+      "role": "incidental",
+      "startSeconds": 2143.14,
+      "evidence": "Jace, Hexhaven invigorator or whatever",
+      "confidence": 0.77,
+      "modelName": "Jace, Hexhaven Invigorator",
+      "catalogueConfidence": 0.818
+    },
+    {
+      "canonicalName": "Flickering Hound",
+      "spokenText": "Flickering Hound",
+      "role": "incidental",
+      "startSeconds": 2150.7,
+      "evidence": "everybody talks about Flickering Hound",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Euroakus",
+      "spokenText": "Emrakul",
+      "role": "incidental",
+      "startSeconds": 2156.32,
+      "evidence": "Emrakul.",
+      "confidence": 0.63,
+      "modelName": "Emrakul",
+      "catalogueConfidence": 0.802
+    },
+    {
+      "canonicalName": "Euroakus",
+      "spokenText": "Emrakul",
+      "role": "incidental",
+      "startSeconds": 2157.74,
+      "evidence": "Emrakul.",
+      "confidence": 0.63,
+      "modelName": "Emrakul",
+      "catalogueConfidence": 0.802
+    },
+    {
+      "canonicalName": "Regress",
+      "spokenText": "Ingress",
+      "role": "incidental",
+      "startSeconds": 2159.56,
+      "evidence": "And then Ingress, right?",
+      "confidence": 0.72,
+      "modelName": "Ingress",
+      "catalogueConfidence": 0.81
+    },
+    {
+      "canonicalName": "Regress",
+      "spokenText": "Ingress",
+      "role": "incidental",
+      "startSeconds": 2161.96,
+      "evidence": "Ingress.",
+      "confidence": 0.72,
+      "modelName": "Ingress",
+      "catalogueConfidence": 0.81
+    },
+    {
+      "canonicalName": "Sauté",
+      "spokenText": "Samets",
+      "role": "incidental",
+      "startSeconds": 2165.02,
+      "evidence": "Both Samets, I think, are relatively high up there.",
+      "confidence": 0.52,
+      "modelName": "Samut",
+      "catalogueConfidence": 0.893
+    },
+    {
+      "canonicalName": "Sauté",
+      "spokenText": "Samets",
+      "role": "incidental",
+      "startSeconds": 2168.22,
+      "evidence": "Both Samets are, yeah.",
+      "confidence": 0.52,
+      "modelName": "Samut",
+      "catalogueConfidence": 0.893
+    },
+    {
+      "canonicalName": "Primal Witchstalker",
+      "spokenText": "Primal Witchstalker",
+      "role": "incidental",
+      "startSeconds": 2174.6,
+      "evidence": "the Primal Witchstalker is also from this one",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lifeline",
+      "spokenText": "Liliana",
+      "role": "incidental",
+      "startSeconds": 2178.6,
+      "evidence": "Phil played the Liliana.",
+      "confidence": 0.6,
+      "modelName": "Liliana",
+      "catalogueConfidence": 0.824
+    },
+    {
+      "canonicalName": "Lifeline",
+      "spokenText": "Lily",
+      "role": "incidental",
+      "startSeconds": 2184.14,
+      "evidence": "Either Lily?",
+      "confidence": 0.55,
+      "modelName": "Liliana",
+      "catalogueConfidence": 0.824
+    },
+    {
+      "canonicalName": "Overwrite the Multiverse",
+      "spokenText": "Override the Multiverse",
+      "role": "incidental",
+      "startSeconds": 2194.68,
+      "evidence": "Override the Multiverse is a really sick board wipe",
+      "confidence": 0.95,
+      "modelName": "Override the Multiverse",
+      "catalogueConfidence": 0.929
+    },
+    {
+      "canonicalName": "Overwrite the Multiverse",
+      "spokenText": "Override the Multiverse",
+      "role": "incidental",
+      "startSeconds": 2199.08,
+      "evidence": "Override the Multiverse?",
+      "confidence": 0.95,
+      "modelName": "Override the Multiverse",
+      "catalogueConfidence": 0.929
+    },
+    {
+      "canonicalName": "Mjölnir, Hammer of Thor",
+      "spokenText": "Mjolnir Hammer Thor",
+      "role": "incidental",
+      "startSeconds": 2305.12,
+      "evidence": "Mjolnir Hammer Thor shows up in basically every single one of my red decks",
+      "confidence": 0.94,
+      "modelName": "Mjolnir, Hammer of Thor",
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Molecule Man",
+      "spokenText": "Mole Man",
+      "role": "incidental",
+      "startSeconds": 2321.02,
+      "evidence": "Shang-Chi and Mole Man are both good",
+      "confidence": 0.74,
+      "modelName": "Mole Man",
+      "catalogueConfidence": 0.933
+    },
+    {
+      "canonicalName": "Shadow Urchin",
+      "spokenText": "Shang-Chi",
+      "role": "incidental",
+      "startSeconds": 2321.02,
+      "evidence": "Shang-Chi and Mole Man are both good",
+      "confidence": 0.74,
+      "modelName": "Shang-Chi",
+      "catalogueConfidence": 0.84
+    },
+    {
+      "canonicalName": "The Mind Stone",
+      "spokenText": "the Mind Stone",
+      "role": "incidental",
+      "startSeconds": 2324.54,
+      "evidence": "the Mind Stone obviously is like a good Ram Spell",
+      "confidence": 0.84,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Sackville-Bagginses",
+      "spokenText": "the sack will bang and says",
+      "role": "incidental",
+      "startSeconds": 2351.18,
+      "evidence": "the sack will bang and says",
+      "confidence": 0.82,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Belladonna Took",
+      "spokenText": "Belladonna took",
+      "role": "incidental",
+      "startSeconds": 2353.3,
+      "evidence": "Belladonna took the Queen of Dale",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Queen's Agent",
+      "spokenText": "the Queen of Dale",
+      "role": "incidental",
+      "startSeconds": 2353.3,
+      "evidence": "Belladonna took the Queen of Dale",
+      "confidence": 0.84,
+      "modelName": "Queen of Dale",
+      "catalogueConfidence": 0.877
+    },
+    {
+      "canonicalName": "Gleaming Splendor",
+      "spokenText": "Gleaming Splendor",
+      "role": "incidental",
+      "startSeconds": 2355.46,
+      "evidence": "Gleaming Splendor.",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Belladonna Took",
+      "spokenText": "Belladonna",
+      "role": "incidental",
+      "startSeconds": 2369.82,
+      "evidence": "Belladonna wouldn't put a counter on the creatures",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Sackville-Bagginses",
+      "spokenText": "say we'll be against this",
+      "role": "incidental",
+      "startSeconds": 2392.88,
+      "evidence": "I say we'll be against this kills people.",
+      "confidence": 0.63,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Superior Spider-Man",
+      "spokenText": "superior Spider-Man",
+      "role": "incidental",
+      "startSeconds": 2867.84,
+      "evidence": "when you know superior Spider-Man",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Jackal, Genius Geneticist",
+      "spokenText": "Jackal",
+      "role": "incidental",
+      "startSeconds": 2872.56,
+      "evidence": "you had Jackal at the beginning",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ouroboroid",
+      "spokenText": "oroboroid",
+      "role": "incidental",
+      "startSeconds": 2874,
+      "evidence": "with the Simicoroboroid deck",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Norn's Dominion",
+      "spokenText": "Norman Osborn",
+      "role": "incidental",
+      "startSeconds": 2883.72,
+      "evidence": "You have Norman Osborn.",
+      "confidence": 0.96,
+      "modelName": "Norman Osborn",
+      "catalogueConfidence": 0.798
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "Soul Ring",
+      "role": "incidental",
+      "startSeconds": 2939.5,
+      "evidence": "the Soul Ring Award for best card in the 99",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "erode",
+      "role": "main",
+      "startSeconds": 2950.4,
+      "evidence": "the best ramp spell the year erode",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "theorist Jace Ballerin",
+      "role": "main",
+      "startSeconds": 2953.68,
+      "evidence": "Krim comes in with theorist Jace Ballerin",
+      "confidence": 0.96,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "Improvisation Capstone",
+      "spokenText": "improv capstone",
+      "role": "main",
+      "startSeconds": 2957.54,
+      "evidence": "And then Phil with improv capstone",
+      "confidence": 0.85,
+      "modelName": "Improv Capstone",
+      "catalogueConfidence": 0.883
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "Jace",
+      "role": "main",
+      "startSeconds": 2957.54,
+      "evidence": "typed down and then replaced it with Jace",
+      "confidence": 0.96,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "A road",
+      "role": "main",
+      "startSeconds": 2966.8,
+      "evidence": "A road.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Path to Exile",
+      "spokenText": "path to exile",
+      "role": "incidental",
+      "startSeconds": 2969.14,
+      "evidence": "power creep path to exile",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "a road",
+      "role": "main",
+      "startSeconds": 2975.44,
+      "evidence": "And they did with a road.",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "the theorists",
+      "role": "incidental",
+      "startSeconds": 2988.64,
+      "evidence": "So I'm looking at you, the theorists.",
+      "confidence": 0.94,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "Erode",
+      "role": "main",
+      "startSeconds": 3002.82,
+      "evidence": "And now Erode is just slightly better",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "erode",
+      "role": "main",
+      "startSeconds": 3026.6,
+      "evidence": "I might have to erode it",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rampant Growth",
+      "spokenText": "rampant growth",
+      "role": "incidental",
+      "startSeconds": 3034.82,
+      "evidence": "fire it off as a rampant growth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "erode",
+      "role": "main",
+      "startSeconds": 3042.78,
+      "evidence": "erode. It does play pretty well.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "erode",
+      "role": "main",
+      "startSeconds": 3054.68,
+      "evidence": "they triggered this with an erode ramp",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Path to Exile",
+      "spokenText": "path to exile",
+      "role": "incidental",
+      "startSeconds": 3076.14,
+      "evidence": "Green doesn't need a path to exile",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wood Elves",
+      "spokenText": "wood elves",
+      "role": "incidental",
+      "startSeconds": 3092.12,
+      "evidence": "nuke your wood elves with it",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "eroding",
+      "role": "incidental",
+      "startSeconds": 3109.3,
+      "evidence": "Phil, as much as you like eroding",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Improvisation Capstone",
+      "spokenText": "Rob Capstone",
+      "role": "main",
+      "startSeconds": 3114.68,
+      "evidence": "Rob Capstone. What decks are you playing that one in?",
+      "confidence": 0.84,
+      "modelName": "Improv Capstone",
+      "catalogueConfidence": 0.883
+    },
+    {
+      "canonicalName": "Farewell",
+      "spokenText": "farewell",
+      "role": "incidental",
+      "startSeconds": 3130.84,
+      "evidence": "if they get nasty and like farewell",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Armageddon",
+      "spokenText": "Armageddon",
+      "role": "incidental",
+      "startSeconds": 3132.92,
+      "evidence": "or even Armageddon",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The One Ring",
+      "spokenText": "the one ring",
+      "role": "incidental",
+      "startSeconds": 3178.22,
+      "evidence": "the one ring isn't boring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omniscience",
+      "spokenText": "Omniscience",
+      "role": "incidental",
+      "startSeconds": 3251.38,
+      "evidence": "Is this not just Omniscience?",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omniscience",
+      "spokenText": "Omniscience",
+      "role": "incidental",
+      "startSeconds": 3252.56,
+      "evidence": "I hate Omniscience.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omniscience",
+      "spokenText": "Omniscience",
+      "role": "incidental",
+      "startSeconds": 3256.24,
+      "evidence": "Omniscience doesn't draw you cards.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omniscience",
+      "spokenText": "Omniscience",
+      "role": "incidental",
+      "startSeconds": 3257.6,
+      "evidence": "Apparently Omniscience draws you cards.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omniscience",
+      "spokenText": "omniscience",
+      "role": "incidental",
+      "startSeconds": 3258.9,
+      "evidence": "more than actual omniscience",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omniscience",
+      "spokenText": "omniscience",
+      "role": "incidental",
+      "startSeconds": 3261.18,
+      "evidence": "This is omniscience over time.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "the theorist Jace Bellerin",
+      "role": "main",
+      "startSeconds": 3268.92,
+      "evidence": "the same one I picked, the theorist Jace Bellerin",
+      "confidence": 0.97,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "Jace",
+      "role": "main",
+      "startSeconds": 3272.74,
+      "evidence": "our new Jace",
+      "confidence": 0.97,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "Jace",
+      "role": "main",
+      "startSeconds": 3287.04,
+      "evidence": "Let Jace drop and do it all.",
+      "confidence": 0.97,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "Jace",
+      "role": "main",
+      "startSeconds": 3298.22,
+      "evidence": "We've all had games with Jace",
+      "confidence": 0.97,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "a road",
+      "role": "incidental",
+      "startSeconds": 3379.82,
+      "evidence": "something like a road like a road",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "you wrote",
+      "role": "incidental",
+      "startSeconds": 3393.92,
+      "evidence": "you wrote to turn on your catch-up ramp",
+      "confidence": 0.77,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wave of Reckoning",
+      "spokenText": "Wave of Reckoning",
+      "role": "incidental",
+      "startSeconds": 3401.58,
+      "evidence": "Not Wave of Reckoning.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Winds of Abandon",
+      "spokenText": "Winds of Abandon",
+      "role": "incidental",
+      "startSeconds": 3409.34,
+      "evidence": "Winds of Abandon.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Winds of Abandon",
+      "spokenText": "Winds of Abandon",
+      "role": "incidental",
+      "startSeconds": 3411.48,
+      "evidence": "Winds of Abandon.",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "Jace",
+      "role": "main",
+      "startSeconds": 3427.5,
+      "evidence": "Gotta say about Jace, I played it",
+      "confidence": 0.97,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "The Theorist, Jace Beleren",
+      "spokenText": "jason",
+      "role": "main",
+      "startSeconds": 3450.06,
+      "evidence": "jason 4 though is brutal",
+      "confidence": 0.91,
+      "modelName": "Theorist Jace Beleren",
+      "catalogueConfidence": 0.868
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "soul ring",
+      "role": "incidental",
+      "startSeconds": 3457.22,
+      "evidence": "on 2 off a soul ring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sol Ring",
+      "spokenText": "soul ring",
+      "role": "incidental",
+      "startSeconds": 3461.28,
+      "evidence": "you kicked it off a soul ring",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "Witherbloom the Balancer",
+      "role": "main",
+      "startSeconds": 3527.36,
+      "evidence": "Witherbloom the Balancer I went with",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "Witherbloom the Balancer",
+      "role": "main",
+      "startSeconds": 3531.74,
+      "evidence": "Phil Witherbloom the Balancer.",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, the Limitless",
+      "spokenText": "Aisling",
+      "role": "main",
+      "startSeconds": 3533.46,
+      "evidence": "Krim Aisling.",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, the Limitless",
+      "spokenText": "Aisling",
+      "role": "main",
+      "startSeconds": 3535.12,
+      "evidence": "Which Aisling Krim?",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Commander Spock",
+      "spokenText": "Commander Spock",
+      "role": "main",
+      "startSeconds": 3547.22,
+      "evidence": "on the list. Commander Spock?",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, the Limitless",
+      "spokenText": "Ashley",
+      "role": "main",
+      "startSeconds": 3548.66,
+      "evidence": "Ashley? Witherblood?",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "Witherblood",
+      "role": "main",
+      "startSeconds": 3548.66,
+      "evidence": "Ashley? Witherblood?",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Commander Spock",
+      "spokenText": "Commander Spock",
+      "role": "main",
+      "startSeconds": 3557.02,
+      "evidence": "Commander Spock because",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, the Limitless",
+      "spokenText": "Ashley",
+      "role": "main",
+      "startSeconds": 3558.96,
+      "evidence": "everybody else picked Ashley and Witherblood",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "Witherblood",
+      "role": "main",
+      "startSeconds": 3558.96,
+      "evidence": "everybody else picked Ashley and Witherblood",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Commander Spock",
+      "spokenText": "Spock",
+      "role": "main",
+      "startSeconds": 3562.92,
+      "evidence": "Spock is really good.",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shock",
+      "spokenText": "Spock",
+      "role": "main",
+      "startSeconds": 3562.92,
+      "evidence": "Spock is really good",
+      "confidence": 0.7,
+      "modelName": "Spock",
+      "catalogueConfidence": 0.88
+    },
+    {
+      "canonicalName": "Commander Spock",
+      "spokenText": "Spock",
+      "role": "main",
+      "startSeconds": 3564.84,
+      "evidence": "that Spock is like",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shock",
+      "spokenText": "Spock",
+      "role": "main",
+      "startSeconds": 3564.84,
+      "evidence": "that Spock is like",
+      "confidence": 0.7,
+      "modelName": "Spock",
+      "catalogueConfidence": 0.88
+    },
+    {
+      "canonicalName": "Displacer Kitten",
+      "spokenText": "displacer kit",
+      "role": "incidental",
+      "startSeconds": 3618.28,
+      "evidence": "you have like a displacer kit",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lightning Greaves",
+      "spokenText": "lightning greaves",
+      "role": "incidental",
+      "startSeconds": 3625.14,
+      "evidence": "you put a lightning greaves on him",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Shock",
+      "spokenText": "Spock",
+      "role": "main",
+      "startSeconds": 3645.7,
+      "evidence": "but it's still Spock",
+      "confidence": 0.65,
+      "modelName": "Spock",
+      "catalogueConfidence": 0.88
+    },
+    {
+      "canonicalName": "Shock",
+      "spokenText": "Spock",
+      "role": "main",
+      "startSeconds": 3648.1,
+      "evidence": "Just clearly Spock",
+      "confidence": 0.65,
+      "modelName": "Spock",
+      "catalogueConfidence": 0.88
+    },
+    {
+      "canonicalName": "Ashling, the Limitless",
+      "spokenText": "Ashling",
+      "role": "main",
+      "startSeconds": 3701.72,
+      "evidence": "you went with Ashling",
+      "confidence": 0.97,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, the Limitless",
+      "spokenText": "Ashling",
+      "role": "main",
+      "startSeconds": 3705.26,
+      "evidence": "strongest commander of the year tell us about Ashling",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, the Limitless",
+      "spokenText": "Ashling",
+      "role": "main",
+      "startSeconds": 3711.62,
+      "evidence": "took the Ashling pre-con out of the box",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Ur-Dragon",
+      "spokenText": "Erdrag",
+      "role": "incidental",
+      "startSeconds": 3824.86,
+      "evidence": "chasing down Yerstola and Erdrag",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yerstola",
+      "role": "incidental",
+      "startSeconds": 3824.86,
+      "evidence": "chasing down Yerstola and Erdrag",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Y'shtola, Night's Blessed",
+      "spokenText": "Yerstola",
+      "role": "incidental",
+      "startSeconds": 3832.64,
+      "evidence": "the thing with Yerstola is that it just rewards you",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Smothering Tithe",
+      "spokenText": "smothering tithe",
+      "role": "incidental",
+      "startSeconds": 3836.34,
+      "evidence": "you played smothering tithe",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, the Limitless",
+      "spokenText": "ashling",
+      "role": "main",
+      "startSeconds": 3842.54,
+      "evidence": "ashling is like no you have to focus on on elementals",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Lamentation",
+      "spokenText": "Lamentation",
+      "role": "incidental",
+      "startSeconds": 3872.34,
+      "evidence": "things like Lamentation",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, Flame Dancer",
+      "spokenText": "the other Aisling",
+      "role": "incidental",
+      "startSeconds": 3899.44,
+      "evidence": "I do think the other Aisling is stronger though",
+      "confidence": 0.96,
+      "modelName": "Ashling, Rekindled",
+      "catalogueConfidence": 0.86
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "Witherboom the Balancer",
+      "role": "main",
+      "startSeconds": 3907.1,
+      "evidence": "I put down Witherboom the Balancer",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, Flame Dancer",
+      "spokenText": "Aisling rekindled",
+      "role": "main",
+      "startSeconds": 3910.44,
+      "evidence": "My second one I put down was Aisling rekindled",
+      "confidence": 0.99,
+      "modelName": "Ashling, Rekindled",
+      "catalogueConfidence": 0.86
+    },
+    {
+      "canonicalName": "Ashling, Flame Dancer",
+      "spokenText": "Ashling rekindled",
+      "role": "main",
+      "startSeconds": 3927.52,
+      "evidence": "Ashling rekindled 40% win rate",
+      "confidence": 0.99,
+      "modelName": "Ashling, Rekindled",
+      "catalogueConfidence": 0.86
+    },
+    {
+      "canonicalName": "Narset, Enlightened Master",
+      "spokenText": "Narsa and Layton Master",
+      "role": "incidental",
+      "startSeconds": 3944.48,
+      "evidence": "Narsa and Layton Master is the top overall",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Sanar, Innovative First-Year",
+      "spokenText": "Sanar, innovative first year",
+      "role": "incidental",
+      "startSeconds": 3952.18,
+      "evidence": "technically Sanar, innovative first year",
+      "confidence": 0.76,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Ashling, Flame Dancer",
+      "spokenText": "ashley rekindled",
+      "role": "main",
+      "startSeconds": 3961.32,
+      "evidence": "ashley rekindled 40 win rate",
+      "confidence": 0.99,
+      "modelName": "Ashling, Rekindled",
+      "catalogueConfidence": 0.86
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "witherbloom the balancer",
+      "role": "main",
+      "startSeconds": 3975.88,
+      "evidence": "phil witherbloom the balancer we both had this",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "witherbloom",
+      "role": "main",
+      "startSeconds": 3982,
+      "evidence": "tell us about witherbloom",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "Rhythm Loom",
+      "role": "main",
+      "startSeconds": 4002.4,
+      "evidence": "not related to Rhythm Loom though",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dack Fayden",
+      "spokenText": "duck faden",
+      "role": "incidental",
+      "startSeconds": 4026.82,
+      "evidence": "duck faden or something is better",
+      "confidence": 0.8,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "Witherbloom",
+      "role": "main",
+      "startSeconds": 4041.24,
+      "evidence": "Witherbloom is so turbocharged",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "Witherbloom",
+      "role": "main",
+      "startSeconds": 4075.34,
+      "evidence": "target removed for Witherbloom",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Witherbloom, the Balancer",
+      "spokenText": "Witherbloom",
+      "role": "main",
+      "startSeconds": 4077.96,
+      "evidence": "If you kill Witherbloom",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The End",
+      "spokenText": "the Sentry",
+      "role": "main",
+      "startSeconds": 4196.34,
+      "evidence": "But the Sentry, you know, the mono white 5-5-4 mana",
+      "confidence": 0.75,
+      "modelName": "The Sentry",
+      "catalogueConfidence": 0.891
+    },
+    {
+      "canonicalName": "The End",
+      "spokenText": "sentry",
+      "role": "main",
+      "startSeconds": 4214.46,
+      "evidence": "because your sentry is, like",
+      "confidence": 0.75,
+      "modelName": "The Sentry",
+      "catalogueConfidence": 0.891
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "a road",
+      "role": "incidental",
+      "startSeconds": 4218.32,
+      "evidence": "you get to play a road in the deck",
+      "confidence": 0.7,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Daredevil, Fearless Fighter",
+      "spokenText": "Daredevil, Fearless Fighter",
+      "role": "main",
+      "startSeconds": 4228.72,
+      "evidence": "really fun ones like Daredevil, Fearless Fighter",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Daredevil, Fearless Fighter",
+      "spokenText": "Daredevil",
+      "role": "main",
+      "startSeconds": 4239.62,
+      "evidence": "Whenever Daredevil attacks",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Daredevil, Fearless Fighter",
+      "spokenText": "Daredevil",
+      "role": "main",
+      "startSeconds": 4250.02,
+      "evidence": "Daredevil deals that much damage to target opponent",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goldnight Castigator",
+      "spokenText": "Gold Knight Castigator",
+      "role": "incidental",
+      "startSeconds": 4260.04,
+      "evidence": "getting Gold Knight Castigator",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Goldnight Castigator",
+      "spokenText": "Gold Knight Castigator",
+      "role": "incidental",
+      "startSeconds": 4265.08,
+      "evidence": "with Gold Knight Castigator feels so good",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doctor Doom",
+      "spokenText": "Doctor Doom",
+      "role": "main",
+      "startSeconds": 4271.8,
+      "evidence": "then it's like Doctor Doom",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doctor Doom",
+      "spokenText": "Doctor Doom",
+      "role": "main",
+      "startSeconds": 4280.96,
+      "evidence": "the Doctor Doom deck is the most decision points",
+      "confidence": 0.75,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Crucible of Worlds",
+      "spokenText": "Crucible Worlds",
+      "role": "incidental",
+      "startSeconds": 4295.72,
+      "evidence": "you play like Crucible Worlds",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Wastes",
+      "spokenText": "the Wasp",
+      "role": "main",
+      "startSeconds": 4302.3,
+      "evidence": "there's also the Wasp, the blue one",
+      "confidence": 0.65,
+      "modelName": "Wasp",
+      "catalogueConfidence": 0.825
+    },
+    {
+      "canonicalName": "Wastes",
+      "spokenText": "the Jumpstart Wasp",
+      "role": "main",
+      "startSeconds": 4308.06,
+      "evidence": "the Jumpstart Wasp",
+      "confidence": 0.65,
+      "modelName": "Wasp",
+      "catalogueConfidence": 0.825
+    },
+    {
+      "canonicalName": "Meishin, the Mind Cage",
+      "spokenText": "Meish in the Mine Cage",
+      "role": "incidental",
+      "startSeconds": 4331.36,
+      "evidence": "Meish in the Mine Cage",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Meishin, the Mind Cage",
+      "spokenText": "Meish in the Mine Cage",
+      "role": "incidental",
+      "startSeconds": 4333.26,
+      "evidence": "I play Meish in the Mine Cage in that",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Alexander, Ship's Fool",
+      "spokenText": "Alexander Ship's Fool",
+      "role": "main",
+      "startSeconds": 4353.24,
+      "evidence": "Special shout-out to Alexander Ship's Fool",
+      "confidence": 0.85,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Itazura, Lingering Wick",
+      "spokenText": "Itazura Lingering Wick",
+      "role": "main",
+      "startSeconds": 4365.18,
+      "evidence": "Itazura Lingering Wick",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dack Fayden",
+      "spokenText": "dak faden",
+      "role": "incidental",
+      "startSeconds": 4427.36,
+      "evidence": "very similar to like dak faden",
+      "confidence": 0.8,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Remand",
+      "spokenText": "remand",
+      "role": "incidental",
+      "startSeconds": 4436.3,
+      "evidence": "could remand your own spell",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Beorn the Fierce",
+      "spokenText": "Beyond the Fierce",
+      "role": "main",
+      "startSeconds": 4472.66,
+      "evidence": "I had to pick Beyond the Fierce",
+      "confidence": 0.97,
+      "modelName": "Beorn, the Fierce",
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Zinnia, Valley's Voice",
+      "spokenText": "Zinnia",
+      "role": "incidental",
+      "startSeconds": 4476.98,
+      "evidence": "Zinnia. So this one came out",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Beorn the Fierce",
+      "spokenText": "Beyond the Fears",
+      "role": "main",
+      "startSeconds": 4480.8,
+      "evidence": "the other one is Beyond the Fears",
+      "confidence": 0.97,
+      "modelName": "Beorn, the Fierce",
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grizzly Bears",
+      "spokenText": "Grizzly Bears",
+      "role": "incidental",
+      "startSeconds": 4496.68,
+      "evidence": "even if I play Grizzly Bears",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Berserk",
+      "spokenText": "Berserk",
+      "role": "incidental",
+      "startSeconds": 4507.64,
+      "evidence": "if I win it's with Berserk",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Unnatural Growth",
+      "spokenText": "unnatural growth",
+      "role": "incidental",
+      "startSeconds": 4511.68,
+      "evidence": "unnatural growth thing",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grizzly Bears",
+      "spokenText": "grizzly bears",
+      "role": "incidental",
+      "startSeconds": 4550.48,
+      "evidence": "I play grizzly bears",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vaultborn Tyrant",
+      "spokenText": "Valdborn Tyrant",
+      "role": "incidental",
+      "startSeconds": 4554.92,
+      "evidence": "It is a Valdborn Tyrant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Vaultborn Tyrant",
+      "spokenText": "Valdborn Tyrant",
+      "role": "incidental",
+      "startSeconds": 4559.56,
+      "evidence": "I don't agree with Valdborn Tyrant",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Surrak and Goreclaw",
+      "spokenText": "Surrogant Warclaw",
+      "role": "incidental",
+      "startSeconds": 4563.02,
+      "evidence": "Surrogant Warclaw is the most expensive bear",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Beorn the Fierce",
+      "spokenText": "Beyond",
+      "role": "main",
+      "startSeconds": 4583.94,
+      "evidence": "Beyond would give trample",
+      "confidence": 0.97,
+      "modelName": "Beorn, the Fierce",
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Bosco, Just a Bear",
+      "spokenText": "Bosco just a bear",
+      "role": "incidental",
+      "startSeconds": 4586.82,
+      "evidence": "Bosco just a bear",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Beorn's Hospitality",
+      "spokenText": "Beyond reluctant host",
+      "role": "incidental",
+      "startSeconds": 4588.18,
+      "evidence": "Beyond reluctant host",
+      "confidence": 0.95,
+      "modelName": "Beorn, Reluctant Host",
+      "catalogueConfidence": 0.83
+    },
+    {
+      "canonicalName": "Striped Bears",
+      "spokenText": "striped bear",
+      "role": "incidental",
+      "startSeconds": 4590.68,
+      "evidence": "striped bear",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Grizzly Bears",
+      "spokenText": "grizzly bear",
+      "role": "incidental",
+      "startSeconds": 4591.6,
+      "evidence": "grizzly bear",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Werebear",
+      "spokenText": "werebear",
+      "role": "incidental",
+      "startSeconds": 4596.96,
+      "evidence": "werebear",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Beorn the Fierce",
+      "spokenText": "Beyond",
+      "role": "main",
+      "startSeconds": 4600.92,
+      "evidence": "And then Beyond makes them great",
+      "confidence": 0.97,
+      "modelName": "Beorn, the Fierce",
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Loot, Exuberant Explorer",
+      "spokenText": "Luke",
+      "role": "incidental",
+      "startSeconds": 4620.96,
+      "evidence": "Also, Luke looks like a bear",
+      "confidence": 0.58,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dack Fayden",
+      "spokenText": "deck Faden",
+      "role": "incidental",
+      "startSeconds": 4630.32,
+      "evidence": "Initially, I had the deck Faden",
+      "confidence": 0.8,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whtz, the Bibliophile",
+      "spokenText": "Wits the Bibliophile",
+      "role": "main",
+      "startSeconds": 4644.44,
+      "evidence": "specifically Wits the Bibliophile",
+      "confidence": 0.95,
+      "modelName": "Wits, the Bibliophile",
+      "catalogueConfidence": 0.9
+    },
+    {
+      "canonicalName": "Battle of Wits",
+      "spokenText": "Battle of the Wits",
+      "role": "incidental",
+      "startSeconds": 4648.48,
+      "evidence": "you can win with Battle of the Wits",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Battle of Wits",
+      "spokenText": "Battle of the Wits",
+      "role": "incidental",
+      "startSeconds": 4668.1,
+      "evidence": "win with something like Battle of the Wits",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Whtz, the Bibliophile",
+      "spokenText": "Wits",
+      "role": "main",
+      "startSeconds": 4680.38,
+      "evidence": "Wits or Chaos Tomer?",
+      "confidence": 0.95,
+      "modelName": "Wits, the Bibliophile",
+      "catalogueConfidence": 0.9
+    },
+    {
+      "canonicalName": "Whtz, the Bibliophile",
+      "spokenText": "wits",
+      "role": "main",
+      "startSeconds": 4684.38,
+      "evidence": "wits. I'll do wits",
+      "confidence": 0.95,
+      "modelName": "Wits, the Bibliophile",
+      "catalogueConfidence": 0.9
+    },
+    {
+      "canonicalName": "One with Nothing",
+      "spokenText": "One With Nothing",
+      "role": "incidental",
+      "startSeconds": 4694.48,
+      "evidence": "The One With Nothing Award",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Dream Harvest",
+      "spokenText": "dream harvest",
+      "role": "main",
+      "startSeconds": 4713.94,
+      "evidence": "dream harvest oh yeah it's a seven mana",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Etali, Primal Storm",
+      "spokenText": "Itali",
+      "role": "incidental",
+      "startSeconds": 4757.58,
+      "evidence": "basically like a Dimir Itali",
+      "confidence": 0.85,
+      "modelName": "Etali, Primal Conqueror",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Etali, Primal Storm",
+      "spokenText": "Itali",
+      "role": "incidental",
+      "startSeconds": 4760.6,
+      "evidence": "It's a Dimir Itali and a sorcery",
+      "confidence": 0.85,
+      "modelName": "Etali, Primal Conqueror",
+      "catalogueConfidence": 0.903
+    },
+    {
+      "canonicalName": "Lich's Relic",
+      "spokenText": "Lich's Relic",
+      "role": "main",
+      "startSeconds": 4785.9,
+      "evidence": "I'm going with Lich's Relic",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza's Saga",
+      "spokenText": "Urza Saga",
+      "role": "incidental",
+      "startSeconds": 4833.12,
+      "evidence": "Urza Saga",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza's Saga",
+      "spokenText": "Urza Saga",
+      "role": "incidental",
+      "startSeconds": 4835.52,
+      "evidence": "Urza Saga",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Urza's Saga",
+      "spokenText": "Urza Saga",
+      "role": "incidental",
+      "startSeconds": 4840.78,
+      "evidence": "Urza Saga specific",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Tezzeret the Seeker",
+      "spokenText": "Tezzeret",
+      "role": "incidental",
+      "startSeconds": 4843.2,
+      "evidence": "you have like Tezzeret",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Trinket Mage",
+      "spokenText": "Trinket Mage",
+      "role": "incidental",
+      "startSeconds": 4848.68,
+      "evidence": "Trinket Mage",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "The Necrobloom",
+      "spokenText": "Necroboom",
+      "role": "incidental",
+      "startSeconds": 4915.02,
+      "evidence": "it's also in my Necroboom deck",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Student of Warfare",
+      "spokenText": "Studius first tier",
+      "role": "main",
+      "startSeconds": 4918.58,
+      "evidence": "it is Studius first tier",
+      "confidence": 0.94,
+      "modelName": "Studious First-Year",
+      "catalogueConfidence": 0.82
+    },
+    {
+      "canonicalName": "Rampant Growth",
+      "spokenText": "rampant growth",
+      "role": "incidental",
+      "startSeconds": 4940.36,
+      "evidence": "spell is straight up rampant growth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rampant Growth",
+      "spokenText": "rampant growth",
+      "role": "incidental",
+      "startSeconds": 4943.82,
+      "evidence": "turn 2 you rampant growth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Flare of Cultivation",
+      "spokenText": "flare of cultivation",
+      "role": "incidental",
+      "startSeconds": 4950.84,
+      "evidence": "flare of cultivation sacrifice",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cultivate",
+      "spokenText": "cultivate",
+      "role": "incidental",
+      "startSeconds": 4952.62,
+      "evidence": "it and cultivate",
+      "confidence": 0.9,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Cultivate",
+      "spokenText": "cultivated",
+      "role": "incidental",
+      "startSeconds": 4958.22,
+      "evidence": "cultivated and rampant growth",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rampant Growth",
+      "spokenText": "rampant growth",
+      "role": "incidental",
+      "startSeconds": 4958.22,
+      "evidence": "cultivated and rampant growth",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Eldritch Evolution",
+      "spokenText": "Eldritch Evolution",
+      "role": "incidental",
+      "startSeconds": 4972.2,
+      "evidence": "Evolutionary Leap or Eldritch Evolution",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Evolutionary Leap",
+      "spokenText": "Evolutionary Leap",
+      "role": "incidental",
+      "startSeconds": 4972.2,
+      "evidence": "Evolutionary Leap or Eldritch Evolution",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Rampant Growth",
+      "spokenText": "rapid growth",
+      "role": "incidental",
+      "startSeconds": 4985.94,
+      "evidence": "blinked to get the rapid growth back",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mind into Matter",
+      "spokenText": "mine didn't matter",
+      "role": "main",
+      "startSeconds": 5013.48,
+      "evidence": "mine didn't matter it's simic in x for a sorcery",
+      "confidence": 0.88,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Growth Spiral",
+      "spokenText": "gross spiral",
+      "role": "incidental",
+      "startSeconds": 5028.7,
+      "evidence": "a bad gross spiral effect",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Growth Spiral",
+      "spokenText": "gross spire",
+      "role": "incidental",
+      "startSeconds": 5033.1,
+      "evidence": "you get like a real gross spire",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Maelstrom Wanderer",
+      "spokenText": "Maelstrom Wanderer",
+      "role": "incidental",
+      "startSeconds": 5089.56,
+      "evidence": "my Maelstrom Wanderer deck",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Omnath, Locus of Rage",
+      "spokenText": "Omnath",
+      "role": "incidental",
+      "startSeconds": 5097.64,
+      "evidence": "in Omnath, I don't have room for this",
+      "confidence": 0.6,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Explore",
+      "spokenText": "explored",
+      "role": "incidental",
+      "startSeconds": 5105.12,
+      "evidence": "the floor is just explored without a draw",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Darksteel Angel",
+      "spokenText": "dark steel angel",
+      "role": "main",
+      "startSeconds": 5151.64,
+      "evidence": "dark steel angel nine mana colorless artifact creature angel",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Platinum Angel",
+      "spokenText": "Platinum Angel",
+      "role": "incidental",
+      "startSeconds": 5170.6,
+      "evidence": "Platinum Angel. It costs a little bit more",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Platinum Angel",
+      "spokenText": "Platinum Angel",
+      "role": "incidental",
+      "startSeconds": 5177.64,
+      "evidence": "I said Platinum Angel is overhyped",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Princess Yue",
+      "spokenText": "princess ua",
+      "role": "incidental",
+      "startSeconds": 5223.9,
+      "evidence": "i put it in princess ua",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Princess Yue",
+      "spokenText": "ua",
+      "role": "incidental",
+      "startSeconds": 5242.02,
+      "evidence": "your ua deck tomer",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fateful Discovery",
+      "spokenText": "Faithful Discovery",
+      "role": "main",
+      "startSeconds": 5266.08,
+      "evidence": "here. Faithful Discovery",
+      "confidence": 0.78,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Germination Practicum",
+      "spokenText": "Germination Practicum",
+      "role": "main",
+      "startSeconds": 5293.3,
+      "evidence": "Well, Germination Practicum",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "A road",
+      "role": "main",
+      "startSeconds": 5357.08,
+      "evidence": "A road. Hey",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "a road",
+      "role": "main",
+      "startSeconds": 5358.94,
+      "evidence": "I was wrong about a road in Standard",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "a road",
+      "role": "main",
+      "startSeconds": 5361.06,
+      "evidence": "I was wrong about a road in Commander",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fateful Discovery",
+      "spokenText": "Fateful Discovery",
+      "role": "main",
+      "startSeconds": 5403.2,
+      "evidence": "Fateful Discovery was the biggest one",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "Erode",
+      "role": "main",
+      "startSeconds": 5421.62,
+      "evidence": "I would also say Erode",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Fateful Discovery",
+      "spokenText": "Faithful Discovery",
+      "role": "main",
+      "startSeconds": 5437.7,
+      "evidence": "Faithful Discovery was by far the biggest one I missed on",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Erode",
+      "spokenText": "erode",
+      "role": "main",
+      "startSeconds": 5448.08,
+      "evidence": "i got a shout out erode as well",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kinscaer Sentry",
+      "spokenText": "kim's gear sentry",
+      "role": "main",
+      "startSeconds": 5455.12,
+      "evidence": "kim's gear sentry it's a cheat in the play",
+      "confidence": 0.92,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Way of the Pyromancer",
+      "spokenText": "way of the pyromancer",
+      "role": "main",
+      "startSeconds": 5490.42,
+      "evidence": "way of the pyromancer I thought I underestimated",
+      "confidence": 0.65,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Way of the Pyromancer",
+      "spokenText": "way of the Firemancer",
+      "role": "main",
+      "startSeconds": 5527.58,
+      "evidence": "That's a way of the Firemancer",
+      "confidence": 0.62,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mind Stone",
+      "spokenText": "mindstone",
+      "role": "incidental",
+      "startSeconds": 5540.58,
+      "evidence": "a pseudo-mindstone",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mind Stone",
+      "spokenText": "mindstone",
+      "role": "incidental",
+      "startSeconds": 5548.88,
+      "evidence": "It acts like a mindstone",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mind Stone",
+      "spokenText": "mindstone",
+      "role": "incidental",
+      "startSeconds": 5551.14,
+      "evidence": "A mindstone",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Clive's Hideaway",
+      "spokenText": "Clyde",
+      "role": "incidental",
+      "startSeconds": 5556.1,
+      "evidence": "I have it in Clyde because it's a devotion to red",
+      "confidence": 0.88,
+      "modelName": "Clive, Ifrit's Dominant",
+      "catalogueConfidence": 0.819
+    },
+    {
+      "canonicalName": "Doppelgang",
+      "spokenText": "doppelganger",
+      "role": "incidental",
+      "startSeconds": 5590.02,
+      "evidence": "the doppelganger award for the most fun card",
+      "confidence": 0.91,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thor, God of Thunder",
+      "spokenText": "Thor ... the God of Thunder",
+      "role": "main",
+      "startSeconds": 5614.62,
+      "evidence": "I also love Thor as a commander ... the God of Thunder",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Blasphemous Act",
+      "spokenText": "blast axe",
+      "role": "incidental",
+      "startSeconds": 5635.82,
+      "evidence": "getting a blast axe somebody",
+      "confidence": 0.93,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Thor, God of Thunder",
+      "spokenText": "Thor",
+      "role": "main",
+      "startSeconds": 5637.86,
+      "evidence": "having Thor be indestructible",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "King Crab",
+      "spokenText": "King T'Challa",
+      "role": "main",
+      "startSeconds": 5643.76,
+      "evidence": "I love King T'Challa",
+      "confidence": 0.98,
+      "modelName": "King T'Challa",
+      "catalogueConfidence": 0.863
+    },
+    {
+      "canonicalName": "Thor, God of Thunder",
+      "spokenText": "Thor",
+      "role": "main",
+      "startSeconds": 5697.18,
+      "evidence": "Thor is like",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Kefka, Dancing Mad",
+      "spokenText": "Kefka",
+      "role": "incidental",
+      "startSeconds": 5703.94,
+      "evidence": "It reminds me a little bit of Kefka",
+      "confidence": 0.99,
+      "modelName": "Kefka, Court Mage",
+      "catalogueConfidence": 0.821
+    },
+    {
+      "canonicalName": "Thor, God of Thunder",
+      "spokenText": "Thor",
+      "role": "main",
+      "startSeconds": 5723.08,
+      "evidence": "Thor might be my favorite card from the Marvel set",
+      "confidence": 0.96,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Improvisation Capstone",
+      "spokenText": "improvisation capstone",
+      "role": "main",
+      "startSeconds": 5739,
+      "evidence": "improvisation capstone again. It's back",
+      "confidence": 0.95,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "caretaker's talent",
+      "role": "incidental",
+      "startSeconds": 5752.76,
+      "evidence": "It doesn't trigger a caretaker's talent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "caretaker's talent",
+      "role": "incidental",
+      "startSeconds": 5757.1,
+      "evidence": "It casts a caretaker's talent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "Caretaker's talent",
+      "role": "incidental",
+      "startSeconds": 5760.88,
+      "evidence": "Yeah. Caretaker's talent",
+      "confidence": 1,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Caretaker's Talent",
+      "spokenText": "caretaker's",
+      "role": "incidental",
+      "startSeconds": 5763.02,
+      "evidence": "makes a token to trigger the caretaker's",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mirrorform",
+      "spokenText": "mirror form",
+      "role": "main",
+      "startSeconds": 5773.6,
+      "evidence": "My pick was a very clean, easy mirror form",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mirrorform",
+      "spokenText": "mirror form",
+      "role": "main",
+      "startSeconds": 5776.2,
+      "evidence": "We already talked about mirror form",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Doppelgang",
+      "spokenText": "doppelganger",
+      "role": "incidental",
+      "startSeconds": 5780.66,
+      "evidence": "the closest thing to an actual doppelganger this year",
+      "confidence": 0.94,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mirrorform",
+      "spokenText": "mirror form",
+      "role": "main",
+      "startSeconds": 5788.02,
+      "evidence": "Tomer, you had mirror form",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mirrorform",
+      "spokenText": "mirror form",
+      "role": "main",
+      "startSeconds": 5793.16,
+      "evidence": "mirror form is the correct choice",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Mirrorform",
+      "spokenText": "Mirror Forb",
+      "role": "main",
+      "startSeconds": 5797.84,
+      "evidence": "I already said Mirror Forb",
+      "confidence": 0.98,
+      "catalogueConfidence": 1
+    },
+    {
+      "canonicalName": "Brazen Bluff",
+      "spokenText": "Brazen Bluff",
+      "role": "main",
+      "startSeconds": 5802.64,
+      "evidence": "And I think it's Brazen Bluff",
+      "confidence": 0.99,
+      "catalogueConfidence": 1
+    }
+  ],
+  "mainCards": [
+    "Alexander, Ship's Fool",
+    "Ashling, Flame Dancer",
+    "Ashling, the Limitless",
+    "Beorn the Fierce",
+    "Bitterbloom Bearer",
+    "Brazen Bluff",
+    "Commander Spock",
+    "Daredevil, Fearless Fighter",
+    "Darksteel Angel",
+    "Doctor Doom",
+    "Dream Harvest",
+    "Erode",
+    "Fateful Discovery",
+    "Germination Practicum",
+    "Gleaming Splendor",
+    "Improvisation Capstone",
+    "Itazura, Lingering Wick",
+    "King Crab",
+    "Kinscaer Sentry",
+    "Lich's Relic",
+    "Mind into Matter",
+    "Mirrorform",
+    "Molecule Man",
+    "Patriot, Shield Wielder",
+    "Perilous Snare",
+    "Primal Witchstalker",
+    "Shock",
+    "Spock, Voice of Reason",
+    "Student of Warfare",
+    "The End",
+    "The Naked Time",
+    "The Thanos-Copter",
+    "The Theorist, Jace Beleren",
+    "The Vision",
+    "Thor, God of Thunder",
+    "Verdant Kraken",
+    "Wastes",
+    "Way of the Pyromancer",
+    "Whtz, the Bibliophile",
+    "Witherbloom, the Balancer"
+  ],
+  "incidentalCards": [
+    "Academy Manufactor",
+    "Ancient Silver Dragon",
+    "Armageddon",
+    "Battle of Wits",
+    "Belladonna Took",
+    "Beorn's Hospitality",
+    "Berserk",
+    "Bitterblossom",
+    "Blasphemous Act",
+    "Blossoming Bogbeast",
+    "Bosco, Just a Bear",
+    "Caretaker's Talent",
+    "Clive's Hideaway",
+    "Craterhoof Behemoth",
+    "Crucible of Worlds",
+    "Cultivate",
+    "Dack Fayden",
+    "Displacer Kitten",
+    "Doppelgang",
+    "Eldritch Evolution",
+    "Elvish Rejuvenator",
+    "Erinis, Gloom Stalker",
+    "Etali, Primal Storm",
+    "Euroakus",
+    "Evolutionary Leap",
+    "Explore",
+    "Farewell",
+    "Flare of Cultivation",
+    "Flickering Hound",
+    "Goldnight Castigator",
+    "Grizzly Bears",
+    "Growth Spiral",
+    "Jace's Machinations",
+    "Jackal, Genius Geneticist",
+    "Jadar, Ghoulcaller of Nephalia",
+    "Jhoira, Weatherlight Captain",
+    "Kefka, Dancing Mad",
+    "Lamentation",
+    "Lifeline",
+    "Lightning Greaves",
+    "Lonis, Cryptozoologist",
+    "Loot, Exuberant Explorer",
+    "Lore Broker",
+    "Maelstrom Wanderer",
+    "Meishin, the Mind Cage",
+    "Mind Stone",
+    "Mjölnir, Hammer of Thor",
+    "Narset, Enlightened Master",
+    "Necropotence",
+    "Norn's Dominion",
+    "Omnath, Locus of Creation",
+    "Omnath, Locus of Rage",
+    "Omniscience",
+    "One with Nothing",
+    "Ouroboroid",
+    "Overwrite the Multiverse",
+    "Path to Exile",
+    "Pizza Parlor",
+    "Platinum Angel",
+    "Princess Yue",
+    "Queen's Agent",
+    "Rampant Growth",
+    "Regress",
+    "Remand",
+    "Rhystic Study",
+    "Sanar, Innovative First-Year",
+    "Satyr Wayfinder",
+    "Sauté",
+    "Scion of Halaster",
+    "Secret Rendezvous",
+    "Shadow Urchin",
+    "Smothering Tithe",
+    "Sol Ring",
+    "Sophia, Dogged Detective",
+    "Springheart Nantuko",
+    "Striped Bears",
+    "Superior Spider-Man",
+    "Surrak and Goreclaw",
+    "Sword of Fire and Ice",
+    "Sword of Kaldra",
+    "Sword of War and Peace",
+    "Teferi's Protection",
+    "Temple of the False God",
+    "Tendershoot Dryad",
+    "Terror of the Peaks",
+    "Tezzeret the Seeker",
+    "The Mind Stone",
+    "The Necrobloom",
+    "The One Ring",
+    "The Sackville-Bagginses",
+    "The Ur-Dragon",
+    "Thirst",
+    "Timesifter",
+    "Tireless Tracker",
+    "Trinket Mage",
+    "Twinflame Tyrant",
+    "Unearth",
+    "Unnatural Growth",
+    "Urza's Saga",
+    "Vaultborn Tyrant",
+    "Vivi Ornitier",
+    "Wave of Reckoning",
+    "Werebear",
+    "Wilhelt, the Rotcleaver",
+    "Winds of Abandon",
+    "Wood Elves",
+    "Y'shtola, Night's Blessed",
+    "Zinnia, Valley's Voice"
+  ],
+  "runtime": "local-codex-cli",
+  "authentication": "chatgpt-subscription",
+  "resolution": {
+    "catalogueNames": 35616,
+    "correctedMentions": 68,
+    "unresolvedMentions": [
+      {
+        "canonicalName": "Q",
+        "spokenText": "q",
+        "role": "incidental",
+        "startSeconds": 5861.4,
+        "evidence": "the one time i had it was off of q",
+        "confidence": 0.7
+      },
+      {
+        "canonicalName": "Q",
+        "spokenText": "q",
+        "role": "main",
+        "startSeconds": 5868.88,
+        "evidence": "q would also be my list of ... most fun cards",
+        "confidence": 0.7
+      }
+    ]
+  },
+  "validation": {
+    "matchedMainCards": [
+      "Alexander, Ship's Fool",
+      "Ashling, Flame Dancer",
+      "Ashling, the Limitless",
+      "Beorn the Fierce",
+      "Bitterbloom Bearer",
+      "Brazen Bluff",
+      "Commander Spock",
+      "Daredevil, Fearless Fighter",
+      "Darksteel Angel",
+      "Doctor Doom",
+      "Dream Harvest",
+      "Erode",
+      "Fateful Discovery",
+      "Germination Practicum",
+      "Gleaming Splendor",
+      "Improvisation Capstone",
+      "Itazura, Lingering Wick",
+      "King Crab",
+      "Kinscaer Sentry",
+      "Lich's Relic",
+      "Mind into Matter",
+      "Mirrorform",
+      "Molecule Man",
+      "Patriot, Shield Wielder",
+      "Perilous Snare",
+      "Primal Witchstalker",
+      "Shock",
+      "Spock, Voice of Reason",
+      "Student of Warfare",
+      "The Naked Time",
+      "The Thanos-Copter",
+      "The Theorist, Jace Beleren",
+      "The Vision",
+      "Thor, God of Thunder",
+      "Verdant Kraken",
+      "Wastes",
+      "Way of the Pyromancer",
+      "Whtz, the Bibliophile",
+      "Witherbloom, the Balancer"
+    ],
+    "unmatchedMainCards": [
+      "The End"
+    ],
+    "matchedIncidentalCards": [
+      "Academy Manufactor",
+      "Ancient Silver Dragon",
+      "Armageddon",
+      "Battle of Wits",
+      "Belladonna Took",
+      "Beorn's Hospitality",
+      "Berserk",
+      "Bitterblossom",
+      "Blasphemous Act",
+      "Blossoming Bogbeast",
+      "Bosco, Just a Bear",
+      "Caretaker's Talent",
+      "Clive's Hideaway",
+      "Craterhoof Behemoth",
+      "Crucible of Worlds",
+      "Cultivate",
+      "Dack Fayden",
+      "Displacer Kitten",
+      "Doppelgang",
+      "Eldritch Evolution",
+      "Elvish Rejuvenator",
+      "Erinis, Gloom Stalker",
+      "Etali, Primal Storm",
+      "Euroakus",
+      "Evolutionary Leap",
+      "Explore",
+      "Farewell",
+      "Flare of Cultivation",
+      "Flickering Hound",
+      "Goldnight Castigator",
+      "Grizzly Bears",
+      "Growth Spiral",
+      "Jace's Machinations",
+      "Jackal, Genius Geneticist",
+      "Jadar, Ghoulcaller of Nephalia",
+      "Jhoira, Weatherlight Captain",
+      "Kefka, Dancing Mad",
+      "Lamentation",
+      "Lifeline",
+      "Lightning Greaves",
+      "Lonis, Cryptozoologist",
+      "Loot, Exuberant Explorer",
+      "Lore Broker",
+      "Maelstrom Wanderer",
+      "Meishin, the Mind Cage",
+      "Mind Stone",
+      "Mjölnir, Hammer of Thor",
+      "Narset, Enlightened Master",
+      "Necropotence",
+      "Norn's Dominion",
+      "Omnath, Locus of Creation",
+      "Omnath, Locus of Rage",
+      "Omniscience",
+      "One with Nothing",
+      "Ouroboroid",
+      "Overwrite the Multiverse",
+      "Path to Exile",
+      "Pizza Parlor",
+      "Platinum Angel",
+      "Princess Yue",
+      "Queen's Agent",
+      "Regress",
+      "Remand",
+      "Rhystic Study",
+      "Sanar, Innovative First-Year",
+      "Satyr Wayfinder",
+      "Sauté",
+      "Scion of Halaster",
+      "Secret Rendezvous",
+      "Shadow Urchin",
+      "Smothering Tithe",
+      "Sol Ring",
+      "Sophia, Dogged Detective",
+      "Springheart Nantuko",
+      "Striped Bears",
+      "Superior Spider-Man",
+      "Surrak and Goreclaw",
+      "Sword of Fire and Ice",
+      "Sword of Kaldra",
+      "Sword of War and Peace",
+      "Teferi's Protection",
+      "Temple of the False God",
+      "Tendershoot Dryad",
+      "Terror of the Peaks",
+      "Tezzeret the Seeker",
+      "The Mind Stone",
+      "The Necrobloom",
+      "The One Ring",
+      "The Sackville-Bagginses",
+      "The Ur-Dragon",
+      "Thirst",
+      "Timesifter",
+      "Tireless Tracker",
+      "Trinket Mage",
+      "Twinflame Tyrant",
+      "Unearth",
+      "Unnatural Growth",
+      "Urza's Saga",
+      "Vaultborn Tyrant",
+      "Vivi Ornitier",
+      "Wave of Reckoning",
+      "Werebear",
+      "Wilhelt, the Rotcleaver",
+      "Winds of Abandon",
+      "Wood Elves",
+      "Y'shtola, Night's Blessed",
+      "Zinnia, Valley's Voice"
+    ],
+    "unmatchedIncidentalCards": [
+      "Rampant Growth"
+    ]
+  }
+}

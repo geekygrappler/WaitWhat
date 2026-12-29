@@ -1,5 +1,17 @@
 [
   {
+    "id": "grading-magic-in-2026",
+    "title": "Grading Magic in 2026",
+    "published": "2026-12-28T20:13:57.000Z",
+    "duration": 5535,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/adb24295-fc14-4ef6-a2b0-bee1744bec84/mtggoldfish_podcast_620_GradingMagicIn2026.mp3",
+    "episodeUrl": "https://www.mtggoldfish.com",
+    "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
+    "processed": true,
+    "source": "MTGGoldfish Podcast RSS",
+    "cueSheet": "./data/grading-magic-in-2026.cues.json"
+  },
+  {
     "id": "we-rank-ever-magic-set-of-2026",
     "title": "We Rank Ever Magic Set of 2026",
     "published": "2026-12-22T00:15:02.000Z",
@@ -7,9 +19,9 @@
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/8e7c8130-a018-4624-bb78-f26afcd30e0e/mtggoldfish_podcast_619_WeRankEveryMagicSetOf2026.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
+    "cueSheet": "./data/we-rank-ever-magic-set-of-2026.cues.json",
     "processed": true,
-    "source": "MTGGoldfish Podcast RSS",
-    "cueSheet": "./data/we-rank-ever-magic-set-of-2026.cues.json"
+    "source": "MTGGoldfish Podcast RSS"
   },
   {
     "id": "will-star-wars-break-magic-the-gathering",
@@ -221,17 +233,6 @@
     "published": "2026-08-17T22:19:41.000Z",
     "duration": 3987,
     "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/a28b7c08-2f1c-466d-aa07-996f0c4ab094/mtggoldfish_podcast_601_TheHobbitSeesNoPlayPostBan.mp3",
-    "episodeUrl": "https://www.mtggoldfish.com",
-    "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
-    "processed": false,
-    "source": "MTGGoldfish Podcast RSS"
-  },
-  {
-    "id": "wizards-banned-badgermole-cub-and-my-grandma",
-    "title": "Wizards Banned Badgermole Cub and My Grandma",
-    "published": "2026-08-10T21:51:21.000Z",
-    "duration": 3710,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/podcast.mtggoldfish.com/488e2472-0947-447d-a748-117bcfb8991d/mtggoldfish_podcast_600_WizardsBannedBadermoleCubAndMyGrandma.mp3",
     "episodeUrl": "https://www.mtggoldfish.com",
     "artwork": "https://images1.mtggoldfish.com/uploads/af9a2bf7-65e8-406a-8014-27114d4f46a8/podcast-logo-itunes.png",
     "processed": false,

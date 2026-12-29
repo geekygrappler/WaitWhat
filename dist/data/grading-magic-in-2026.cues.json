@@ -1,0 +1,1267 @@
+[
+  {
+    "track": "mentioned",
+    "start": 437.94,
+    "end": 467.94,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 525.26,
+    "end": 555.26,
+    "cardId": "0452be2a-e97a-4269-a9e3-b616265ecb2e",
+    "cardName": "Vivi Ornitier",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://api.scryfall.com/cards/named?exact=Vivi%20Ornitier&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 532.18,
+    "end": 562.18,
+    "cardId": "89ca686a-7c72-4d8f-9290-e89635624a83",
+    "cardName": "Cavern of Souls",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Cavern of Souls",
+      "typeLine": "Land",
+      "oracleText": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.",
+      "image": "https://api.scryfall.com/cards/named?exact=Cavern%20of%20Souls&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 533.86,
+    "end": 563.86,
+    "cardId": "89ca686a-7c72-4d8f-9290-e89635624a83",
+    "cardName": "Cavern of Souls",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Cavern of Souls",
+      "typeLine": "Land",
+      "oracleText": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.",
+      "image": "https://api.scryfall.com/cards/named?exact=Cavern%20of%20Souls&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 538.04,
+    "end": 568.04,
+    "cardId": "93953926-a644-49bb-9b5a-4c8f19114c7e",
+    "cardName": "Demolition Field",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Demolition Field",
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{2}, {T}, Sacrifice this land: Destroy target nonbasic land an opponent controls. That land's controller may search their library for a basic land card, put it onto the battlefield, then shuffle. You may search your library for a basic land card, put it onto the battlefield, then shuffle.",
+      "image": "https://api.scryfall.com/cards/named?exact=Demolition%20Field&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 551.6,
+    "end": 581.6,
+    "cardId": "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+    "cardName": "Rest in Peace",
+    "confidence": 0.91,
+    "needsReview": true,
+    "card": {
+      "name": "Rest in Peace",
+      "manaCost": "{1}{W}",
+      "typeLine": "Enchantment",
+      "oracleText": "When this enchantment enters, exile all graveyards.\nIf a card or token would be put into a graveyard from anywhere, exile it instead.",
+      "image": "https://api.scryfall.com/cards/named?exact=Rest%20in%20Peace&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 559.28,
+    "end": 589.28,
+    "cardId": "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+    "cardName": "Ghost Vacuum",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ghost Vacuum",
+      "manaCost": "{1}",
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Exile target card from a graveyard.\n{6}, {T}, Sacrifice this artifact: Put each creature card exiled with this artifact onto the battlefield under your control with a flying counter on it. Each of them is a 1/1 Spirit in addition to its other types. Activate only as a sorcery.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ghost%20Vacuum&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+        "cardName": "Ghost Vacuum",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Ghost Vacuum",
+          "manaCost": "{1}",
+          "typeLine": "Artifact",
+          "oracleText": "{T}: Exile target card from a graveyard.\n{6}, {T}, Sacrifice this artifact: Put each creature card exiled with this artifact onto the battlefield under your control with a flying counter on it. Each of them is a 1/1 Spirit in addition to its other types. Activate only as a sorcery.",
+          "image": "https://api.scryfall.com/cards/named?exact=Ghost%20Vacuum&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+        "cardName": "Scavenging Ooze",
+        "confidence": 0.97,
+        "needsReview": false,
+        "card": {
+          "name": "Scavenging Ooze",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Ooze",
+          "oracleText": "{G}: Exile target card from a graveyard. If it was a creature card, put a +1/+1 counter on this creature and you gain 1 life.",
+          "image": "https://api.scryfall.com/cards/named?exact=Scavenging%20Ooze&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 625.9,
+    "end": 655.9,
+    "cardId": "6866f0a4-5fe6-40d9-bbfc-6f116f4e415d",
+    "cardName": "Q, Stacking the Deck",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Q, Stacking the Deck",
+      "manaCost": "{2}{R}{R}",
+      "typeLine": "Legendary Creature — Q",
+      "oracleText": "When Q enters, shuffle your library, then exile cards from the top of your library until you exile a nonland card. That nonland card gains \"Exile a card from your hand: Create a copy of this card. You may cast the copy. Activate only during your turn and only if this card is exiled.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Q%2C%20Stacking%20the%20Deck&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 676.66,
+    "end": 706.66,
+    "cardId": "6866f0a4-5fe6-40d9-bbfc-6f116f4e415d",
+    "cardName": "Q, Stacking the Deck",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Q, Stacking the Deck",
+      "manaCost": "{2}{R}{R}",
+      "typeLine": "Legendary Creature — Q",
+      "oracleText": "When Q enters, shuffle your library, then exile cards from the top of your library until you exile a nonland card. That nonland card gains \"Exile a card from your hand: Create a copy of this card. You may cast the copy. Activate only during your turn and only if this card is exiled.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Q%2C%20Stacking%20the%20Deck&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 695.56,
+    "end": 725.56,
+    "cardId": "6866f0a4-5fe6-40d9-bbfc-6f116f4e415d",
+    "cardName": "Q, Stacking the Deck",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Q, Stacking the Deck",
+      "manaCost": "{2}{R}{R}",
+      "typeLine": "Legendary Creature — Q",
+      "oracleText": "When Q enters, shuffle your library, then exile cards from the top of your library until you exile a nonland card. That nonland card gains \"Exile a card from your hand: Create a copy of this card. You may cast the copy. Activate only during your turn and only if this card is exiled.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Q%2C%20Stacking%20the%20Deck&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 819.34,
+    "end": 849.34,
+    "cardId": "550c74d4-1fcb-406a-b02a-639a760a4380",
+    "cardName": "Ancestral Recall",
+    "confidence": 0.96,
+    "needsReview": false,
+    "card": {
+      "name": "Ancestral Recall",
+      "manaCost": "{U}",
+      "typeLine": "Instant",
+      "oracleText": "Target player draws three cards.",
+      "image": "https://api.scryfall.com/cards/named?exact=Ancestral%20Recall&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "550c74d4-1fcb-406a-b02a-639a760a4380",
+        "cardName": "Ancestral Recall",
+        "confidence": 0.96,
+        "needsReview": false,
+        "card": {
+          "name": "Ancestral Recall",
+          "manaCost": "{U}",
+          "typeLine": "Instant",
+          "oracleText": "Target player draws three cards.",
+          "image": "https://api.scryfall.com/cards/named?exact=Ancestral%20Recall&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "e5152e8d-9f55-493d-a0fc-753cc72ee299",
+        "cardName": "Emeritus of Abundance // Regrowth",
+        "confidence": 0.872,
+        "needsReview": true,
+        "card": {
+          "name": "Emeritus of Abundance // Regrowth",
+          "manaCost": "{2}{G}",
+          "typeLine": "Creature — Elf Druid",
+          "oracleText": "Vigilance\nThis creature enters prepared.\nWhenever this creature attacks, if you control eight or more lands, this creature becomes prepared.",
+          "image": "https://api.scryfall.com/cards/named?exact=Emeritus%20of%20Abundance%20%2F%2F%20Regrowth&format=image&version=normal",
+          "faces": [
+            {
+              "name": "Emeritus of Abundance",
+              "manaCost": "{2}{G}",
+              "typeLine": "Creature — Elf Druid",
+              "oracleText": "Vigilance\nThis creature enters prepared.\nWhenever this creature attacks, if you control eight or more lands, this creature becomes prepared."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 1163.98,
+    "end": 1193.98,
+    "cardId": "17039058-822d-409f-938c-b727a366ba63",
+    "cardName": "Steam Vents",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Steam Vents",
+      "typeLine": "Land — Island Mountain",
+      "oracleText": "({T}: Add {U} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "image": "https://api.scryfall.com/cards/named?exact=Steam%20Vents&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1444.62,
+    "end": 1474.62,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1452.46,
+    "end": 1482.46,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1458.12,
+    "end": 1488.12,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1467.18,
+    "end": 1497.18,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1523.08,
+    "end": 1553.08,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1568.2,
+    "end": 1598.2,
+    "cardId": "6866f0a4-5fe6-40d9-bbfc-6f116f4e415d",
+    "cardName": "Q, Stacking the Deck",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Q, Stacking the Deck",
+      "manaCost": "{2}{R}{R}",
+      "typeLine": "Legendary Creature — Q",
+      "oracleText": "When Q enters, shuffle your library, then exile cards from the top of your library until you exile a nonland card. That nonland card gains \"Exile a card from your hand: Create a copy of this card. You may cast the copy. Activate only during your turn and only if this card is exiled.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Q%2C%20Stacking%20the%20Deck&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1569.38,
+    "end": 1599.38,
+    "cardId": "6866f0a4-5fe6-40d9-bbfc-6f116f4e415d",
+    "cardName": "Q, Stacking the Deck",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Q, Stacking the Deck",
+      "manaCost": "{2}{R}{R}",
+      "typeLine": "Legendary Creature — Q",
+      "oracleText": "When Q enters, shuffle your library, then exile cards from the top of your library until you exile a nonland card. That nonland card gains \"Exile a card from your hand: Create a copy of this card. You may cast the copy. Activate only during your turn and only if this card is exiled.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Q%2C%20Stacking%20the%20Deck&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1574.76,
+    "end": 1604.76,
+    "cardId": "6866f0a4-5fe6-40d9-bbfc-6f116f4e415d",
+    "cardName": "Q, Stacking the Deck",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Q, Stacking the Deck",
+      "manaCost": "{2}{R}{R}",
+      "typeLine": "Legendary Creature — Q",
+      "oracleText": "When Q enters, shuffle your library, then exile cards from the top of your library until you exile a nonland card. That nonland card gains \"Exile a card from your hand: Create a copy of this card. You may cast the copy. Activate only during your turn and only if this card is exiled.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Q%2C%20Stacking%20the%20Deck&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1698.94,
+    "end": 1728.94,
+    "cardId": "78f9c223-9982-4282-a496-a6f892f0a5bf",
+    "cardName": "Mind Twist",
+    "confidence": 0.86,
+    "needsReview": true,
+    "card": {
+      "name": "Mind Twist",
+      "manaCost": "{X}{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player discards X cards at random.",
+      "image": "https://api.scryfall.com/cards/named?exact=Mind%20Twist&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1745.5,
+    "end": 1775.5,
+    "cardId": "6866f0a4-5fe6-40d9-bbfc-6f116f4e415d",
+    "cardName": "Q, Stacking the Deck",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Q, Stacking the Deck",
+      "manaCost": "{2}{R}{R}",
+      "typeLine": "Legendary Creature — Q",
+      "oracleText": "When Q enters, shuffle your library, then exile cards from the top of your library until you exile a nonland card. That nonland card gains \"Exile a card from your hand: Create a copy of this card. You may cast the copy. Activate only during your turn and only if this card is exiled.\"",
+      "image": "https://api.scryfall.com/cards/named?exact=Q%2C%20Stacking%20the%20Deck&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1823.96,
+    "end": 1853.96,
+    "cardId": "b1a0e129-27f0-4a09-b00d-497e18777306",
+    "cardName": "Abhorrent Oculus",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Abhorrent Oculus",
+      "manaCost": "{2}{U}",
+      "typeLine": "Creature — Eye",
+      "oracleText": "As an additional cost to cast this spell, exile six cards from your graveyard.\nFlying\nAt the beginning of each opponent's upkeep, manifest dread. (Look at the top two cards of your library. Put one onto the battlefield face down as a 2/2 creature and the other into your graveyard. Turn it face up any time for its mana cost if it's a creature card.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Abhorrent%20Oculus&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1843.86,
+    "end": 1873.86,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1849.52,
+    "end": 1879.52,
+    "cardId": "a3c56e71-0de6-447a-a9b4-0971f56c2362",
+    "cardName": "Momo, Friendly Flier",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Momo, Friendly Flier",
+      "manaCost": "{W}",
+      "typeLine": "Legendary Creature — Lemur Bat Ally",
+      "oracleText": "Flying\nThe first non-Lemur creature spell with flying you cast during each of your turns costs {1} less to cast.\nWhenever another creature you control with flying enters, Momo gets +1/+1 until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Momo%2C%20Friendly%20Flier&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1856.42,
+    "end": 1886.42,
+    "cardId": "74c7a029-59aa-4511-8e4c-f8f167cda4e2",
+    "cardName": "Slickshot Show-Off",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Slickshot Show-Off",
+      "manaCost": "{1}{R}",
+      "typeLine": "Creature — Bird Wizard",
+      "oracleText": "Flying, haste\nWhenever you cast a noncreature spell, this creature gets +2/+0 until end of turn.\nPlot {1}{R} (You may pay {1}{R} and exile this card from your hand. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Slickshot%20Show-Off&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1881.9,
+    "end": 1911.9,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1962.3,
+    "end": 1992.3,
+    "cardId": "74c7a029-59aa-4511-8e4c-f8f167cda4e2",
+    "cardName": "Slickshot Show-Off",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Slickshot Show-Off",
+      "manaCost": "{1}{R}",
+      "typeLine": "Creature — Bird Wizard",
+      "oracleText": "Flying, haste\nWhenever you cast a noncreature spell, this creature gets +2/+0 until end of turn.\nPlot {1}{R} (You may pay {1}{R} and exile this card from your hand. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Slickshot%20Show-Off&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1966.7,
+    "end": 1996.7,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1968.8,
+    "end": 1998.8,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1970.46,
+    "end": 2000.46,
+    "cardId": "a3c56e71-0de6-447a-a9b4-0971f56c2362",
+    "cardName": "Momo, Friendly Flier",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Momo, Friendly Flier",
+      "manaCost": "{W}",
+      "typeLine": "Legendary Creature — Lemur Bat Ally",
+      "oracleText": "Flying\nThe first non-Lemur creature spell with flying you cast during each of your turns costs {1} less to cast.\nWhenever another creature you control with flying enters, Momo gets +1/+1 until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Momo%2C%20Friendly%20Flier&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1975.72,
+    "end": 2005.72,
+    "cardId": "37108cd4-bbab-4ce3-9ed6-f60e8422e703",
+    "cardName": "Ragavan, Nimble Pilferer",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ragavan, Nimble Pilferer",
+      "manaCost": "{R}",
+      "typeLine": "Legendary Creature — Monkey Pirate",
+      "oracleText": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Ragavan%2C%20Nimble%20Pilferer&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1985.64,
+    "end": 2015.64,
+    "cardId": "37108cd4-bbab-4ce3-9ed6-f60e8422e703",
+    "cardName": "Ragavan, Nimble Pilferer",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Ragavan, Nimble Pilferer",
+      "manaCost": "{R}",
+      "typeLine": "Legendary Creature — Monkey Pirate",
+      "oracleText": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Ragavan%2C%20Nimble%20Pilferer&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1988.32,
+    "end": 2018.32,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 1990.4,
+    "end": 2020.4,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2003.18,
+    "end": 2033.18,
+    "cardId": "60c60923-ff1b-43f7-8768-731499fcffc9",
+    "cardName": "Oko, Thief of Crowns",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Oko, Thief of Crowns",
+      "manaCost": "{1}{G}{U}",
+      "typeLine": "Legendary Planeswalker — Oko",
+      "oracleText": "[+2]: Create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\n[+1]: Target artifact or creature loses all abilities and becomes a green Elk creature with base power and toughness 3/3.\n[−5]: Exchange control of target artifact or creature you control and target creature an opponent controls with power 3 or less.",
+      "image": "https://api.scryfall.com/cards/named?exact=Oko%2C%20Thief%20of%20Crowns&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2005.58,
+    "end": 2035.58,
+    "cardId": "ee302659-59ed-4eef-babe-451b9ccf7f14",
+    "cardName": "Uro, Titan of Nature's Wrath",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Uro, Titan of Nature's Wrath",
+      "manaCost": "{1}{G}{U}",
+      "typeLine": "Legendary Creature — Elder Giant",
+      "oracleText": "When Uro enters, sacrifice it unless it escaped.\nWhenever Uro enters or attacks, you gain 3 life and draw a card, then you may put a land card from your hand onto the battlefield.\nEscape—{G}{G}{U}{U}, Exile five other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Uro%2C%20Titan%20of%20Nature's%20Wrath&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2007.62,
+    "end": 2037.62,
+    "cardId": "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+    "cardName": "Omnath, Locus of Creation",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Omnath, Locus of Creation",
+      "manaCost": "{R}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Elemental",
+      "oracleText": "When Omnath enters, draw a card.\nLandfall — Whenever a land you control enters, you gain 4 life if this is the first time this ability has resolved this turn. If it's the second time, add {R}{G}{W}{U}. If it's the third time, Omnath deals 4 damage to each opponent and each planeswalker you don't control.",
+      "image": "https://api.scryfall.com/cards/named?exact=Omnath%2C%20Locus%20of%20Creation&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2021.86,
+    "end": 2051.8599999999997,
+    "cardId": "60c60923-ff1b-43f7-8768-731499fcffc9",
+    "cardName": "Oko, Thief of Crowns",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Oko, Thief of Crowns",
+      "manaCost": "{1}{G}{U}",
+      "typeLine": "Legendary Planeswalker — Oko",
+      "oracleText": "[+2]: Create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\n[+1]: Target artifact or creature loses all abilities and becomes a green Elk creature with base power and toughness 3/3.\n[−5]: Exchange control of target artifact or creature you control and target creature an opponent controls with power 3 or less.",
+      "image": "https://api.scryfall.com/cards/named?exact=Oko%2C%20Thief%20of%20Crowns&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2036.14,
+    "end": 2066.1400000000003,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2058.66,
+    "end": 2088.66,
+    "cardId": "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+    "cardName": "Stifle",
+    "confidence": 0.76,
+    "needsReview": true,
+    "card": {
+      "name": "Stifle",
+      "manaCost": "{U}",
+      "typeLine": "Instant",
+      "oracleText": "Counter target activated or triggered ability. (Mana abilities can't be targeted.)",
+      "image": "https://api.scryfall.com/cards/named?exact=Stifle&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2082.24,
+    "end": 2112.24,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+        "cardName": "Badgermole Cub",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Badgermole Cub",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Badger Mole",
+          "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+          "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "0452be2a-e97a-4269-a9e3-b616265ecb2e",
+        "cardName": "Vivi Ornitier",
+        "confidence": 0.98,
+        "needsReview": false,
+        "card": {
+          "name": "Vivi Ornitier",
+          "manaCost": "{1}{U}{R}",
+          "typeLine": "Legendary Creature — Wizard",
+          "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+          "image": "https://api.scryfall.com/cards/named?exact=Vivi%20Ornitier&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2097.72,
+    "end": 2127.72,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+        "cardName": "Badgermole Cub",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Badgermole Cub",
+          "manaCost": "{1}{G}",
+          "typeLine": "Creature — Badger Mole",
+          "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+          "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "0452be2a-e97a-4269-a9e3-b616265ecb2e",
+        "cardName": "Vivi Ornitier",
+        "confidence": 0.98,
+        "needsReview": false,
+        "card": {
+          "name": "Vivi Ornitier",
+          "manaCost": "{1}{U}{R}",
+          "typeLine": "Legendary Creature — Wizard",
+          "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+          "image": "https://api.scryfall.com/cards/named?exact=Vivi%20Ornitier&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 2208.96,
+    "end": 2238.96,
+    "cardId": "71d09e00-e526-4899-beb3-0ee6d9b87f44",
+    "cardName": "Fantastic Bounce",
+    "confidence": 0.876,
+    "needsReview": true,
+    "card": {
+      "name": "Fantastic Bounce",
+      "manaCost": "{3}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "This spell costs {2} less to cast if it targets a tapped creature.\nReturn target nonland permanent to its owner's hand.\nDraw a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Fantastic%20Bounce&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2269.52,
+    "end": 2299.52,
+    "cardId": "71d09e00-e526-4899-beb3-0ee6d9b87f44",
+    "cardName": "Fantastic Bounce",
+    "confidence": 0.876,
+    "needsReview": true,
+    "card": {
+      "name": "Fantastic Bounce",
+      "manaCost": "{3}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "This spell costs {2} less to cast if it targets a tapped creature.\nReturn target nonland permanent to its owner's hand.\nDraw a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Fantastic%20Bounce&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2271.3,
+    "end": 2301.3,
+    "cardId": "71d09e00-e526-4899-beb3-0ee6d9b87f44",
+    "cardName": "Fantastic Bounce",
+    "confidence": 0.876,
+    "needsReview": true,
+    "card": {
+      "name": "Fantastic Bounce",
+      "manaCost": "{3}{U}",
+      "typeLine": "Sorcery",
+      "oracleText": "This spell costs {2} less to cast if it targets a tapped creature.\nReturn target nonland permanent to its owner's hand.\nDraw a card.",
+      "image": "https://api.scryfall.com/cards/named?exact=Fantastic%20Bounce&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 2492.82,
+    "end": 2522.82,
+    "cardId": "78f9c223-9982-4282-a496-a6f892f0a5bf",
+    "cardName": "Mind Twist",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Mind Twist",
+      "manaCost": "{X}{B}",
+      "typeLine": "Sorcery",
+      "oracleText": "Target player discards X cards at random.",
+      "image": "https://api.scryfall.com/cards/named?exact=Mind%20Twist&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "78f9c223-9982-4282-a496-a6f892f0a5bf",
+        "cardName": "Mind Twist",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Mind Twist",
+          "manaCost": "{X}{B}",
+          "typeLine": "Sorcery",
+          "oracleText": "Target player discards X cards at random.",
+          "image": "https://api.scryfall.com/cards/named?exact=Mind%20Twist&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "2df3187b-4b91-4de9-9b26-d48a30700cec",
+        "cardName": "Splinter Twin",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Splinter Twin",
+          "manaCost": "{2}{R}{R}",
+          "typeLine": "Enchantment — Aura",
+          "oracleText": "Enchant creature\nEnchanted creature has \"{T}: Create a token that's a copy of this creature, except it has haste. Exile that token at the beginning of the next end step.\"",
+          "image": "https://api.scryfall.com/cards/named?exact=Splinter%20Twin&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3280.62,
+    "end": 3310.62,
+    "cardId": "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+    "cardName": "Jace, the Mind Sculptor",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Jace, the Mind Sculptor",
+      "manaCost": "{2}{U}{U}",
+      "typeLine": "Legendary Planeswalker — Jace",
+      "oracleText": "[+2]: Look at the top card of target player's library. You may put that card on the bottom of that player's library.\n[0]: Draw three cards, then put two cards from your hand on top of your library in any order.\n[−1]: Return target creature to its owner's hand.\n[−12]: Exile all cards from target player's library, then that player shuffles their hand into their library.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jace%2C%20the%20Mind%20Sculptor&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+        "cardName": "Jace, the Mind Sculptor",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Jace, the Mind Sculptor",
+          "manaCost": "{2}{U}{U}",
+          "typeLine": "Legendary Planeswalker — Jace",
+          "oracleText": "[+2]: Look at the top card of target player's library. You may put that card on the bottom of that player's library.\n[0]: Draw three cards, then put two cards from your hand on top of your library in any order.\n[−1]: Return target creature to its owner's hand.\n[−12]: Exile all cards from target player's library, then that player shuffles their hand into their library.",
+          "image": "https://api.scryfall.com/cards/named?exact=Jace%2C%20the%20Mind%20Sculptor&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "4126bab7-6a2a-43b2-ba65-77299f9bb8cf",
+        "cardName": "Jace, Arcane Strategist",
+        "confidence": 0.819,
+        "needsReview": true,
+        "card": {
+          "name": "Jace, Arcane Strategist",
+          "manaCost": "{4}{U}{U}",
+          "typeLine": "Legendary Planeswalker — Jace",
+          "oracleText": "Whenever you draw your second card each turn, put a +1/+1 counter on target creature you control.\n[+1]: Draw a card.\n[−7]: Creatures you control can't be blocked this turn.",
+          "image": "https://api.scryfall.com/cards/named?exact=Jace%2C%20Arcane%20Strategist&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3284.22,
+    "end": 3314.22,
+    "cardId": "b6c8ac69-daa7-4e2e-a1d9-439731a81870",
+    "cardName": "Jace's Archivist",
+    "confidence": 0.46,
+    "needsReview": true,
+    "card": {
+      "name": "Jace's Archivist",
+      "manaCost": "{1}{U}{U}",
+      "typeLine": "Creature — Vedalken Wizard",
+      "oracleText": "{U}, {T}: Each player discards their hand, then draws cards equal to the greatest number of cards a player discarded this way.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jace's%20Archivist&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3315.54,
+    "end": 3345.54,
+    "cardId": "2cf79dd0-c9db-403e-969d-6c09e7aaa575",
+    "cardName": "The Naked Time",
+    "confidence": 0.55,
+    "needsReview": true,
+    "card": {
+      "name": "The Naked Time",
+      "manaCost": "{1}{R}",
+      "typeLine": "Enchantment — Saga",
+      "oracleText": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Search your library for a basic Mountain card, put it onto the battlefield tapped, then shuffle.\nII — Whenever a creature you control enters this turn, put a +1/+1 counter on it and it gains haste until end of turn.\nIII — Sacrifice a land.",
+      "image": "https://api.scryfall.com/cards/named?exact=The%20Naked%20Time&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3321.92,
+    "end": 3351.92,
+    "cardId": "e51f49d9-eb81-41dc-bef0-40a733e4061d",
+    "cardName": "Captain (Rank)",
+    "confidence": 0.65,
+    "needsReview": true,
+    "card": {
+      "name": "Captain (Rank)",
+      "typeLine": "Rank",
+      "oracleText": "The Big Chair — You choose the starting player. You start the game with a Treasure token.\nCommand Codes — {4}: Gain control of target creature until end of turn. Untap that creature. Until end of turn, it gains haste and can't attack its owner. Activate only once.",
+      "image": "https://api.scryfall.com/cards/named?exact=Captain%20(Rank)&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3378.78,
+    "end": 3408.78,
+    "cardId": "34f34409-326d-4994-a0ea-1a69aa278f03",
+    "cardName": "Sheoldred, the Apocalypse",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Sheoldred, the Apocalypse",
+      "manaCost": "{2}{B}{B}",
+      "typeLine": "Legendary Creature — Phyrexian Praetor",
+      "oracleText": "Deathtouch\nWhenever you draw a card, you gain 2 life.\nWhenever an opponent draws a card, they lose 2 life.",
+      "image": "https://api.scryfall.com/cards/named?exact=Sheoldred%2C%20the%20Apocalypse&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3388.76,
+    "end": 3418.76,
+    "cardId": "a3c56e71-0de6-447a-a9b4-0971f56c2362",
+    "cardName": "Momo, Friendly Flier",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Momo, Friendly Flier",
+      "manaCost": "{W}",
+      "typeLine": "Legendary Creature — Lemur Bat Ally",
+      "oracleText": "Flying\nThe first non-Lemur creature spell with flying you cast during each of your turns costs {1} less to cast.\nWhenever another creature you control with flying enters, Momo gets +1/+1 until end of turn.",
+      "image": "https://api.scryfall.com/cards/named?exact=Momo%2C%20Friendly%20Flier&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "a3c56e71-0de6-447a-a9b4-0971f56c2362",
+        "cardName": "Momo, Friendly Flier",
+        "confidence": 0.98,
+        "needsReview": false,
+        "card": {
+          "name": "Momo, Friendly Flier",
+          "manaCost": "{W}",
+          "typeLine": "Legendary Creature — Lemur Bat Ally",
+          "oracleText": "Flying\nThe first non-Lemur creature spell with flying you cast during each of your turns costs {1} less to cast.\nWhenever another creature you control with flying enters, Momo gets +1/+1 until end of turn.",
+          "image": "https://api.scryfall.com/cards/named?exact=Momo%2C%20Friendly%20Flier&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+        "cardName": "Quantum Riddler",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Quantum Riddler",
+          "manaCost": "{3}{U}{U}",
+          "typeLine": "Creature — Sphinx",
+          "oracleText": "Flying\nWhen this creature enters, draw a card.\nAs long as you have one or fewer cards in hand, if you would draw one or more cards, you draw that many cards plus one instead.\nWarp {1}{U}",
+          "image": "https://api.scryfall.com/cards/named?exact=Quantum%20Riddler&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 3395.9,
+    "end": 3425.9,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.98,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3415.92,
+    "end": 3445.92,
+    "cardId": "89ca686a-7c72-4d8f-9290-e89635624a83",
+    "cardName": "Cavern of Souls",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Cavern of Souls",
+      "typeLine": "Land",
+      "oracleText": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.",
+      "image": "https://api.scryfall.com/cards/named?exact=Cavern%20of%20Souls&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3420.88,
+    "end": 3450.88,
+    "cardId": "b6c8ac69-daa7-4e2e-a1d9-439731a81870",
+    "cardName": "Jace's Archivist",
+    "confidence": 0.43,
+    "needsReview": true,
+    "card": {
+      "name": "Jace's Archivist",
+      "manaCost": "{1}{U}{U}",
+      "typeLine": "Creature — Vedalken Wizard",
+      "oracleText": "{U}, {T}: Each player discards their hand, then draws cards equal to the greatest number of cards a player discarded this way.",
+      "image": "https://api.scryfall.com/cards/named?exact=Jace's%20Archivist&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3425.86,
+    "end": 3455.86,
+    "cardId": "89ca686a-7c72-4d8f-9290-e89635624a83",
+    "cardName": "Cavern of Souls",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Cavern of Souls",
+      "typeLine": "Land",
+      "oracleText": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.",
+      "image": "https://api.scryfall.com/cards/named?exact=Cavern%20of%20Souls&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3448.22,
+    "end": 3478.22,
+    "cardId": "0452be2a-e97a-4269-a9e3-b616265ecb2e",
+    "cardName": "Vivi Ornitier",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://api.scryfall.com/cards/named?exact=Vivi%20Ornitier&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 3451.9,
+    "end": 3481.9,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4619.06,
+    "end": 4649.06,
+    "cardId": "d12e5ce0-5705-4c35-9a93-b883db52c80c",
+    "cardName": "Batterskull",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Batterskull",
+      "manaCost": "{5}",
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Living weapon (When this Equipment enters, create a 0/0 black Phyrexian Germ creature token, then attach this to it.)\nEquipped creature gets +4/+4 and has vigilance and lifelink.\n{3}: Return this Equipment to its owner's hand.\nEquip {5}",
+      "image": "https://api.scryfall.com/cards/named?exact=Batterskull&format=image&version=normal"
+    },
+    "cards": [
+      {
+        "cardId": "d12e5ce0-5705-4c35-9a93-b883db52c80c",
+        "cardName": "Batterskull",
+        "confidence": 1,
+        "needsReview": false,
+        "card": {
+          "name": "Batterskull",
+          "manaCost": "{5}",
+          "typeLine": "Artifact — Equipment",
+          "oracleText": "Living weapon (When this Equipment enters, create a 0/0 black Phyrexian Germ creature token, then attach this to it.)\nEquipped creature gets +4/+4 and has vigilance and lifelink.\n{3}: Return this Equipment to its owner's hand.\nEquip {5}",
+          "image": "https://api.scryfall.com/cards/named?exact=Batterskull&format=image&version=normal"
+        }
+      },
+      {
+        "cardId": "358789f9-7d87-411d-919e-d597da665cbd",
+        "cardName": "Stoneforge Mystic",
+        "confidence": 0.99,
+        "needsReview": false,
+        "card": {
+          "name": "Stoneforge Mystic",
+          "manaCost": "{1}{W}",
+          "typeLine": "Creature — Kor Artificer",
+          "oracleText": "When this creature enters, you may search your library for an Equipment card, reveal it, put it into your hand, then shuffle.\n{1}{W}, {T}: You may put an Equipment card from your hand onto the battlefield.",
+          "image": "https://api.scryfall.com/cards/named?exact=Stoneforge%20Mystic&format=image&version=normal"
+        }
+      }
+    ]
+  },
+  {
+    "track": "mentioned",
+    "start": 4864.44,
+    "end": 4894.44,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4870.86,
+    "end": 4900.86,
+    "cardId": "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+    "cardName": "Badgermole Cub",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Badgermole Cub",
+      "manaCost": "{1}{G}",
+      "typeLine": "Creature — Badger Mole",
+      "oracleText": "When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you tap a creature for mana, add an additional {G}.",
+      "image": "https://api.scryfall.com/cards/named?exact=Badgermole%20Cub&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 4933.66,
+    "end": 4963.66,
+    "cardId": "0452be2a-e97a-4269-a9e3-b616265ecb2e",
+    "cardName": "Vivi Ornitier",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Vivi Ornitier",
+      "manaCost": "{1}{U}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "oracleText": "{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier's power. Activate only during your turn and only once each turn.\nWhenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.",
+      "image": "https://api.scryfall.com/cards/named?exact=Vivi%20Ornitier&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5294.24,
+    "end": 5324.24,
+    "cardId": "10e0b563-4dfc-4530-a010-0ba40bdf02ac",
+    "cardName": "Pinnacle Starcage",
+    "confidence": 0.99,
+    "needsReview": false,
+    "card": {
+      "name": "Pinnacle Starcage",
+      "manaCost": "{1}{W}{W}",
+      "typeLine": "Artifact",
+      "oracleText": "When this artifact enters, exile all artifacts and creatures with mana value 2 or less until this artifact leaves the battlefield.\n{6}{W}{W}: Put each card exiled with this artifact into its owner's graveyard, then create a 2/2 colorless Robot artifact creature token for each card put into a graveyard this way. Sacrifice this artifact.",
+      "image": "https://api.scryfall.com/cards/named?exact=Pinnacle%20Starcage&format=image&version=normal"
+    }
+  },
+  {
+    "track": "mentioned",
+    "start": 5307.28,
+    "end": 5337.28,
+    "cardId": "10e0b563-4dfc-4530-a010-0ba40bdf02ac",
+    "cardName": "Pinnacle Starcage",
+    "confidence": 1,
+    "needsReview": false,
+    "card": {
+      "name": "Pinnacle Starcage",
+      "manaCost": "{1}{W}{W}",
+      "typeLine": "Artifact",
+      "oracleText": "When this artifact enters, exile all artifacts and creatures with mana value 2 or less until this artifact leaves the battlefield.\n{6}{W}{W}: Put each card exiled with this artifact into its owner's graveyard, then create a 2/2 colorless Robot artifact creature token for each card put into a graveyard this way. Sacrifice this artifact.",
+      "image": "https://api.scryfall.com/cards/named?exact=Pinnacle%20Starcage&format=image&version=normal"
+    }
+  }
+]
